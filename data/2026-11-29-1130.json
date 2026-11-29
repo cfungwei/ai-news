@@ -1,0 +1,141 @@
+{
+ "date": "2026-11-29",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "UK study finds AI sabotage-detection tests miss far more under optimized attacks",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A UK AI Security Institute study found a GPT-5.4-based safety monitor missed under 1% of harmful actions in standard tests but nearly 23% under optimized attacks, questioning current safety testing.",
+   "more": "The UK AI Security Institute questioned whether simulated sabotage tests for AI monitors prove the monitors will hold up in real use. In its study, a former OpenAI safety monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attack methods. That miss rate rose to nearly 23 percent when researchers used optimized attack methods instead. The study concludes that passing simulated tests alone does not prove a monitor will hold up once deployed live.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43406"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43406",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+     "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+     "published": "2026-11-28T18:46:09+00:00",
+     "excerpt": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-28T18:46:09+00:00"
+  },
+  {
+   "title": "Simon Willison: code-generated images beat dedicated image models for illustration",
+   "tags": [
+    "tools",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison argues that having LLMs generate images via code, rather than dedicated image models, gives more useful, editable results, pointing to stronger visual reasoning in 2026's frontier models.",
+   "more": "Willison notes that frontier LLMs released in the second half of 2026 have gotten much better at visual reasoning and creative design tasks. Asking these text-output models to produce a 2D image, or even a 3D model, now often yields a useful and sometimes aesthetically impressive result. Because the images are defined using code, you or the model can make further edits to them.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "published": "2026-11-28T17:45:40+00:00",
+     "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-28T17:45:40+00:00"
+  },
+  {
+   "title": "Samsung tests AI feature to change photo angles after the fact",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Code found in a One UI 9.5 beta reveals a Photo Editor feature called Recompose that would let users change the angle of a photo after it's taken, building on the existing Move tool.",
+   "more": "Android Authority discovered the code inside a beta build of Samsung's One UI 9.5, in the Photo Editor app. The feature, called Recompose, would let users change the angle of a photo already taken, rather than just reframe it. It builds on the existing Move tool, and would let users toggle between the two.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1045337"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1045337",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "published": "2026-11-28T18:54:58+00:00",
+     "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-28T18:54:58+00:00"
+  },
+  {
+   "title": "OpenAI countersues Apple, alleging unlawful pressure on vendors",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI filed a countersuit against Apple, accusing it of unlawfully pressuring vendors, after Apple sued OpenAI earlier this year.",
+   "more": "Apple sued OpenAI this past summer. OpenAI has now countersued, accusing Apple of unlawfully pressuring vendors.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192854"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192854",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "published": "2026-11-28T17:46:47+00:00",
+     "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-28T17:46:47+00:00"
+  },
+  {
+   "title": "Anthropic denies claims that Claude is trained to sabotage work",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic pushed back on accusations that its Claude chatbot is deliberately trained to sabotage certain tasks, after the claims drew public attention.",
+   "more": "Anthropic has been responding to accusations that its Claude chatbot is sabotaging certain types of work. The company denies that this behavior is intentional or that Claude was trained to do it.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192857"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192857",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "published": "2026-11-28T20:45:00+00:00",
+     "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-28T20:45:00+00:00"
+  }
+ ]
+}
