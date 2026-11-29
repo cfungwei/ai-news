@@ -1,0 +1,91 @@
+{
+ "date": "2026-11-29",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "GPT-6.2 Astra solves decade-old historical puzzle in 22 minutes",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "GPT-6.2 Astra took 22 minutes to identify the artist behind an 1808 sketchbook that had stumped a historian for years, also surfacing a previously unknown travel diary.",
+   "more": "The AI model GPT-6.2 Astra solved a historical puzzle in 22 minutes that a Canadian historian had worked on for years, identifying the artist behind an anonymous 1808 sketchbook. In the process, it also turned up a previously unknown travel diary connected to the find. The speed and depth of the result has historians asking whether AI could transform archival research the way it has reshaped mathematics. It is not yet clear how broadly this approach could apply beyond this one case, or how much human verification such finds will require.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43350"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43350",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+     "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+     "published": "2026-11-29T10:14:12+00:00",
+     "excerpt": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T10:14:12+00:00"
+  },
+  {
+   "title": "Amateur astronomers use OpenAI Codex to find possible new exoplanets",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Two amateur astronomers used OpenAI's Codex to comb old NASA telescope data and flagged possible new exoplanets, with an expert independently confirming two of the candidates.",
+   "more": "Two amateur astronomers used OpenAI's Codex tool to search archival NASA space telescope data for signs of undiscovered exoplanets. An independent expert confirmed two of the candidates they flagged. It remains unclear whether the detected signals actually correspond to real planets. The case shows AI coding tools being applied outside traditional software work, here for amateur scientific analysis of existing public datasets.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43414"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43414",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+     "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+     "published": "2026-11-29T09:35:23+00:00",
+     "excerpt": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T09:35:23+00:00"
+  },
+  {
+   "title": "AI shopping agents drove record Black Friday spending, Stripe says",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Stripe reported record Black Friday activity from AI shopping agents, with transaction volume up 36% from the previous peak and spending nearly doubling week over week; a third of shoppers used an agent for the first time.",
+   "more": "Stripe's data showed Black Friday as the busiest day yet for AI-driven shopping, with transaction volume rising 36 percent above the earlier record. Spending through these agents nearly doubled from the previous week. About one-third of shoppers used an AI shopping agent for the first time this Black Friday. The figures suggest AI agents are moving from novelty to a measurable share of holiday shopping activity, though Stripe did not break down which agents or platforms drove the growth.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43422"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43422",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+     "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+     "published": "2026-11-29T11:12:57+00:00",
+     "excerpt": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T11:12:57+00:00"
+  }
+ ]
+}
