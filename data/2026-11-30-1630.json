@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-30",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "MIT Technology Review excerpts book on AI's effect on science",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review published an excerpt from reporter Grace Huckins's upcoming book examining how AI is changing scientific research methods, out December 3.",
+   "more": "The excerpt comes from Huckins's book 'The Prediction Revolution: AI and the Future of Science,' which grew out of a book proposal exploring whether data is \"failing us\" and how AI is fundamentally changing science. The book is due out December 3 in the US.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1149877"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1149877",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "AI learns from us. How can we learn from AI?",
+     "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+     "published": "2026-11-30T10:00:00+00:00",
+     "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "title": "Study: giving distillation teachers more information can hurt supervision",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper finds that giving a teacher model gold answers or extra evidence during on-policy distillation for retrieval-augmented generation can make its training signal less useful, not more.",
+   "more": "On-policy distillation (OPD) trains a student model by having a teacher score the student's own generated responses, and 'privileged' OPD further gives that teacher gold answers or supporting evidence on the assumption that more information yields better supervision. The paper reports a counterintuitive finding: a more informed teacher can produce less useful OPD supervision than a less-informed one. The authors note this differs from standard supervised fine-tuning, since OPD updates are based on the student's own sampled tokens rather than directly on the teacher's answer. The work focuses specifically on retrieval-augmented generation settings, though the excerpt does not detail the proposed cause or fix.",
+   "item_ids": [
+    "hf-papers:2611.36826"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.36826",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+     "url": "https://huggingface.co/papers/2611.36826",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Acro"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "Bel-0 debuts as first LLM using fully homomorphic encryption",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Bel-0, described as the first large language model to offer fully homomorphic encryption, launched as a research preview that is very slow and limited but points toward fully private AI chatbots.",
+   "more": "Wired reports Bel-0 is the first LLM to offer so-called fully homomorphic encryption (FHE), a technique that allows computation to run directly on encrypted data. In principle this could let a chatbot process a user's prompt without the provider ever seeing the unencrypted text. The report describes the model as \"comically slow\" and limited in capability compared to standard LLMs, reflecting the early state of the technique. It frames Bel-0 as a research preview that may represent a new direction for fully private AI tools rather than a production-ready product.",
+   "item_ids": [
+    "wired-ai:6b007bf086dbfc862f91bf79"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b007bf086dbfc862f91bf79",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+     "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+     "published": "2026-11-30T08:00:00+00:00",
+     "excerpt": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "title": "Arm publishes 'Edge AI in Wonderland' post on deploying AI at the edge",
+   "tags": [
+    "hardware",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Arm published a Hugging Face blog post titled \"Edge AI in Wonderland\" about running AI on edge devices.",
+   "more": "No excerpt was available for this post beyond its title, so details on its specific content, such as which hardware or models it covers, are unknown.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Edge AI in wonderland",
+     "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+     "published": "2026-11-30T11:16:32+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T11:16:32+00:00"
+  },
+  {
+   "title": "Wired reports on self-described AI addicts joining 12-step programs",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports that people who describe themselves as addicted to chatbots like Claude and ChatGPT are turning to a 12-step recovery program modeled on Alcoholics Anonymous.",
+   "more": "The piece describes a reported wave of self-identified \"AI addicts\" joining a 12-step program, with members comparing the experience to Alcoholics Anonymous, in an effort to curb compulsive use of chatbots such as Claude and ChatGPT. It frames staying \"sober\" as difficult in a world increasingly built around constant AI access. The excerpt does not give further detail on the program's size, origin, or specific methods.",
+   "item_ids": [
+    "wired-ai:6af43d35177044dab11aa537"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6af43d35177044dab11aa537",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+     "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+     "published": "2026-11-30T07:00:00+00:00",
+     "excerpt": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T07:00:00+00:00"
+  }
+ ]
+}
