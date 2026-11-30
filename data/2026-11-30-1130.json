@@ -1,0 +1,429 @@
+{
+ "date": "2026-11-30",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "EponaX offers recipes for deploying world-action models in real vehicles",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces EponaX, a method for scaling world-action models so they can run onboard real vehicles. It rethinks how driving evidence is represented so planners fit within onboard compute budgets.",
+   "more": "World-action models aim to turn predictive scene representations directly into driving decisions, but deploying them on real cars means handling multi-camera input and long-horizon dynamics within limited onboard compute. EponaX addresses this by rethinking how driving evidence is represented and converted into action, aiming to preserve fine-grained detail while staying within budget. The paper also covers how the planner retrieves supporting evidence as its trajectory hypothesis changes over time. Further specifics on benchmark results or deployment partners are not given in the excerpt.",
+   "item_ids": [
+    "hf-papers:2611.35081"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.35081",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+     "url": "https://huggingface.co/papers/2611.35081",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-gra"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "BaseRSI proposes training-free recursive self-improvement for vision-language models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present BaseRSI, a method where a base vision-language model internalizes improvements from its surrounding harness without extra training, addressing limits of prior self-improvement approaches.",
+   "more": "Recursive self-improvement has mostly lived in the harness of prompts and tools wrapped around a base model rather than in the model itself. The paper identifies three gaps in existing approaches: gains that stay bound to the harness, black-box supervision that only reads outputs, and imprecise edits whose location and strength are fixed in advance. BaseRSI is proposed as a new paradigm, called Recursive Harness Internalization, where the base model absorbs its harness's capabilities directly. The excerpt does not specify which base models or benchmarks were used to test the approach.",
+   "item_ids": [
+    "hf-papers:2611.24578"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.24578",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+     "url": "https://huggingface.co/papers/2611.24578",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harne"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "LongWM-Bench tests whether world models stay reliable over long interactions",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, LongWM-Bench, evaluates interactive world models over 60-180 second rollouts using 300 tasks, aiming to measure reliability beyond short-term visual quality.",
+   "more": "The authors argue that short-term visual quality and action-following give limited evidence of whether a world model stays reliable during extended use. LongWM-Bench includes 300 tasks with target rollout durations of 60 to 180 seconds, split across two task suites covering sustained control and revisit memory. Scenarios combine inputs, repeated control changes, and six families of trajectories with delayed and repeated revisits. Evaluation mixes automatic visual and motion measurements with checklists, though the excerpt does not detail which models were benchmarked or their scores.",
+   "item_ids": [
+    "hf-papers:2611.36088"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.36088",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+     "url": "https://huggingface.co/papers/2611.36088",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "LightDecision-1 introduces open-vocabulary decision models for visual agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper releases LightDecision-1, 4B and 27B multimodal models meant to let visual agents make fast, scene-grounded decisions over open-ended option sets.",
+   "more": "Visual agents need to make fast decisions grounded in what they currently see, but the paper says existing 'System-1' decision models have problems: reused vocabulary tokens can disrupt visual-semantic representations, models struggle to capture interactions between options without being sensitive to their order, and they scale poorly to large option sets. LightDecision-1 is proposed as a family of open-vocabulary multimodal decision models, offered in 4B and 27B parameter sizes, that output a probability distribution over options rather than a fixed classification. The excerpt is cut off before describing evaluation results.",
+   "item_ids": [
+    "hf-papers:2611.37375"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.37375",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+     "url": "https://huggingface.co/papers/2611.37375",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "MediaStormBench-CameraLog tests multimodal models on identifying camera log curves",
+   "tags": [
+    "research",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark subset, CameraLogBench, checks whether multimodal models can identify a camera's Log curve from footage alone, a task used in film color grading.",
+   "more": "MediaStormBench is a multimodal benchmark drawn from real production work at MediaStorm, covering tasks in film and television production. Its first released subset, CameraLogBench, focuses on identifying the Log curve of a video clip without relying on metadata. Cameras record Log footage by compressing a wide dynamic range of scene light using a vendor-specific logarithmic curve, and colorists need to know this curve to properly grade the footage. The excerpt does not say which models were tested or how accurately they performed.",
+   "item_ids": [
+    "hf-papers:2611.32172"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.32172",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+     "url": "https://huggingface.co/papers/2611.32172",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restor"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "Maco-RL scales mixed-task reinforcement learning to expand agent capabilities",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper proposes Maco-RL, an approach for scaling mixed-task reinforcement learning so a single policy can gain new agent capabilities without separate specialist models.",
+   "more": "Mixed-task reinforcement learning trains one unified policy across multiple domains, letting agent capabilities expand continually without training separate specialist models or adding a distillation stage. The paper says scaling this approach poses challenges around stable and efficient learning across mixed tasks, efficiently allocating rollout compute, and supporting continual expansion into new domains. Maco-RL is presented as a method addressing these issues, though the excerpt cuts off before detailing its specific techniques or results. No benchmark comparisons are given in the available text.",
+   "item_ids": [
+    "hf-papers:2611.34703"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.34703",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+     "url": "https://huggingface.co/papers/2611.34703",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales Mix"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "SuperNav-1.5 proposes structured spatial memory for agent navigation across sessions",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper introduces SuperNav-1.5, a navigation system using structured spatial memory meant to work efficiently across sessions and successive goals, avoiding costly scene graphs.",
+   "more": "The paper targets scene-level memory design for navigation agents that need to operate efficiently across multiple sessions and successive object goals. It notes that existing methods using scene graphs or image-text records have drawbacks: dense scene graphs add heavy reasoning and context overhead for multimodal models, while image-text records cannot be directly turned into executable geometric routes. SuperNav-1.5 is proposed as an alternative structured spatial memory approach meant to avoid both problems. The excerpt does not specify the benchmarks or environments used to evaluate it.",
+   "item_ids": [
+    "hf-papers:2611.29912"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.29912",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+     "url": "https://huggingface.co/papers/2611.29912",
+     "published": "2026-11-30T00:00:00+00:00",
+     "excerpt": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agen"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "Hacker News: MIT cryptography workshop panel discusses 'the Anthropic results'",
+   "tags": [
+    "research",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission says an MIT cryptography workshop held a panel titled 'Understanding the Anthropic results,' drawing 287 points and 187 comments.",
+   "more": "The submission points to a commit in a cryptography-standards repository rather than a conventional article, making it hard to verify what the panel actually discussed from the excerpt alone. It drew notable engagement on Hacker News, with 287 points and 187 comments. The title suggests the panel addressed some previously reported result attributed to Anthropic, but the excerpt does not describe the panel's content, conclusions, or participants. What specific 'Anthropic results' are referenced is not established in the available text.",
+   "item_ids": [
+    "hn:50692564"
+   ],
+   "items": [
+    {
+     "id": "hn:50692564",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "published": "2026-11-29T21:46:02+00:00",
+     "excerpt": "287 points, 187 comments. Discussion: https://news.ycombinator.com/item?id=50692564"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T21:46:02+00:00"
+  },
+  {
+   "title": "Hacker News: claim of an Anthropic breakthrough in theoretical cryptanalysis spreads",
+   "tags": [
+    "research",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission linking to a tweet claims Anthropic made a major breakthrough in theoretical cryptanalysis, drawing 370 points and 325 comments.",
+   "more": "The submission links to a social media post rather than a primary source, and the excerpt available gives no technical detail about what the claimed breakthrough involves. It attracted heavy engagement on Hacker News, with 370 points and 325 comments. Anthropic has not published, through the Sources this Digest tracks, any statement describing such a result. Readers should treat the claim as unverified until a primary source appears.",
+   "item_ids": [
+    "hn:50691466"
+   ],
+   "items": [
+    {
+     "id": "hn:50691466",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+     "published": "2026-11-29T19:54:02+00:00",
+     "excerpt": "370 points, 325 comments. Discussion: https://news.ycombinator.com/item?id=50691466"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T19:54:02+00:00"
+  },
+  {
+   "title": "Nvidia's Jensen Huang set to testify before Congress this week",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, with General Counsel Tim Teter also facing a closed-door House session.",
+   "more": "Huang is set to appear before Congress this week, with the two chambers holding separate sessions. On Tuesday, members from three House committees, including the intelligence and foreign affairs committees, are expected to question Huang in a closed-door setting. Nvidia's General Counsel, Tim Teter, will also face separate questioning from select House committees. The report does not specify the exact topics lawmakers plan to raise.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1046023"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1046023",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Jensen Huang scheduled to testify before Congress this week",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "published": "2026-11-29T21:43:48+00:00",
+     "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T21:43:48+00:00"
+  },
+  {
+   "title": "TechCrunch warns against using AI to secretly record dates",
+   "tags": [
+    "policy",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports on a hedge fund manager who secretly used AI to record his dates while trying to optimize his dating life, raising privacy concerns.",
+   "more": "The piece centers on a hedge fund manager described as obsessed with optimizing his pursuit of romance, who secretly recorded his dates, reportedly with AI involved in the process. The excerpt does not detail how the AI was used, whether the dates were aware, or what consequences followed. It is framed as a cautionary example rather than a product announcement. No further detail on the legal or social fallout is given in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192903"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192903",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+     "published": "2026-11-29T21:29:31+00:00",
+     "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T21:29:31+00:00"
+  },
+  {
+   "title": "Kandinsky-ImageSR-2.0 trends on Hugging Face as an open image super-resolution model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "KandinskyLab's Kandinsky-ImageSR-2.0, an image super-resolution model released under an MIT license, is trending on Hugging Face with over 400 likes and 1,700+ downloads.",
+   "more": "Kandinsky-ImageSR-2.0 is an image-to-image super-resolution model from KandinskyLab, built on the diffusers library and distributed under an MIT license via a custom KandinskyImageSRPipeline. On Hugging Face it has gathered 427 likes and 1,744 downloads, putting it among the trending models list. As an openly licensed release, its weights are available for others to build on. No further technical details, such as training data or benchmark comparisons, are given in the listing.",
+   "item_ids": [
+    "hf-trending:kandinskylab/Kandinsky-ImageSR-2.0"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:kandinskylab/Kandinsky-ImageSR-2.0",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: kandinskylab/Kandinsky-ImageSR-2.0",
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+     "published": "2026-11-24T08:51:19+00:00",
+     "excerpt": "image-to-image, 427 likes, 1744 downloads. Tags: diffusers, safetensors, super-resolution, image-super-resolution, kandinsky, image-to-image, license:mit, diffusers:KandinskyImageSRPipeline, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-24T08:51:19+00:00"
+  },
+  {
+   "title": "Simon Willison discusses the state of AI coding on Lenny's Podcast",
+   "tags": [
+    "agents",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison returned to Lenny Rachitsky's podcast to discuss how coding agents have changed software engineering over the past year, and whether experienced engineers are still needed.",
+   "more": "Willison recorded his second appearance on Lenny's Podcast on November 16th, discussing changes in software engineering over the prior twelve months driven by widespread adoption of coding agents. Asked whether experienced engineers will still be needed, Willison said there are many skills involved in understanding systems that remain valuable. The excerpt does not cover other topics raised in the conversation. No release date or platform details beyond the write-up are given.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "published": "2026-11-29T23:58:09+00:00",
+     "excerpt": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around underst"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T23:58:09+00:00"
+  },
+  {
+   "title": "sqlite-utils 4.2.2 ships a sizable bugfix release",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison's sqlite-utils library released version 4.2.2, a bugfix-focused update with contributions from eleven community members.",
+   "more": "The release is described as a sizable bugfix update to sqlite-utils, the open-source command-line tool and Python library for working with SQLite databases. It credits contributions from eleven people, including Sanidhya Saluja, Caldera, Ilya Khalafi, and Syed Ahnaf Raza among others. The excerpt does not list the specific bugs fixed or breaking changes, if any. The project remains open source under its existing license.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "sqlite-utils 4.2.2",
+     "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+     "published": "2026-11-29T22:28:22+00:00",
+     "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T22:28:22+00:00"
+  },
+  {
+   "title": "Startups push wearable AI electronics onto eyes and skin",
+   "tags": [
+    "products",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch profiles two startups building AI-enabled wearables that sit directly on the body, including smart contact lenses and smart bandages.",
+   "more": "The report covers two startups exploring the next frontier of wearable technology by placing electronics directly on the human eye and skin, rather than on a wrist or in a pocket. One is developing smart contact lenses, and the other smart bandages. The excerpt does not name the companies or describe what sensors or AI features the products include. It's also unclear from the excerpt how close either product is to market.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192900"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192900",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+     "published": "2026-11-29T21:54:57+00:00",
+     "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T21:54:57+00:00"
+  },
+  {
+   "title": "Hacker News discussion: a stargazer and Claude say they spotted a dwarf planet candidate",
+   "tags": [
+    "other",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News post describes using Claude to help identify a possible dwarf planet candidate, drawing 280 points and 119 comments.",
+   "more": "The submission links to a write-up describing how the author used Claude to help find a candidate dwarf planet, though the excerpt available does not include further detail about the method or the object itself. The post gathered significant engagement on Hacker News, with 280 points and 119 comments in discussion. It's unclear from the excerpt whether the candidate has been confirmed by any astronomical body. No further specifics on the discovery process are given in the available text.",
+   "item_ids": [
+    "hn:50693649"
+   ],
+   "items": [
+    {
+     "id": "hn:50693649",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude and I found a dwarf planet candidate",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+     "published": "2026-11-29T23:39:37+00:00",
+     "excerpt": "280 points, 119 comments. Discussion: https://news.ycombinator.com/item?id=50693649"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-29T23:39:37+00:00"
+  }
+ ]
+}
