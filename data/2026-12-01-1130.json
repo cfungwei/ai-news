@@ -1,0 +1,822 @@
+{
+ "date": "2026-12-01",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Review group: Anthropic's lattice research doesn't break today's encryption",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A newly formed Cryptography Incident Review Group assessed rumors that Anthropic's AI had cracked modern encryption, concluding it hasn't broken current standards but may pose a longer-term threat to post-quantum cryptography schemes.",
+   "more": "The review began after Anthropic engineer Steve Weis posted a cryptic message naming a 'Cryptography Incident Review Group,' linking to a site listing cryptographers from Stanford, MIT, and IBM Research. Anthropic has since said its AI has not broken current encryption standards, countering online panic that a model had cracked modern cryptography. Wired reported the underlying research instead concerns lattice-based schemes that could underpin future post-quantum encryption, not the encryption in widespread use today. MIT Technology Review noted the rumor centered on a claimed breakthrough in factoring large numbers, which would be far more consequential if confirmed. A Hacker News discussion of the review group's initial statement drew over 500 points and nearly 300 comments, reflecting the scale of community interest. Key questions, including the exact nature of Anthropic's findings and when they might be published, remain unanswered.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1047388",
+    "wired-ai:6b0d8934d5570fe7b8d8134d",
+    "mit-tr-ai:https://www.technologyreview.com/?p=1150115",
+    "hn:50707834"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1047388",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Anthropic says its AI hasn’t broken current encryption standards",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+     "published": "2026-11-30T23:06:28+00:00",
+     "excerpt": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]"
+    },
+    {
+     "id": "wired-ai:6b0d8934d5570fe7b8d8134d",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+     "published": "2026-11-30T18:02:03+00:00",
+     "excerpt": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today."
+    },
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1150115",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Here’s what you need to know about AI’s potential threat to encryption",
+     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+     "published": "2026-11-30T16:40:30+00:00",
+     "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
+    },
+    {
+     "id": "hn:50707834",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/",
+     "published": "2026-11-30T22:55:32+00:00",
+     "excerpt": "515 points, 286 comments. Discussion: https://news.ycombinator.com/item?id=50707834"
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-11-30T23:06:28+00:00"
+  },
+  {
+   "title": "Paper isolates what parameter revisit alone buys looped MoE models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper examines looped Mixture-of-Experts architectures, which reuse layer parameters across depths, and separates the specific gains from parameter revisit from those caused by confounding design choices like network shape and residual scale.",
+   "more": "The paper, titled 'LoopTitan,' studies looped Mixture-of-Experts (MoE) architectures, which revisit layer parameters across depths to increase effective depth without adding parameters. The authors note that recent looped MoE studies report substantial gains over standard MoE at matched parameter, FLOP, and KV-cache budgets. However, they argue these reported gains conflate parameter revisit itself with other design choices, such as network shape and residual scale. Using matched non-revisit control models, the authors isolate what parameter revisit specifically contributes. The excerpt does not include the paper's quantitative results.",
+   "item_ids": [
+    "hf-papers:2611.34821"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.34821",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+     "url": "https://huggingface.co/papers/2611.34821",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find tha"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Skill-Venus framework lets AI agents search for skills on demand",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces Skill-Venus, an agent-oriented skill search framework that lets LLM agents retrieve useful skills on demand as their task needs evolve during execution, rather than only at the start.",
+   "more": "The paper introduces Skill-Venus, a framework for retrieving skills from large repositories for LLM agents performing complex tasks. The authors note that existing skill search methods mostly rely on the agent's initial request, overlooking capability needs that emerge as the agent executes a task. Skill-Venus instead enables a new paradigm of on-demand skill acquisition during task execution. The excerpt does not include evaluation results or comparisons against existing skill search methods.",
+   "item_ids": [
+    "hf-papers:2611.38132"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.38132",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+     "url": "https://huggingface.co/papers/2611.38132",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition thro"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "MarrBench tests whether multimodal AI agents can solve classic vision tasks",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, MarrBench, poses classic computer vision tasks to generalist AI agents under a strict rule: the image reaches only the model's vision encoder, and results must come from code the agent writes itself.",
+   "more": "The paper introduces MarrBench, a benchmark that poses classic vision tasks to generalist multimodal agents. The authors argue existing evaluations credit a stated answer or external tools rather than the agent's own perception, since models are typically asked to answer questions about images or use pretrained tools. MarrBench instead requires that the image reach only the model's vision encoder, with results produced by a program the agent itself writes. That program must then be re-executed without the original images to check its outputs. The excerpt does not include benchmark results for specific models.",
+   "item_ids": [
+    "hf-papers:2611.38006"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.38006",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+     "url": "https://huggingface.co/papers/2611.38006",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and sc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Mundo world model lets users edit objects' physical properties directly",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents Mundo, a customizable world model that represents a scene's objects and physical properties as an editable, executable program, aiming to give users direct control that implicit video-based world models lack.",
+   "more": "The paper presents Mundo, a world model designed to be customizable by representing scenes as an editable, executable program. The authors note that existing video-based world models capture rich appearance and motion priors, but their implicit scene states limit direct control over the objects and physical properties that determine how things interact. Given context views of a scene, a vision-language agent in Mundo recovers the object layout and related properties. The excerpt cuts off before describing how the system renders or simulates the resulting scene.",
+   "item_ids": [
+    "hf-papers:2611.37932"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.37932",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Mundo: Towards Customizable World Models",
+     "url": "https://huggingface.co/papers/2611.37932",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable scene program. Given context views of a scene, a vision-language agent recovers the object layout and ref"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Paintress world model pairs executable code with 3D Gaussian memory",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents Paintress, a code-conditioned world model that combines an executable geometric proxy with a separate 3D Gaussian appearance memory, aiming to keep a scene's look consistent once it leaves the camera's view.",
+   "more": "The paper presents Paintress, described as a code-conditioned world model. It couples an executable geometric proxy, which enforces structural and visibility constraints, with an independently parameterized 3D Gaussian appearance memory, which captures visual realization, within a shared metric coordinate frame. The authors motivate this design by noting that executable code can preserve a world's structural layout, but video renderers often change the appearance of previously visited places once they leave the camera view. The excerpt does not include details on how the two components are trained or evaluated.",
+   "item_ids": [
+    "hf-papers:2611.28878"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.28878",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Eidetic Code World Model",
+     "url": "https://huggingface.co/papers/2611.28878",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitte"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Memory Transformer adds a scalable, native memory dimension to vision models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces Memory Transformer (MeT), which adds a hierarchical memory to vision Transformers, letting persistent context scale independently of a model's backbone width and depth.",
+   "more": "The paper introduces Memory Transformer (MeT), a method for native visual memory modeling that the authors describe as a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states that are updated from spatial features and returned through residual readouts, making persistent context part of the representation hierarchy itself. A separate hidden-state width controls memory capacity independently of the backbone's width and depth. The authors state that the retained state remains bounded as input sequences grow, though the excerpt cuts off before explaining the bounding mechanism in full.",
+   "item_ids": [
+    "hf-papers:2611.37432"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.37432",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Native Scalable Memory Models with Transformers",
+     "url": "https://huggingface.co/papers/2611.37432",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory capacity independently of backbone width and depth, while the retained state remains bounded as the input se"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Bowerbird trains AI agents to refine their own coding strategies over time",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents Bowerbird, a method for evolving and internalizing behavioral strategies in AI agents doing long-horizon visual coding tasks, like building websites from screenshots, beyond standard outcome-based training.",
+   "more": "The paper presents Bowerbird, aimed at long-horizon visual coding tasks such as building websites from reference screenshots through cycles of perception, coding, and verification. The authors note that existing methods typically train such agents via supervised fine-tuning on trajectories chosen by final task outcomes, or reinforcement learning with trajectory-level rewards. They argue this outcome-level supervision gives agents limited feedback, since even successful trajectories can contain redundant actions, regressions, or inadequate verification. The excerpt cuts off before detailing how Bowerbird's evolving and internalizing approach addresses this gap.",
+   "item_ids": [
+    "hf-papers:2611.37943"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.37943",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+     "url": "https://huggingface.co/papers/2611.37943",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, regressions, or inadequate verification. Outcome-level supervision provides limited feedback on which"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Homomorphically encrypted Llama 3.1 8B runs at 1.7 tokens per second",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News-featured project runs Llama 3.1 8B under fully homomorphic encryption, generating 1.7 tokens per second, drawing 120 points and 47 comments on inference over encrypted data.",
+   "more": "A project shared on Hacker News demonstrates running the Llama 3.1 8B model under homomorphic encryption, which allows computation directly on encrypted data without decrypting it first. The system achieves 1.7 tokens per second. The post drew 120 points and 47 comments on Hacker News. Further technical detail about the implementation was not included in the available excerpt.",
+   "item_ids": [
+    "hn:50707490"
+   ],
+   "items": [
+    {
+     "id": "hn:50707490",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+     "url": "https://bel.belfortlabs.com/",
+     "published": "2026-11-30T22:27:19+00:00",
+     "excerpt": "120 points, 47 comments. Discussion: https://news.ycombinator.com/item?id=50707490"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T22:27:19+00:00"
+  },
+  {
+   "title": "Latent Space podcast asks what a fly brain map means for 'brain upload'",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI for Science podcast examines a viral fly brain connectome map with Google Research, questioning what it would take to turn such a wiring diagram into a simulation that predicts behavior.",
+   "more": "Latent Space's AI for Science podcast discusses a map of a fly brain that went viral online, framed by some as a form of 'brain upload.' Guests from Google Research, including Viren Jain, describe what was actually built: a detailed wiring diagram of the fly brain. The episode explores what it would take to turn that wiring diagram into a simulation capable of predicting the fly's behavior. The available excerpt does not specify a release date or runtime for the episode.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a22d9e-c7cb-74e8-9595-ef608c45e0cc"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a22d9e-c7cb-74e8-9595-ef608c45e0cc",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+     "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+     "published": "2026-11-30T18:51:36+00:00",
+     "excerpt": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T18:51:36+00:00"
+  },
+  {
+   "title": "AI helps crack a top unsolved problem in mathematics, Fields medalist says",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review reports that AI has helped resolve a leading open problem in mathematics, as discussed by Fields Medal winner Timothy Gowers at a UK Parliament conference, raising questions about what comes next for the field.",
+   "more": "MIT Technology Review reports that AI assistance has helped crack a top unsolved problem in mathematics. The claim was discussed at a conference held in the UK's Houses of Parliament, where Fields Medal-winning mathematician Timothy Gowers of the University of Cambridge was among the speakers. The article frames the result as raising new questions about AI's role in mathematical research going forward. Further specifics about the problem or the AI system involved were not included in the available excerpt.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1150179"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1150179",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "AI has helped crack the No. 1 problem in math. What now?",
+     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+     "published": "2026-11-30T18:19:07+00:00",
+     "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T18:19:07+00:00"
+  },
+  {
+   "title": "Google and Molecule.one use AI to find new commercial chemical reaction",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports that Google and Molecule.one used AI to discover a commercially relevant chemical reaction, pointing to automated laboratories that could reshape drug discovery and materials science.",
+   "more": "TechCrunch reports that Google and Molecule.one collaborated on an AI-driven chemistry discovery, identifying a new chemical reaction with commercial relevance. The outlet frames the result as evidence that automated laboratories could eventually upend fields from drug discovery to materials science. The report does not specify the reaction's exact chemistry or when it might be used commercially.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192989"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192989",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+     "published": "2026-11-30T17:00:00+00:00",
+     "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T17:00:00+00:00"
+  },
+  {
+   "title": "OpenAI echoes Anthropic's call to pace AI, proposes superintelligence limits",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hours after Anthropic's Dario Amodei proposed laws to pace AI development, OpenAI's Sam Altman and Greg Brockman called for capability caps and safety proof before crossing thresholds, saying they'd rather forgo superintelligence than lose control of it.",
+   "more": "TechCrunch reported that OpenAI's response came just hours after Anthropic co-founder Dario Amodei proposed new laws to pace AI development. Unlike Amodei's proposal, OpenAI's statement offered no government role or enforcement mechanism, per TechCrunch. The Decoder reported that OpenAI is instead calling for common industry standards, including adjustable capability caps and a requirement to prove safety before crossing specific capability thresholds. Altman and Brockman wrote that they would rather forgo building superintelligence than build it in a way that surrenders humanity's control over its own future. Neither report specifies a timeline for when such standards might be adopted.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193488",
+    "decoder:https://the-decoder.com/?p=43463"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193488",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "published": "2026-11-30T21:17:40+00:00",
+     "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43463",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+     "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+     "published": "2026-11-30T19:38:08+00:00",
+     "excerpt": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-11-30T21:17:40+00:00"
+  },
+  {
+   "title": "College Board says AI tools helped attacker breach SAT test-taker data",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "The College Board says a data breach exposed names and email addresses of SAT and AP test takers, and that the attacker may have used sophisticated AI tools to access its systems, per a report first covered by NPR.",
+   "more": "The Verge reports that the College Board disclosed a data breach exposing names and email addresses tied to its SAT and Advanced Placement tests. In a blog post, the organization said the attacker may have used 'sophisticated AI tools' to gain access to its systems. NPR first reported the breach. The College Board did not specify which AI tools were allegedly used or how many people were affected, according to the available reporting.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1047164"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1047164",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The College Board says SAT test taker data was breached with help from AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+     "published": "2026-11-30T20:32:52+00:00",
+     "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T20:32:52+00:00"
+  },
+  {
+   "title": "Anthropic delays model training, imposes 14-day limit on AI self-improvement",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic is delaying AI model training to address safety concerns, introducing a 14-day waiting period intended as a 'speed limit' on AI self-improvement, Ars Technica reports.",
+   "more": "Ars Technica reports that Anthropic is pausing or slowing its AI model training process to address safety concerns tied to AI 'self-improvement.' The company has introduced a new 14-day waiting period, described as a speed limit on how quickly its systems can improve themselves. Few other details, including which models or training runs are affected, were given in the report.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "published": "2026-11-30T17:22:08+00:00",
+     "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T17:22:08+00:00"
+  },
+  {
+   "title": "Google reverses controversial AI training policy after criticism",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports that Google has reversed a controversial AI training policy following criticism from consumer advocates and a law firm investigation into its AI training practices.",
+   "more": "TechCrunch reports that Google has backtracked on an AI training policy that had drawn criticism. The reversal follows pushback from consumer advocates as well as a law firm's investigation into Google's AI training practices. The report does not detail what the original policy required or what change Google is now making.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193146"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193146",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google backtracks on controversial AI training policy",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+     "published": "2026-11-30T16:44:41+00:00",
+     "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T16:44:41+00:00"
+  },
+  {
+   "title": "OpenAI's latest model identifies 1808 sketchbook's anonymous French author",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports that OpenAI's newest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, a feat the outlet frames as a preview of AI's growing research capabilities.",
+   "more": "TechCrunch reports that OpenAI's latest model was used to crack a historical mystery, identifying the obscure French nobleman behind an anonymous 1808 sketchbook. The outlet frames the result as a warning sign for how capable models are becoming at open-ended research tasks. Few technical details about which model was used or its exact method were given in the available reporting.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3192448"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3192448",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "published": "2026-11-30T20:09:28+00:00",
+     "excerpt": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T20:09:28+00:00"
+  },
+  {
+   "title": "CrowdGPT project trains an AI model collaboratively across contributors",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "CrowdGPT, a project shared on Hacker News, trains an AI model collaboratively, drawing 400 points and 148 comments, though the available excerpt gives no further detail on its training method.",
+   "more": "CrowdGPT, described as a 'collaboratively trained AI,' was shared on Hacker News and drew 400 points and 148 comments in discussion. The available excerpt does not describe the specific mechanism by which contributors collaborate on training, or what model architecture or dataset is involved.",
+   "item_ids": [
+    "hn:50705136"
+   ],
+   "items": [
+    {
+     "id": "hn:50705136",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "CrowdGPT – A Collaboratively Trained AI",
+     "url": "https://www.crowdgpt.net/",
+     "published": "2026-11-30T19:48:01+00:00",
+     "excerpt": "400 points, 148 comments. Discussion: https://news.ycombinator.com/item?id=50705136"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T19:48:01+00:00"
+  },
+  {
+   "title": "Baidu's Unlimited-SVG vision-language model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Baidu's Unlimited-SVG, an open-weight image-text-to-text model built on DeepSeek-VL architecture, is trending on Hugging Face with 173 likes, though download counts remain at zero.",
+   "more": "Baidu's Unlimited-SVG model is trending on Hugging Face, tagged as an image-text-to-text model using the deepseek_vl_v2 architecture. It has drawn 173 likes on the platform despite showing zero recorded downloads so far. The model is released under an MIT license and uses custom code alongside the transformers and safetensors libraries. No model card description or benchmark results were included in the available excerpt.",
+   "item_ids": [
+    "hf-trending:baidu/Unlimited-SVG"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:baidu/Unlimited-SVG",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "published": "2026-11-25T03:40:42+00:00",
+     "excerpt": "image-text-to-text, 173 likes, 0 downloads. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language, image-text-to-text, custom_code, license:mit, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-25T03:40:42+00:00"
+  },
+  {
+   "title": "Valve cancels February's Steam Next Fest amid flood of AI-made game demos",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ars Technica reports that Valve has canceled February's Steam Next Fest because its review process cannot keep up with a surge of AI-assisted game demos flooding the platform.",
+   "more": "Ars Technica reports that Valve has canceled the February edition of Steam Next Fest. The company says its platform review process cannot keep pace with a recent substantial increase in submitted games, many aided by AI tools. The report frames the glut of AI-assisted demos as the direct cause of the cancellation. No date for a future Next Fest was given.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "published": "2026-11-30T22:19:21+00:00",
+     "excerpt": "Platform review process can't keep up with \"the recent substantial increase in games.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T22:19:21+00:00"
+  },
+  {
+   "title": "SpaceXSI folds Cursor into new Grok Build brand, plans 10 GW of compute",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Decoder reports that SpaceXSI has absorbed Cursor into a new Grok Build brand, retiring the name it bought for $60 billion in August, with a rewritten Agents Window, multiplayer projects, and computer use.",
+   "more": "The Decoder reports that SpaceXSI has merged Cursor's AI coding tools into a new brand called Grok Build, retiring the Cursor name it acquired for $60 billion in August. The rebranded desktop app includes a completely rewritten Agents Window, multiplayer projects, and computer-use capability. The company also announced plans to expand its computing capacity to more than 10 GW and to launch its first Starmind satellite in 2027. No specific date was given for when Grok Build will fully replace Cursor for existing users.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43469"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43469",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+     "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+     "published": "2026-11-30T20:00:35+00:00",
+     "excerpt": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T20:00:35+00:00"
+  },
+  {
+   "title": "OpenAI countersues Apple, alleging trade secret theft and coercion",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI has countersued Apple, which earlier accused OpenAI of stealing trade secrets, alleging Apple instead took confidential information via a former OpenAI employee and used threats to undermine supplier relationships.",
+   "more": "The Verge reports that OpenAI filed a countersuit against Apple in California on Friday, months after Apple sued OpenAI over alleged theft of trade secrets. OpenAI's countersuit claims Apple obtained confidential information through a former OpenAI employee. The ChatGPT maker also accuses Apple of hindering competition and undermining supplier relationships through 'threats and coercion.' No ruling or further legal timeline was reported.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1046922"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1046922",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "published": "2026-11-30T19:14:07+00:00",
+     "excerpt": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T19:14:07+00:00"
+  },
+  {
+   "title": "Google's Antigravity lead Varun Mohan on agents reshaping software work",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's AI blog features Antigravity lead Varun Mohan discussing how AI agents are reshaping software engineering, though the available excerpt gives no further detail on his specific claims.",
+   "more": "Google published a blog post titled 'How agents are reshaping software engineering,' featuring Antigravity lead Varun Mohan. The available excerpt is limited to a photo caption describing Mohan, so no further detail on the post's specific claims or examples is available.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "How agents are reshaping software engineering",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+     "published": "2026-11-30T17:00:00+00:00",
+     "excerpt": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T17:00:00+00:00"
+  },
+  {
+   "title": "Newsletter publishes a visual guide to AI agent harnesses",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A newsletter post offering a visual guide to AI agent harnesses drew 241 points and 41 comments on Hacker News, though the excerpt gives no detail on which harnesses it covers.",
+   "more": "A post titled 'A Visual Guide to Agent Harnesses' was published on Maarten Grootendorst's newsletter and shared on Hacker News, where it drew 241 points and 41 comments. The available excerpt does not specify which agent harnesses or frameworks the guide covers.",
+   "item_ids": [
+    "hn:50702171"
+   ],
+   "items": [
+    {
+     "id": "hn:50702171",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "A Visual Guide to Agent Harnesses",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+     "published": "2026-11-30T16:45:17+00:00",
+     "excerpt": "241 points, 41 comments. Discussion: https://news.ycombinator.com/item?id=50702171"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T16:45:17+00:00"
+  },
+  {
+   "title": "Simon Willison builds a tool to track his Claude Code usage by week",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison built 'Week Progress,' a personal tool that visualizes how far through the week he is as a percentage, to compare against his Anthropic subscription allowance, which resets every Wednesday.",
+   "more": "Simon Willison describes building 'Week Progress,' a small personal tool. His Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quota usage as a percentage rather than by day. The tool visualizes his progress through the week as a percentage so he can compare it directly against his remaining Anthropic allowance. He notes being 72% through his allowance on a Monday at 2:30pm when he built it.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Nov/30/week-progress/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Nov/30/week-progress/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Week Progress",
+     "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+     "published": "2026-11-30T19:57:27+00:00",
+     "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T19:57:27+00:00"
+  },
+  {
+   "title": "DoorDash cuts LLM search costs 98% without losing accuracy",
+   "tags": [
+    "tools",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "DoorDash's engineering blog describes reducing LLM-powered search costs by 98% while maintaining accuracy, a post that drew 203 points and 173 comments on Hacker News.",
+   "more": "DoorDash's engineering team published a blog post describing how they reduced the cost of LLM-powered search by 98% without losing accuracy. The post generated significant discussion on Hacker News, drawing 203 points and 173 comments. The available excerpt does not detail the specific techniques used to cut costs.",
+   "item_ids": [
+    "hn:50703563"
+   ],
+   "items": [
+    {
+     "id": "hn:50703563",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+     "published": "2026-11-30T18:11:45+00:00",
+     "excerpt": "203 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50703563"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T18:11:45+00:00"
+  },
+  {
+   "title": "Hugging Face publishes 'State of Open Source' report for Fall 2026",
+   "tags": [
+    "open-source",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hugging Face published its Fall 2026 'State of Open Source' report, though the fetched excerpt did not include further detail on its findings.",
+   "more": "Hugging Face published a blog post titled 'State of Open Source on Hugging Face: Fall 2026.' The fetched excerpt for this post was empty, so no further detail on its contents, such as specific trends or statistics, is available here.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "published": "2026-11-30T22:15:02+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T22:15:02+00:00"
+  },
+  {
+   "title": "Amazon adds AI agents to productivity software that edit docs, slides",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ars Technica reports that Amazon is making a new push into productivity software, adding AI agents that can make edits and leave comments on documents, spreadsheets, and presentations.",
+   "more": "Ars Technica reports that Amazon is taking another shot at productivity software, this time built around AI agents. The agents can make edits and leave comments directly on documents, spreadsheets, and presentations. The report does not specify a product name, release date, or how it compares to competing office suites with similar AI features.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Amazon takes another shot at productivity software, this time with AI agents",
+     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "published": "2026-11-30T20:13:36+00:00",
+     "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T20:13:36+00:00"
+  },
+  {
+   "title": "China's new export rules may cut US access to robotics hardware",
+   "tags": [
+    "robotics",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ars Technica reports that China's new export rules could block US companies from accessing robotics hardware, with firms like Tesla still heavily dependent on China's robotics supply chain.",
+   "more": "Ars Technica reports that new export rules from China may block US access to robotics hardware. The report notes that US companies, including Tesla, still depend heavily on China's robotics supply chain. No specific list of restricted components or an effective date for the rules was given in the available excerpt.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "China’s new export rules may block US access to robotics hardware",
+     "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "published": "2026-11-30T22:07:30+00:00",
+     "excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T22:07:30+00:00"
+  },
+  {
+   "title": "Latent Space newsletter revisits 'Situational Awareness' two years on",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News newsletter reviews the 'Situational Awareness' essay two years on, assessing what it called correctly early, why the newsletter now expects an even faster 2027, and where investors still disagree with its forecasts.",
+   "more": "Latent Space's AI News newsletter published a retrospective on the 'Situational Awareness' essay, two years after it was first written. The piece assesses what the essay predicted correctly ahead of time. It argues that 2027 is now expected to move even faster than the essay anticipated. The newsletter also notes specific points where investors still disagree with its outlook, though the available excerpt does not detail them.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+     "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+     "published": "2026-11-30T22:02:40+00:00",
+     "excerpt": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T22:02:40+00:00"
+  }
+ ]
+}
