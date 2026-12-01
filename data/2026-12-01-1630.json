@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-01",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Unreleased Claude models find theoretical weakness in lattice cryptography",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic says unreleased Claude models made progress attacking a 14-year-old math problem behind lattice cryptography, the scheme meant to resist future quantum computers; the practical risk is currently low.",
+   "more": "The result follows days of speculation among AI and security researchers about a 'bombshell' cryptography finding from Anthropic. Unreleased Claude models reportedly attacked a longstanding math problem underlying lattice-based cryptography, which is designed to protect data against future quantum computer attacks. OpenAI research chief Mark Chen reportedly told staff in November to stop using AI on cryptography problems, warning a breakthrough in this area could 'melt the internet.' MIT Technology Review's assessment, however, is that the result is 'kind of fine' and not an immediate practical threat, since the attack isn't practical today. The episode highlights rising attention across labs to AI-assisted cryptography research.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1150237",
+    "decoder:https://the-decoder.com/?p=43473"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1150237",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "published": "2026-12-01T10:25:16+00:00",
+     "excerpt": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43473",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+     "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+     "published": "2026-12-01T10:37:11+00:00",
+     "excerpt": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weaknes"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T10:37:11+00:00"
+  },
+  {
+   "title": "DriveStreamBench benchmark tests VLMs on live driving video alerts",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "DriveStreamBench is a new benchmark testing whether vision-language driving assistants can monitor a live video stream and alert users when a specified condition occurs, rather than just analyzing pre-recorded clips.",
+   "more": "Existing driving-assistant benchmarks mostly evaluate perception and short-term reasoning on pre-recorded footage, leaving continuous, causal monitoring underexplored. DriveStreamBench specifically measures whether a vision-language model can watch an ongoing driving video and issue a calibrated alert once a user-defined condition is met. The benchmark targets streaming, causal evaluation rather than offline analysis. The available excerpt does not detail model performance or dataset scale.",
+   "item_ids": [
+    "hf-papers:2611.40972"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.40972",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+     "url": "https://huggingface.co/papers/2611.40972",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Semantic Forcing framework improves long-horizon AI video generation",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers propose Semantic Forcing, a streaming video-generation framework that models high-level semantic evolution to fix implausible scene transitions and repetitive motion in causal video diffusion models.",
+   "more": "Current causal video diffusion models used for streaming, interactive generation often produce implausible transitions between narrative events and repetitive behavior within a single event, the researchers say. Semantic Forcing addresses this by integrating explicit semantic-evolution modeling into the generation process. The framework uses an autoregressive component, though the excerpt does not detail its full architecture or evaluation results.",
+   "item_ids": [
+    "hf-papers:2611.41909"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.41909",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+     "url": "https://huggingface.co/papers/2611.41909",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive l"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "AAAWorld benchmark asks how close LLMs are to making AAA games",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "AAAWorld is a new benchmark of 1,001 games across 15 primary and 42 secondary genres, built to judge whether LLM-generated games are fun to play rather than merely runnable.",
+   "more": "The researchers argue that existing game-generation benchmarks lean on programmatic checks or LLM-as-judge scoring, missing the subjective, open-ended nature of actual player experience. AAAWorld instead uses a human-grounded, play-before-judge protocol across more than a thousand generated games spanning dozens of genres. The excerpt does not specify current model scores on the benchmark.",
+   "item_ids": [
+    "hf-papers:2611.38800"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.38800",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+     "url": "https://huggingface.co/papers/2611.38800",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge prot"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Study questions whether temporal grounding actually helps video reasoning",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, ReliaNeedle, tests whether video-reasoning models' answers truly depend on the video spans they claim support them, finding this 'grounding reliance' unclear in current systems.",
+   "more": "Temporally Grounded Reasoning models predict a supporting video span before answering a question, but it has been unclear whether the final answer actually depends on that span. Existing benchmarks weren't designed to measure this dependence, which the authors call grounding reliance. ReliaNeedle is a controlled needle-in-a-haystack benchmark where correct answers require the visual evidence inside the annotated span, letting researchers measure reliance without ground-truth spans for every case.",
+   "item_ids": [
+    "hf-papers:2611.37452"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.37452",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "When Does Temporal Grounding Help Video Reasoning?",
+     "url": "https://huggingface.co/papers/2611.37452",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth s"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "LiT proposes more efficient continual learning for personal AI agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "LiT targets the high computational cost of continually updating LLM-based personal agents with parameter-efficient methods like LoRA, so models keep learning new tasks without forgetting old ones.",
+   "more": "As LLMs increasingly act as personal agents, they need to keep acquiring new knowledge while retaining what they already learned, a problem continual learning aims to solve. Parameter-efficient methods such as LoRA have become popular for this because of their lower compute cost. However, sequentially updating these adapters introduces its own difficulties, which LiT is designed to address; the available excerpt cuts off before describing LiT's specific method.",
+   "item_ids": [
+    "hf-papers:2611.41224"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.41224",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+     "url": "https://huggingface.co/papers/2611.41224",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "ThinkerBell adds reasoning step before AI edits video motion",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "ThinkerBell pairs a vision-language-track reasoner with a video generator so track-conditioned motion edits are informed by understanding intended motion, not just raw point trajectories.",
+   "more": "Video motion editing changes how an object or camera moves in a source video while keeping its content intact, typically guided by sparse point trajectories marking the target motion. Prior methods treat those trajectories as pure geometric constraints and let the generator infer the implied motion, which breaks down on complex edits. ThinkerBell instead first interprets the sparse tracks using a dedicated vision-language-track reasoning component before generation begins. The excerpt does not detail how the reasoner and generator are trained together or report quantitative results.",
+   "item_ids": [
+    "hf-papers:2611.40295"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.40295",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+     "url": "https://huggingface.co/papers/2611.40295",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them only as geometric constraints and leave the generator to infer what motion they imply, which fails under complex edits. We propose to understand the sparse tracks before generation. ThinkerBell couples a vision-language-track reasoner (VLT) to a video generator. We propose VLT, trai"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "India leads $27M round for AI model startup Soket amid US VC doubts",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Soket AI raised $27 million in a round led by Indian investors after some venture capitalists doubted its ambitions, and is already in talks to raise over $200 million more.",
+   "more": "Soket AI aims to build a trillion-parameter AI model by 2027, an ambition that reportedly made some VCs hesitant to back the company. Despite that, Indian investors stepped up to lead this $27 million round. The company is now in talks to raise more than $200 million in further funding to pursue that goal.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193407"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193407",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "published": "2026-12-01T08:30:00+00:00",
+     "excerpt": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T08:30:00+00:00"
+  },
+  {
+   "title": "AI rollup Aries Global secures $500M non-dilutive funding from General Catalyst",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Aries Global, which buys and overhauls established software companies with AI, landed $500 million in non-dilutive funding from General Catalyst to pursue larger acquisitions.",
+   "more": "Aries Global's business model is to acquire established software companies and rework them using AI. The new $500 million in non-dilutive funding comes from General Catalyst. The company plans to use the capital to pursue much larger deals than before.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193649"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193649",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+     "published": "2026-12-01T08:00:00+00:00",
+     "excerpt": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "title": "Youtu-VL 2.0 debuts native multimodal MoE model with routing, memory",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Youtu-VL 2.0 is a new native multimodal Mixture-of-Experts model, pretrained as Youtu-VL2.0-32B-A4B-Base, that routes vision and language through a shared autoregressive decoder.",
+   "more": "The model feeds visual features from a Qwen3-VL vision transformer into a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. It pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and uses four-stream gated residual connections to regulate information flow across depth. The paper frames this as a way to balance cross-modal fusion, though the excerpt cuts off before detailing benchmark results or release plans for the weights.",
+   "item_ids": [
+    "hf-papers:2611.40926"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.40926",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+     "url": "https://huggingface.co/papers/2611.40926",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusio"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Hetzner launches an Inference API for AI inference hosting",
+   "tags": [
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hetzner, the European hosting provider, launched an Inference API, according to a Hacker News submission that drew 210 points and 75 comments.",
+   "more": "The product is Hetzner's new Inference API, a hosted API for running AI inference workloads. The Hacker News discussion generated significant engagement, with 210 points and 75 comments, though the submission's excerpt does not detail pricing, supported models, or regions.",
+   "item_ids": [
+    "hn:50712416"
+   ],
+   "items": [
+    {
+     "id": "hn:50712416",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Hetzner Inference API",
+     "url": "https://www.hetzner.com/ai/inference-api/",
+     "published": "2026-12-01T08:51:47+00:00",
+     "excerpt": "210 points, 75 comments. Discussion: https://news.ycombinator.com/item?id=50712416"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T08:51:47+00:00"
+  },
+  {
+   "title": "'Blade Runner 2099' profiled by Wired for its cast and no-AI visual style",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired published two features on 'Blade Runner 2099': one on stars Hunter Schafer and Michelle Yeoh, and another on how the show's 'sunshine noir' look was achieved without AI.",
+   "more": "One Wired piece covers stars Hunter Schafer and Michelle Yeoh and the energy they bring to the new 'Blade Runner 2099' series. The other goes behind the scenes with showrunner Silka Luisa, who wanted the show's visual style to have a distinct 'sunshine noir' look, following the different approaches original directors Ridley Scott and Denis Villeneuve took in the two earlier films. Notably, the piece reports that no AI was used to achieve that look.",
+   "item_ids": [
+    "wired-ai:6ad90deddbd0f7e118135aba",
+    "wired-ai:6ad2a2c6ed537a678394d002"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6ad90deddbd0f7e118135aba",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+     "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+     "published": "2026-12-01T11:00:00+00:00",
+     "excerpt": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic."
+    },
+    {
+     "id": "wired-ai:6ad2a2c6ed537a678394d002",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+     "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+     "published": "2026-12-01T11:00:00+00:00",
+     "excerpt": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T11:00:00+00:00"
+  }
+ ]
+}
