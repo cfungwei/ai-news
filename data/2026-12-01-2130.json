@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-01",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Cursor's rename to \"Grok Build\" under xAI/SpaceX draws online mockery",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely shared quote mocked the renaming of Cursor's \"Grok Build\" tool amid xAI's shifting corporate structure under SpaceX, highlighting confusion from repeated rebranding.",
+   "more": "The quoted commentary jokes about tracking the lineage from Cursor to Grok Build, and from xAI to SpaceXAI to SpaceXSI, reflecting rapid and repeated corporate renaming around Elon Musk's AI ventures. It appears tied to Cursor having rebranded a tool as \"Grok Build\" under the xAI/SpaceX umbrella. Specifics of what the renamed tool does differently, if anything, aren't detailed in the excerpt. The post is commentary/reaction rather than an official company announcement.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Josh Dunsterville",
+     "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "published": "2026-12-01T16:10:18+00:00",
+     "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T16:10:18+00:00"
+  },
+  {
+   "title": "GITEX Global 2026 to bring US, European, and Chinese tech firms together in Dubai",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "GITEX Global runs December 7–11 in Dubai, drawing over 6,000 exhibitors including Microsoft, Nvidia, Huawei, and Chinese robotics makers to a venue where US and Chinese tech rivals still share floor space.",
+   "more": "The event is expected to draw around 200,000 industry visitors, making it one of the largest tech trade shows globally. Its notable feature this year is that US firms like Microsoft and Nvidia will exhibit alongside Chinese competitors such as Huawei, a geopolitical overlap increasingly rare at other tech events amid US-China tensions. The Decoder says it will report from the show floor. Specific announcements expected at the event were not detailed.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43491"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43491",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+     "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+     "published": "2026-12-01T16:01:18+00:00",
+     "excerpt": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become rare at tech events. THE DECODER will be reporting on the ground. The article GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap appeared first "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T16:01:18+00:00"
+  },
+  {
+   "title": "FoodMarble raises $8.9M for AI-powered gut microbiome breath testing",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "FoodMarble raised $8.9 million for its breath-testing device and app that use AI to give users insight into how their gut responds to different foods.",
+   "more": "The startup's product combines a connected breath-testing device with an app and a clinical version used by healthcare professionals across the U.S. AI is used to interpret breath test data and surface patterns in how a person's gut responds to specific foods. The funding will likely support further development of both the consumer and clinical product lines. Details on the investors or valuation were not included.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193271"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193271",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "published": "2026-12-01T14:00:00+00:00",
+     "excerpt": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T14:00:00+00:00"
+  },
+  {
+   "title": "OpenAI struggles to close $20B round as investors balk at valuation, losses",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is reportedly having trouble closing its $20 billion funding round, with its target valuation cut from $1.4 trillion to $1.25 trillion as investors weigh its losses.",
+   "more": "The report says investors have grown hesitant following Anthropic's $100 billion IPO, prompting OpenAI to extend its fundraising deadline. OpenAI is said to be spending $13.5 billion a quarter, nearly 24 times Anthropic's spend rate, alongside a reported $13.5 billion quarterly loss figure cited in the piece. The valuation cut suggests softening investor appetite relative to earlier in the fundraising process. It's unclear when or whether the round will close at the new terms.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43484"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43484",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+     "published": "2026-12-01T13:29:36+00:00",
+     "excerpt": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much as Anthropic. The article OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T13:29:36+00:00"
+  },
+  {
+   "title": "Valve cancels February 2027 Steam Next Fest over flood of AI-generated games",
+   "tags": [
+    "industry",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Valve canceled its Steam Next Fest indie showcase planned for February 2027, citing a surge in game and content submissions it attributes partly to AI-generated \"slop.\"",
+   "more": "Valve said it needs more time to improve its build review process in response to a substantial increase in submissions, and is shifting focus there instead of running the showcase. The company didn't specify how much of the increase comes from AI-assisted or AI-generated games specifically. It's the latest sign of platforms struggling to keep pace with AI-driven content volume. No date was given for when Next Fest showcases might resume.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1047879"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1047879",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+     "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "published": "2026-12-01T11:48:41+00:00",
+     "excerpt": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T11:48:41+00:00"
+  },
+  {
+   "title": "Allen Institute releases DR Tulu 2, an open deep research agent",
+   "tags": [
+    "agents",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Allen Institute for AI introduced DR Tulu 2, an open deep research agent trained across diverse simulated environments to carry out multi-step research tasks.",
+   "more": "The blog post bills DR Tulu 2 as an openly released successor in the Tulu line, focused on deep research capability rather than general chat. Training reportedly used a variety of simulated environments to teach the agent research-style behavior. The post does not detail specific benchmark comparisons or release licensing terms in the excerpt available. It's unclear how it compares to other open research agents on standard evaluations.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/allenai/dr-tulu2"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/allenai/dr-tulu2",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+     "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+     "published": "2026-12-01T15:56:55+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T15:56:55+00:00"
+  },
+  {
+   "title": "IBM Research describes lessons from VAKRA for its CUGA agent harness",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "IBM Research published a post on \"harness engineering through configuration,\" detailing what building the VAKRA system taught the team behind its CUGA agent harness.",
+   "more": "The post frames agent harness design as a configuration problem, drawing on experience from the VAKRA project to inform changes to CUGA. It appears aimed at developers building or configuring agent harnesses rather than end users of a specific product. Specifics on what configuration changes were made are not available in the excerpt. No release or availability details were included.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+     "published": "2026-12-01T15:50:26+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T15:50:26+00:00"
+  },
+  {
+   "title": "OpenAI's Codex gains browser and desktop control for autonomous web app testing",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's Codex coding agent can now control a browser and desktop within Codex Cloud, letting it build and test web apps without manual intervention.",
+   "more": "The update gives Codex the ability to drive a browser and desktop environment directly inside Codex Cloud, rather than just editing and running code. This is aimed at letting the agent verify its own work by interacting with a running web app the way a person would. It's part of a broader trend of coding agents gaining more autonomous testing and verification abilities. Specific availability and rollout details weren't included in the brief writeup.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43478"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43478",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+     "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+     "published": "2026-12-01T12:28:12+00:00",
+     "excerpt": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T12:28:12+00:00"
+  },
+  {
+   "title": "Mistral details Voxtral Transcribe 3's transcription and diarization architecture",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral published a technical deep dive on Voxtral Transcribe 3, its speech model for fast, accurate, real-time transcription and diarization across more than 50 languages.",
+   "more": "The post explains how Voxtral Transcribe 3 achieves state-of-the-art results on transcription and speaker diarization benchmarks. Mistral says the model is built for real-time use at scale across a large set of languages, targeting a global audience. The write-up focuses on architecture and training choices behind the system rather than new benchmark numbers beyond those already claimed at launch. It does not specify pricing or availability details.",
+   "item_ids": [
+    "mistral:https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+   ],
+   "items": [
+    {
+     "id": "mistral:https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+     "source": "mistral",
+     "source_name": "Mistral",
+     "title": "Voxtral Transcribe 3: Under the hood.",
+     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+     "published": "2026-12-01T12:00:23+00:00",
+     "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T12:00:23+00:00"
+  },
+  {
+   "title": "IBM's Granite Docling v2 2B document-parsing model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "IBM's granite-docling-v2-2b, a 2B-parameter image-text-to-text model for document conversion and layout analysis, is trending on Hugging Face with over 600 downloads.",
+   "more": "The model is tagged for OCR, document parsing, document conversion, layout analysis, and table recognition, built on the Granite Docling architecture. It has gathered 210 likes and 602 downloads on Hugging Face so far. As an openly released model, it's aimed at developers building document-understanding pipelines. No additional benchmark details were included in the listing.",
+   "item_ids": [
+    "hf-trending:ibm-granite/granite-docling-v2-2b"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:ibm-granite/granite-docling-v2-2b",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: ibm-granite/granite-docling-v2-2b",
+     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+     "published": "2026-11-23T14:03:57+00:00",
+     "excerpt": "image-text-to-text, 210 likes, 602 downloads. Tags: transformers, safetensors, granite_docling, image-text-to-text, granite, docling, doclang, ocr, document-parsing, document-conversion, layout-analysis, table-recognition"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-23T14:03:57+00:00"
+  },
+  {
+   "title": "MIT Technology Review explores probabilistic computing and AI agent security",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review published two pieces: one on probabilistic \"cognitive network\" computing for agentic AI workloads, another on securing enterprises against ungoverned AI agent actions.",
+   "more": "The first piece argues that classical binary computing, built for deterministic tasks, is a poor fit for the ambiguous, probabilistic workloads of agentic AI, robotics, and molecular simulation, and discusses alternative \"cognitive network\" approaches. The second describes a scenario where an AI agent pulls from internal files, CRM data, and email to prepare a briefing, but no one can verify which systems, identities, or permissions it used. Both pieces read as sponsored or thought-leadership content rather than news of a specific launch. Neither names concrete products or vendors in the available excerpt.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1148615",
+    "mit-tr-ai:https://www.technologyreview.com/?p=1149847"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1148615",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Building the next cognitive network",
+     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+     "published": "2026-12-01T15:00:00+00:00",
+     "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
+    },
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1149847",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Securing the enterprise with AI detection and response",
+     "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+     "published": "2026-12-01T13:00:00+00:00",
+     "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T15:00:00+00:00"
+  },
+  {
+   "title": "Two AI research papers posted to Hugging Face: VAE latent diffusion and visual agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hugging Face's Daily Papers listed two new preprints: one on using diffusion transformer guidance to train better VAE latent spaces, another surveying visual agents aimed at recursive self-improvement.",
+   "more": "The first paper, GuaVAE, investigates whether diffusion transformers can supervise their own VAE tuning using classifier-free guidance signals, instead of relying on external encoders like DINO to improve latent diffusion spaces. The second paper surveys \"visual agents,\" systems that ground reasoning, planning, and tool use in images, video, and interactive feedback, framing recent advances toward agents capable of recursive self-improvement in visual domains. Both are overview or methods papers rather than product announcements. Neither excerpt includes concrete benchmark results.",
+   "item_ids": [
+    "hf-papers:2611.41506",
+    "hf-papers:2611.41879"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.41506",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+     "url": "https://huggingface.co/papers/2611.41506",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent spaces through VAE tuning. Prior work has shown that classifier-free guidance (CFG) can enhance internal DiT features, making them effective targets for representation alignment d"
+    },
+    {
+     "id": "hf-papers:2611.41879",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+     "url": "https://huggingface.co/papers/2611.41879",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as sys"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Google expands publisher tools as AI search traffic cuts into referrals",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is expanding its 'Favorites' feature and publisher profiles, and adding detailed analytics for AI Search traffic, as publishers grapple with declining search referrals.",
+   "more": "The expansion gives publishers more visibility into how their content performs within Google's AI-driven search experiences. It comes as publishers have reported falling traffic from traditional search results as AI-generated answers reduce the need to click through. The new analytics are meant to help publishers understand their standing specifically within AI Search rather than classic search. No specific metrics on the scale of the traffic decline were given.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193873"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193873",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "published": "2026-12-01T16:01:24+00:00",
+     "excerpt": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T16:01:24+00:00"
+  },
+  {
+   "title": "YouTube uses AI to personalize year-end viewing recaps",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "YouTube built this year's personalized year-end recap feature using AI to surface patterns in users' viewing history while trying to avoid feeling creepy.",
+   "more": "Developers reportedly relied heavily on AI models to turn large viewing-history datasets into individualized narratives for each user's recap. The piece notes the team's explicit effort to keep the personalization from feeling invasive despite drawing on detailed viewing data. It doesn't specify which models or techniques were used to generate the recaps. Rollout scope and timing for the recap feature aren't detailed.",
+   "item_ids": [
+    "wired-ai:6b0db39236ddeb589ef175c5"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0db39236ddeb589ef175c5",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+     "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+     "published": "2026-12-01T14:00:00+00:00",
+     "excerpt": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T14:00:00+00:00"
+  },
+  {
+   "title": "Jensen Huang testifies to Congress, defends China chip sales and denies spy ties",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia CEO Jensen Huang testified before Congress, defending sales of AI chips to China and denying his relationship with a suspected Chinese intelligence asset violated national security rules.",
+   "more": "Huang's opening remarks, in which he said he \"did not believe\" Alice Huang was a spy or a Chinese asset, came as part of testimony on Capitol Hill over national security concerns tied to his dealings with former Megaspeed contacts. Lawmakers pressed him on whether Nvidia's chip exports to China violate export controls. Huang pushed back, defending the company's China strategy as consistent with the law. It's unclear whether the testimony will lead to new restrictions on Nvidia's China sales.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048093",
+    "techcrunch-ai:https://techcrunch.com/?p=3193921"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048093",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "published": "2026-12-01T15:21:28+00:00",
+     "excerpt": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193921",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Huang defends China chip strategy, denies national security violations",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "published": "2026-12-01T15:10:22+00:00",
+     "excerpt": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T15:21:28+00:00"
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy, a space-ready AI server for SpaceX satellites",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia revealed Kyber Galaxy, an AI server system co-designed with SpaceX that packs 72 Rubin GPUs and 36 Vera CPUs for solar-powered satellites launching next year.",
+   "more": "Nvidia says Kyber Galaxy matches the compute density of ground-based racks while fitting into about a third of the space, using cableless, space-hardened design. The system is built on Nvidia's Vera Rubin architecture and is slated to launch into orbit with SpaceX next year. Some lenders are reportedly wary of accepting AI chips sent into orbit as loan collateral, complicating the financing picture around orbital data centers. Details on launch timing and total deployment scale are still unclear.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1047999",
+    "decoder:https://the-decoder.com/?p=43476"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1047999",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+     "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+     "published": "2026-12-01T14:55:32+00:00",
+     "excerpt": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43476",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+     "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+     "published": "2026-12-01T12:31:34+00:00",
+     "excerpt": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collatera"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T14:55:32+00:00"
+  },
+  {
+   "title": "Fincher, Morissette, and Atwood draw fan backlash over AI use admissions",
+   "tags": [
+    "other",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Director David Fincher and singer Alanis Morissette faced fan hostility after admitting they use AI tools, part of a wider pattern of creative figures facing backlash for AI use.",
+   "more": "Fans reacted with anger and a sense of betrayal to the admissions, which the piece frames as part of a broader trend among artists and creatives. Margaret Atwood is also named among those facing pushback, though the specific nature of her AI use isn't detailed in the excerpt. The piece doesn't specify which AI tools were used or for what purpose. It reflects ongoing tension between audiences and creators over AI's role in creative work.",
+   "item_ids": [
+    "wired-ai:6b0db3dcdc373bac06479ed2"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0db3dcdc373bac06479ed2",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+     "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+     "published": "2026-12-01T16:08:37+00:00",
+     "excerpt": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T16:08:37+00:00"
+  },
+  {
+   "title": "Linux kernel maintainers flag AI-generated Squashfs patches for style and quality issues",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Linux kernel mailing list thread on fixing \"a lot of AI issues and AI style issues\" in the Squashfs filesystem drew 192 points and 145 comments on Hacker News.",
+   "more": "The thread centers on cleaning up problems in Squashfs code attributed to AI-generated contributions, covering both functional issues and stylistic ones inconsistent with kernel conventions. It reflects growing friction in open-source projects over the quality and review burden of AI-assisted or AI-generated patches. The specific fixes being proposed aren't detailed beyond the mailing list link. It's unclear how widespread the AI-related issues are across the rest of the codebase.",
+   "item_ids": [
+    "hn:50713966"
+   ],
+   "items": [
+    {
+     "id": "hn:50713966",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "published": "2026-12-01T12:13:00+00:00",
+     "excerpt": "192 points, 145 comments. Discussion: https://news.ycombinator.com/item?id=50713966"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T12:13:00+00:00"
+  }
+ ]
+}
