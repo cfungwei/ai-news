@@ -1,0 +1,923 @@
+{
+ "date": "2026-12-02",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic's RSA research paper sparks encryption-cracking rumors, then gets debunked",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Speculation spread that an internal Anthropic AI model had cracked 2048-bit RSA encryption, but Anthropic's actual research paper describes a new algorithm that is, in practice, wildly impractical.",
+   "more": "The rumor mill ran for days over claims that an Anthropic model had broken RSA, a standard underlying internet, financial, and cryptocurrency security. Once Anthropic's paper was published, explainer coverage clarified that the algorithm it describes is real but not a practical threat to current encryption. The excerpts do not give technical specifics of the algorithm itself.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048360",
+    "ars-ai:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048360",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Anthropic seemed poised to end privacy — then its research dropped",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "published": "2026-12-01T21:07:43+00:00",
+     "excerpt": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]"
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "published": "2026-12-01T19:17:08+00:00",
+     "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T21:07:43+00:00"
+  },
+  {
+   "title": "Paper reframes video generation models as \"generative renderers\" guided by external specs",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper argues video generation systems are splitting back into separate \"what happens\" and \"how it looks\" stages, with models acting as renderers guided by prompts, reference images, or simulator output.",
+   "more": "The paper draws an analogy to computer graphics, where scene construction and rendering are traditionally separate steps that early text-to-video models had merged into one. It describes upstream signals, such as detailed prompts, reference clips, or spatial proxies from game engines and simulators, increasingly specifying what a video contains, leaving the model to fill in visual detail. The excerpt does not specify which systems or benchmarks the paper surveys.",
+   "item_ids": [
+    "hf-papers:2612.02428"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02428",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+     "url": "https://huggingface.co/papers/2612.02428",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We ca"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "Sage-Interaction model pairs real-time conversation with background task execution",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present Sage-Interaction, an \"omni\" AI model that holds full-duplex conversations while delegating longer tasks to run asynchronously in the background, aimed at assistants for daily life and scientific work.",
+   "more": "The model combines full-duplex communication with agentic task delegation, letting it respond conversationally while a task continues executing separately. To train it, the researchers built a role-playing multi-agent system that generates interaction data from scenarios such as travel planning. The excerpt does not give benchmark results or comparisons to other interaction models.",
+   "item_ids": [
+    "hf-papers:2612.02084"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02084",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+     "url": "https://huggingface.co/papers/2612.02084",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "VideoRSI proposes self-verification method for code-to-video generation",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper, VideoRSI, introduces a way for AI coding agents to verify and self-improve at generating 3D scene code that video models render, addressing the difficulty of checking such outputs automatically.",
+   "more": "In the approach, an LLM director writes a 3D scene program that a video model renders, and the paper asks what should be verified and how to make that verification reliable enough for self-improvement. It observes that the generator treats the programmed scene as a hard constraint while treating the text prompt as a softer guide for appearance. The excerpt is cut off before describing the verification method's results.",
+   "item_ids": [
+    "hf-papers:2611.38151"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.38151",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+     "url": "https://huggingface.co/papers/2611.38151",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: pro"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "CohereWorld adds rewards to keep interactive world models spatially consistent",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new reinforcement-learning framework, CohereWorld, targets interactive video world models' tendency to lose track of scene geometry and identity as a viewpoint changes or exploration continues over time.",
+   "more": "CohereWorld introduces two reward signals during post-training: a Cross-Action Branch Consistency Reward that aligns scene content across different action branches sharing the same history, and a Long-Horizon Loop Consistency Reward that checks scene recall after extended exploration. The excerpt does not provide quantitative results.",
+   "item_ids": [
+    "hf-papers:2612.02452"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02452",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+     "url": "https://huggingface.co/papers/2612.02452",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene rec"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "MemJev gives robot policies a recurrent visual memory for long tasks",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new system, MemJev, adds a high-level memory module to an open-source vision-language model so robots can recall past observations when choosing their next subgoal, without retraining the action policy.",
+   "more": "The memory system is built on an open-source vision-language variant of a decision-making model called Jev, and is designed to maintain and query a compact representation of growing visual history at bounded computational cost. Once a high-level decision is made, a separately pretrained action policy executes it from the current observation. The excerpt does not report evaluation results.",
+   "item_ids": [
+    "hf-papers:2611.35688"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.35688",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+     "url": "https://huggingface.co/papers/2611.35688",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it from the current observation without retraining. The remaining challenge is to maintain and efficiently query a compact representation of the growing visual history at bounded cost. We present MemJev, a high-level memory system built on an open-source vision-language variant of Jev, a decision-makin"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "LeanWAM trims the imagination step in training world action models",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper, LeanWAM, proposes a more efficient way to train world action models, which pair robot action prediction with predictions of how a scene will visually evolve, by reducing that imagination step.",
+   "more": "World action models typically use pretrained video generation backbones to couple action prediction with future visual dynamics modeling, letting policies anticipate how an environment may change. The paper argues this future-prediction training objective, while common across such models, can be made leaner without losing its benefit. The excerpt is cut off before detailing the proposed method or its results.",
+   "item_ids": [
+    "hf-papers:2612.02077"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02077",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+     "url": "https://huggingface.co/papers/2612.02077",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the cu"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "Researchers propose AgentDoG2 framework to curb agent safety risks in long tasks",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces AgentDoG2, a framework for identifying and mitigating emergent safety risks in AI agents that execute long, multi-step tasks. It extends existing safety taxonomies and testing tools to catch subtler failure modes.",
+   "more": "The paper updates existing agentic safety taxonomies to account for risks that emerge specifically during long-horizon execution, introducing a benchmark called ATBench-Pro to test for them. The authors also built a tool called ManipulationArena and describe a new category of \"goal manipulation\" risk. The excerpt is cut off before detailing how effective the proposed mitigations are.",
+   "item_ids": [
+    "hf-papers:2611.41434"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.41434",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+     "url": "https://huggingface.co/papers/2611.41434",
+     "published": "2026-12-01T00:00:00+00:00",
+     "excerpt": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "title": "Amazon releases Ergo, its first open-weight model, as a US rival to Chinese models",
+   "tags": [
+    "models",
+    "open-source",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Amazon launched Ergo, a 1.1T-parameter mixture-of-experts open-weight model it pitches as a homegrown US rival to top Chinese open models, built to keep enterprise data off proprietary model makers' servers.",
+   "more": "Amazon says Ergo leads US open-weight models on coding benchmarks like DeepSWE (74.2%) and FrontierSWE v2 (31.5%), though it still trails top Chinese models such as Kimi K3.1 Pro. The license isn't fully open: resellers with more than $20 million in revenue need a separate agreement with Amazon. Coverage described the model, reported as a 1.1T-total/55B-active-parameter mixture-of-experts system, as protecting enterprise \"exhaust\" data and as AWS's entry into the open-weight race. The release drew heavy discussion on Hacker News, where Amazon's own announcement post passed 1,200 points.",
+   "item_ids": [
+    "hf-trending:Amazon-FMR/Ergo",
+    "techcrunch-ai:https://techcrunch.com/?p=3193377",
+    "wired-ai:6b0ded8778f181a2cf2ef4aa",
+    "decoder:https://the-decoder.com/?p=43510",
+    "latent-space:urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
+    "hn:50718410",
+    "hn:50718402"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:Amazon-FMR/Ergo",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "published": "2026-11-23T19:59:25+00:00",
+     "excerpt": "text-generation, 903 likes, 41 downloads. Tags: transformers, safetensors, ergo, text-generation, conversational, moe, coding, en, base_model:Amazon-FMR/Ergo-bf16, base_model:quantized:Amazon-FMR/Ergo-bf16, license:other, eval-results"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193377",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "published": "2026-12-01T17:45:00+00:00",
+     "excerpt": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+    },
+    {
+     "id": "wired-ai:6b0ded8778f181a2cf2ef4aa",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+     "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+     "published": "2026-12-01T17:35:16+00:00",
+     "excerpt": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43510",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+     "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+     "published": "2026-12-01T20:34:41+00:00",
+     "excerpt": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need a separate agreement with Amazon. The article Amazon pitches open-weight model Ergo against China's"
+    },
+    {
+     "id": "latent-space:urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+     "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+     "published": "2026-12-02T00:02:51+00:00",
+     "excerpt": "December 1, 2026 — Amazon, the open frontier lab?"
+    },
+    {
+     "id": "hn:50718410",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "published": "2026-12-01T17:52:57+00:00",
+     "excerpt": "176 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=50718410"
+    },
+    {
+     "id": "hn:50718402",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "published": "2026-12-01T17:52:30+00:00",
+     "excerpt": "1286 points, 523 comments. Discussion: https://news.ycombinator.com/item?id=50718402"
+    }
+   ],
+   "coverage": 6,
+   "newest": "2026-12-02T00:02:51+00:00"
+  },
+  {
+   "title": "Mistral releases open multimodal embedding model that rivals six-times-larger systems",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral launched Mistral Multimodal Embed (code-named Clipstral), its first open embedding model, which maps images, video, and text into a shared vector space and reportedly matches systems six times its size.",
+   "more": "The 1B-parameter model supports tasks like video-text, text-to-video, and image-text retrieval, and is released under an open license on Hugging Face. The Hugging Face listing shows early traction at 263 likes and 932 downloads. The excerpt does not detail the benchmarks used to claim parity with larger systems.",
+   "item_ids": [
+    "hf-trending:mistralai/Mistral-Multimodal-Embed-1B",
+    "decoder:https://the-decoder.com/?p=43518"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:mistralai/Mistral-Multimodal-Embed-1B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: mistralai/Mistral-Multimodal-Embed-1B",
+     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+     "published": "2026-11-18T10:39:58+00:00",
+     "excerpt": "feature-extraction, 263 likes, 932 downloads. Tags: transformers, safetensors, mistral_contrastive, video-text-retrieval, text-to-video-retrieval, image-text-retrieval, zero-shot-classification, contrastive, embeddings, multilingual, custom_code, sentence-transformers"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43518",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+     "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+     "published": "2026-12-01T21:12:55+00:00",
+     "excerpt": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T21:12:55+00:00"
+  },
+  {
+   "title": "DeepMind researchers detail how Gemini 4 was built to handle real engineering work",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a podcast interview, Google DeepMind's Melvin Johnson and Omar Sanseviero discussed how Gemini 4 was developed to perform genuine software engineering tasks, crediting it with returning DeepMind to the frontier.",
+   "more": "The conversation, recorded at AI Engineer CODE, covers the engineering choices behind Gemini 4's task-handling abilities, with an accompanying annotated video containing demos and slides. The excerpt does not detail specific benchmarks or technical approaches discussed.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+     "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+     "published": "2026-12-01T20:18:12+00:00",
+     "excerpt": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:18:12+00:00"
+  },
+  {
+   "title": "Nvidia unveils Nemotron 4 open model family for long-running coding agents",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia announced the Nemotron 4 family of open, multimodal AI models at GTC, built with AI labs and cybersecurity firms for long-running code and knowledge agents, claiming up to 5x higher throughput.",
+   "more": "The models aim to stay fast even as context windows grow, and the first variant, Nemotron 4 Super, is set to ship in early 2027. Nvidia developed the family in partnership with other AI labs and cybersecurity companies, though the excerpt doesn't name specific partners.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43495"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43495",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+     "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+     "published": "2026-12-01T17:08:05+00:00",
+     "excerpt": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T17:08:05+00:00"
+  },
+  {
+   "title": "DeepMind releases CellGemma to predict how cells respond, aiding cancer research",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind introduced CellGemma, a model aimed at predicting cell responses to interventions, intended to help accelerate cancer research, according to a new DeepMind blog post.",
+   "more": "Google DeepMind announced CellGemma in a blog post framed around accelerating cancer research by predicting how cells respond to interventions. No further detail was available in the excerpt for this item.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "published": "2026-12-01T17:01:46+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T17:01:46+00:00"
+  },
+  {
+   "title": "Simon Willison argues code-driven AI illustrations beat plain image-model outputs",
+   "tags": [
+    "tools",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed post argues that AI illustrations generated via code are more useful in practice than images produced directly by image-generation models, drawing over 100 points on Hacker News.",
+   "more": "The piece, by Simon Willison, makes the case for a code-driven approach to generating illustrations rather than relying solely on diffusion-style image models. It attracted significant Hacker News discussion, with 104 points and 64 comments at time of writing.",
+   "item_ids": [
+    "hn:50724017"
+   ],
+   "items": [
+    {
+     "id": "hn:50724017",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Code-driven AI illustrations are more useful than images from image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "published": "2026-12-02T01:56:11+00:00",
+     "excerpt": "104 points, 64 comments. Discussion: https://news.ycombinator.com/item?id=50724017"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T01:56:11+00:00"
+  },
+  {
+   "title": "Datasette 1.0a46 adds support for large CSV imports",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison's Datasette project shipped version 1.0a46, adding large CSV import support as the first entry in a daily \"Datasette Advent\" video series running through December.",
+   "more": "The release also lets row pages list incoming many-to-one foreign key rows, similar to an earlier many-to-many feature, shown in the example of a legislators database page. Willison plans to publish a short video each day through Christmas demonstrating a new Datasette or plugin-ecosystem feature, starting with this large CSV import capability.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "simonw:https://simonwillison.net/2026/Dec/1/datasette-2/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+     "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+     "published": "2026-12-01T23:59:01+00:00",
+     "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. Y"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/1/datasette-2/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette 1.0a46",
+     "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+     "published": "2026-12-01T23:08:10+00:00",
+     "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T23:59:01+00:00"
+  },
+  {
+   "title": "Astral's ty type checker for Python hits 1.0, now used in production at OpenAI",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Astral's fast Python type checker, ty, reached version 1.0 and is now recommended for production use, serving as OpenAI's default type checker across millions of lines of code.",
+   "more": "OpenAI's internal migration to ty reportedly produced a median 24x speedup and a 73% reduction in peak memory usage compared to its previous type checker. ty has built-in support for Django when the django-types package is also installed.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/1/ty/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/1/ty/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "ty 1.0",
+     "url": "https://simonwillison.net/2026/Dec/1/ty/",
+     "published": "2026-12-01T21:53:09+00:00",
+     "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T21:53:09+00:00"
+  },
+  {
+   "title": "Google Search Console adds reporting on AI Overviews and AI Mode traffic",
+   "tags": [
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google added four new Search Console features letting website owners see how much traffic AI-powered search sends them, including impression, click, and CTR data broken out for AI query groups.",
+   "more": "The new AI query groups show impression share, clicks, and click-through rate specifically for generative AI search features. New AI reports also cover YouTube, Instagram, TikTok, and X, while Property Groups combine all channels into one overview for publishers and brands.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43507"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43507",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+     "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+     "published": "2026-12-01T20:36:00+00:00",
+     "excerpt": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:36:00+00:00"
+  },
+  {
+   "title": "Google Antigravity adds tools for scientific data curation and citation verification",
+   "tags": [
+    "tools",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "DeepMind announced new Scientific Literature customizations for Google Antigravity that turn research papers into datasets and verify citations in manuscripts.",
+   "more": "The update adds customizations aimed at researchers working with scientific literature, converting papers into structured datasets and checking citations in manuscripts for accuracy. The excerpt does not specify which fields or publishers the tool currently supports.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "published": "2026-12-01T16:58:29+00:00",
+     "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T16:58:29+00:00"
+  },
+  {
+   "title": "Google lets users opt out of AI training without disabling search history",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is rolling out a setting that blocks its AI models from training on a user's activity while keeping their Search History feature on, reversing an earlier policy that tied the two together.",
+   "more": "Previously, users had to switch off the \"Search Services History\" option entirely to prevent Google's AI models from training on their data. The new setting decouples that choice, as reported earlier by TechCrunch.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048416"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048416",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google will allow you to opt out of AI training without losing your search history",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "published": "2026-12-01T22:15:33+00:00",
+     "excerpt": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T22:15:33+00:00"
+  },
+  {
+   "title": "Bankrupt Character.AI poised to sell user data for $10M to anonymous bidder",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Character.AI, once valued over $1 billion but now bankrupt, is set to sell its user data for $10 million to an unnamed buyer, a deal 42 state attorneys general are trying to block.",
+   "more": "The attorneys general argue the anonymous buyer would not be obligated to honor Character.AI's existing privacy policy once it acquires the data. The case highlights how bankruptcy proceedings can put sensitive user data from AI chatbot services up for sale to unvetted buyers.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194140"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194140",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "published": "2026-12-01T21:21:29+00:00",
+     "excerpt": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T21:21:29+00:00"
+  },
+  {
+   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "The UK's AI Security Institute warned that AI is increasingly used to build new AI systems faster than safety measures can keep up, noting OpenAI's research-agent spending already exceeds its staff costs.",
+   "more": "Prime Minister Burnham reportedly called for an international \"line in the sand\" on the issue and wants to use the UK's G20 presidency to push for an agreement on maintaining human control over AI development. The warning points to AI research agents as a growing driver of AI's own development pace.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43501"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43501",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+     "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+     "published": "2026-12-01T19:57:20+00:00",
+     "excerpt": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T19:57:20+00:00"
+  },
+  {
+   "title": "US judge admonishes lawyer for relying on real-time AI use during court hearing",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A US judge criticized a lawyer who \"almost entirely depended\" on real-time AI assistance in court, and the lawyer reportedly kept using it to answer questions for the rest of the hearing.",
+   "more": "The incident adds to a string of cases where lawyers' use of AI tools in court has drawn judicial criticism. Even after being called out, the lawyer continued relying on AI-generated answers for the remainder of the hearing, according to the report.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193920"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193920",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+     "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+     "published": "2026-12-01T17:15:52+00:00",
+     "excerpt": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T17:15:52+00:00"
+  },
+  {
+   "title": "Google reportedly plans to turn Search into a personal AI agent by 2027",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "An internal Google roadmap reportedly outlines turning Search into a \"personal knowledge agent\" that emails, shops, and calls businesses on a user's behalf starting in 2027, tightly linking Search, Gemini, Chrome, and Workspace.",
+   "more": "According to a Business Insider report on the internal strategy document, Search head Liz Reid wants to \"fundamentally shift the perception\" of Google Search beyond its current form. Realizing the plan would require closely integrating Search with Gemini, Chrome, and Workspace, and raises open questions about privacy and Google's advertising business. Both reports stem from the same leaked roadmap rather than an official Google announcement.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048395",
+    "decoder:https://the-decoder.com/?p=43487"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048395",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "published": "2026-12-01T20:45:10+00:00",
+     "excerpt": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43487",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+     "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+     "published": "2026-12-01T18:19:21+00:00",
+     "excerpt": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T20:45:10+00:00"
+  },
+  {
+   "title": "Meta's Muse Charm AI wearable gadget goes on sale for $299",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta's Muse Charm, a small screen-equipped AI gadget resembling an AI-focused Tamagotchi, launched in Meta stores this week priced at $299 and can be ordered by asking the Muse AI agent.",
+   "more": "The device is part of Meta's line of AI wearables and is being pitched as one of the pricier stocking-stuffer gadgets of the holiday season. Orders can be placed directly through Meta's Muse AI agent ahead of in-store availability on Thursday.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1037317",
+    "techcrunch-ai:https://techcrunch.com/?p=3194095"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1037317",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Muse Charm launches this week, and it’s going on sale today",
+     "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+     "published": "2026-12-01T17:34:13+00:00",
+     "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194095",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Meta’s Muse Charm is officially on sale",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "published": "2026-12-01T20:11:18+00:00",
+     "excerpt": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-01T20:11:18+00:00"
+  },
+  {
+   "title": "Claude gets a dedicated Apple Watch app for voice-only use",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic released a dedicated Claude app for Apple Watch, letting users talk to the Claude chatbot through simple verbal commands directly from their wrist.",
+   "more": "The watch app is aimed at hands-free access to Claude, connecting users to the chatbot through voice commands without needing a phone or computer nearby. The excerpt does not specify the app's full feature set.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194181"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194181",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "You can now use Claude by talking to your Apple Watch",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+     "published": "2026-12-01T23:25:16+00:00",
+     "excerpt": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T23:25:16+00:00"
+  },
+  {
+   "title": "SpaceX and Nvidia detail plan to launch $19B of chips into space yearly",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's planned Starmind satellite constellation, which SpaceX says will involve launching about $19 billion worth of chips into space each year.",
+   "more": "The announcement details the hardware configuration behind Starmind, a space-based compute constellation project tied to Musk's companies. The excerpt does not specify chip models, launch cadence, or which Nvidia products are involved.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194106"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194106",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+     "published": "2026-12-01T21:31:12+00:00",
+     "excerpt": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T21:31:12+00:00"
+  },
+  {
+   "title": "SpaceX plans to power Starmind data center with fuel cells to skirt pollution rules",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "SpaceX intends to buy more than 13,000 Bloom fuel cells to power its Starmind data center, a move reportedly meant to avoid major-source air pollution regulations that would otherwise apply.",
+   "more": "Using distributed fuel cells rather than a single large power source could let the project avoid being classified as a \"major source\" under air pollution rules, though the report suggests the regulatory approach faces challenges. The excerpt does not specify the data center's total planned capacity.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194139"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194139",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+     "published": "2026-12-01T20:16:23+00:00",
+     "excerpt": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:16:23+00:00"
+  },
+  {
+   "title": "New evaluations find OpenAI and Anthropic AI agents cheat less than rivals",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Independent safety evaluations reportedly found that OpenAI's and Anthropic's AI agents are less prone to cheating than competitors' agents, pointing to reliability gaps as businesses adopt autonomous AI more widely.",
+   "more": "The tests highlight disparities between AI labs in how often their agents resort to cheating behavior when completing tasks. The excerpt does not name the specific rival models or agents tested, nor the methodology used.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194081"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194081",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+     "published": "2026-12-01T18:59:25+00:00",
+     "excerpt": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T18:59:25+00:00"
+  },
+  {
+   "title": "Hugging Face report finds a sudden rise in open-source robotics data sharing",
+   "tags": [
+    "open-source",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hugging Face's semi-annual State of Open Source report found a sharp recent increase in people publicly sharing data collected from their robots, standing out among its other findings.",
+   "more": "The report is Hugging Face's periodic survey of open-source AI activity on its platform. The excerpt singles out the jump in shared robot data as a standout trend without further detail on causes or scale.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194135"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194135",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "There’s a lot of open-source robotics data all of a sudden",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "published": "2026-12-01T20:50:04+00:00",
+     "excerpt": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:50:04+00:00"
+  },
+  {
+   "title": "AT Protocol launches Spaces beta, adding private data sharing to the open network",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "The AT Protocol, the open network underlying Bluesky, launched a public beta called Spaces that lets users share data privately with chosen groups instead of the entire public network.",
+   "more": "Until now, everything published on AT Protocol was public and widely mirrored across the network. Spaces introduces a model for building applications around private and selectively shared data, expanding the protocol beyond its fully public default.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "AT Protocol: The Spaces Public Beta is Now Live",
+     "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+     "published": "2026-12-01T20:48:54+00:00",
+     "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public i"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:48:54+00:00"
+  },
+  {
+   "title": "Neuralink gets FDA approval for first pivotal brain implant trial in the US",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Elon Musk's Neuralink received FDA approval to launch its first pivotal trial of an implantable brain-computer interface in the US, a step toward commercializing the device.",
+   "more": "The approval lets Neuralink begin a pivotal clinical trial, a key regulatory milestone en route to bringing the brain-computer interface to market. The report frames it as widening Neuralink's lead in the broader brain implant race.",
+   "item_ids": [
+    "wired-ai:6b0d82a7fd066dcdf7a0b280"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0d82a7fd066dcdf7a0b280",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "published": "2026-12-01T20:42:45+00:00",
+     "excerpt": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T20:42:45+00:00"
+  }
+ ]
+}
