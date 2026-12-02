@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-02",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "New paper applies the 'bitter lesson' to AI agent harness design",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper argues the 'bitter lesson'—that built-in knowledge is eventually outgrown by general methods—now applies to agent harnesses, where fixed prompts, tool sets, and memory rules help weak models but limit stronger ones.",
+   "more": "The paper, titled 'Freehand,' extends the 'bitter lesson'—the observation that hand-built knowledge in AI systems helps early on but is eventually outgrown by more general methods—to the design of agent harnesses. It argues that mainstream harnesses make many choices for the model before it ever sees a task: prompts set out how to approach the work, tool suites and timeouts fix what actions are available, and compaction thresholds decide what gets remembered. These fixed presets act as a crutch for weaker models, the authors write, implying they become a liability as models grow more capable. The available excerpt does not specify what alternative design the paper proposes or what experiments support its claims.",
+   "item_ids": [
+    "hf-papers:2612.02442"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02442",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "url": "https://huggingface.co/papers/2612.02442",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "EnvOpt paper tackles recursive self-improvement for tool-using AI agents",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "The 'EnvOpt' paper examines data-centric recursive self-improvement, where a model's own behavior becomes new training data, and finds that for tool-using agents this process often loses its connection to the intended learning goal.",
+   "more": "The paper focuses on data-centric recursive self-improvement (RSI), a technique that repeatedly converts a model's evolving behavior into new training data to improve it further. For agents that use tools, the authors argue, sustaining RSI is harder because the training data take the form of executable environments, which must keep a tight link between observed behavior, training intent, and the learning outcomes that result. Their analysis finds that even capable agents frequently lose this connection, producing training environments that drift from the intended goal. The excerpt does not detail EnvOpt's proposed fix or report quantitative results.",
+   "item_ids": [
+    "hf-papers:2611.41901"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.41901",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+     "url": "https://huggingface.co/papers/2611.41901",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an inco"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "Sage-Med-Harness: open framework builds medical AI agents on demand",
+   "tags": [
+    "agents",
+    "open-source",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Sage-Med-Harness is a new open framework that assembles medical AI agents on demand, pairing a standardized library of over 10,000 medical components with a 'co-evolving harness composer' instead of manual configuration.",
+   "more": "The paper notes that AI co-scientists and co-clinicians are advancing quickly in biomedical research and clinical care, but that scaling them to diverse medical tasks is held back by the manual work of configuring a harness—domain resources and runtime controls—for each one. Sage-Med-Harness is introduced as an open framework meant to build medical agents on demand instead, pairing a unified component ecosystem with what the authors call a co-evolving harness composer. That ecosystem is said to standardize more than 10,000 medical components. The excerpt cuts off before describing the composer's mechanism or any evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.02356"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02356",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+     "url": "https://huggingface.co/papers/2612.02356",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components,"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "Google DeepMind releases CellGemma, a model for cancer therapy discovery",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind has released CellGemma, a new model aimed at accelerating the discovery of cancer therapies, drawing significant discussion on Hacker News with 183 points and 41 comments.",
+   "more": "CellGemma is part of DeepMind's Gemma model family and is described as built to help accelerate the discovery of new cancer therapies. The Hacker News submission linking to DeepMind's model page drew 183 points and 41 comments, indicating strong reader interest. The available item gives no further detail on CellGemma's architecture, training data, or specific capabilities beyond its stated purpose and the engagement it generated.",
+   "item_ids": [
+    "hn:50726701"
+   ],
+   "items": [
+    {
+     "id": "hn:50726701",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "published": "2026-12-02T08:41:23+00:00",
+     "excerpt": "183 points, 41 comments. Discussion: https://news.ycombinator.com/item?id=50726701"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T08:41:23+00:00"
+  },
+  {
+   "title": "LoRA model Inkling-2-Mini-tweet-v5 trends on Hugging Face as AI-tweet detector",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A LoRA fine-tune called Inkling-2-Mini-tweet-v5, built on DeBERTa-v3/ModernBERT/RoBERTa to detect AI-written tweets, is trending on Hugging Face with 227 likes under an MIT license.",
+   "more": "Inkling-2-Mini-tweet-v5 is a LoRA adapter tagged for AI-detection, built on DeBERTa-v3, ModernBERT, and RoBERTa architectures and trained on the poseljacob/tweet-human-vs-ai-v5 dataset to classify tweets as human- or AI-written. It is released under an MIT license and has gathered 227 likes on Hugging Face, though the listing shows zero downloads so far. No further detail on its training setup, accuracy, or intended use is available from the listing.",
+   "item_ids": [
+    "hf-trending:poseljacob/Inkling-2-Mini-tweet-v5"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:poseljacob/Inkling-2-Mini-tweet-v5",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: poseljacob/Inkling-2-Mini-tweet-v5",
+     "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+     "published": "2026-11-30T18:02:07+00:00",
+     "excerpt": "227 likes, 0 downloads. Tags: safetensors, inkling-2-mini, lora, twitter, ai-detection, deberta-v3, modernbert, roberta, dataset:poseljacob/tweet-human-vs-ai-v5, license:mit, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-30T18:02:07+00:00"
+  },
+  {
+   "title": "EvalOpt framework evolves AI evaluators from human feedback",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new framework called EvalOpt builds evaluators for open-ended AI outputs by evolving them from human feedback, aiming to close the gap between existing proxy metrics and what people actually prefer.",
+   "more": "The paper argues that judging open-ended AI outputs is hard because it requires task-dependent, multi-aspect quality judgments, and that existing proxy metrics and model-based evaluators do not reliably match human preferences. While people can usually tell which of two outputs is better, the authors say, turning that judgment into a usable evaluation procedure has remained difficult. EvalOpt is presented as a framework that evolves evaluators for open-ended tasks directly from human feedback. The excerpt is cut off before describing how the evaluators are evolved or what results EvalOpt achieves.",
+   "item_ids": [
+    "hf-papers:2612.02431"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02431",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+     "url": "https://huggingface.co/papers/2612.02431",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-mode"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "LIFE-VLR paper questions assumptions behind visual latent reasoning",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper, LIFE-VLR, systematically tests the untested assumptions behind visual latent reasoning—where multimodal models reason using continuous hidden states—by examining how those states form, evolve, and get read out.",
+   "more": "Visual latent reasoning, which uses continuous hidden states as intermediate representations, has shown promising gains on multimodal tasks, but the paper argues existing systems rely on untested assumptions: where latent states should be extracted from, whether they need to change across reasoning steps, and what information a model can actually draw from them. LIFE-VLR systematically examines these assumptions across what it calls the three stages of a latent state's lifecycle—formation, evolution, and readout. The excerpt is cut off immediately after introducing the first of the paper's findings, so its specific results are not available here.",
+   "item_ids": [
+    "hf-papers:2611.39353"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.39353",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+     "url": "https://huggingface.co/papers/2611.39353",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "Wired makes the case for running AI models locally instead of in the cloud",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired feature argues that running AI models locally sidesteps the hacks, privacy breaches, and corporate control that come with cloud-based AI services.",
+   "more": "The Wired piece frames local AI as an answer to several problems associated with cloud-hosted models: security breaches, privacy exposure, and dependence on corporate providers. Running models on one's own hardware, it argues, keeps data and control with the user rather than a company. The excerpt provided does not include specifics on which local models, tools, or hardware the article recommends, or further argument beyond this framing.",
+   "item_ids": [
+    "wired-ai:6afb9290fd130834113fb1f9"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6afb9290fd130834113fb1f9",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+     "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+     "published": "2026-12-02T11:00:00+00:00",
+     "excerpt": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T11:00:00+00:00"
+  }
+ ]
+}
