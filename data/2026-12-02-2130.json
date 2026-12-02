@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-02",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "ServiceNow AI extends EVA-Bench to cover multiple languages",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "ServiceNow AI has expanded its EVA-Bench benchmark to cover multiple languages, under the framing that English-only scores don't tell the full story of model performance.",
+   "more": "ServiceNow AI announced that its EVA-Bench benchmark now covers multiple languages, under the framing that English-only scores don't tell the full story of model performance. No further detail on the benchmark's design, the languages added, or specific findings was included beyond the announcement's title.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+     "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+     "published": "2026-12-02T15:06:47+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T15:06:47+00:00"
+  },
+  {
+   "title": "Google DeepMind releases Cellgemma, an open gene-activity model built on Gemma 4",
+   "tags": [
+    "research",
+    "open-source",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind has released Cellgemma, an open model that predicts how human cells respond to drugs and immune signals, trained on over 564 million cell states and able to run on a single GPU.",
+   "more": "Google DeepMind has released Cellgemma, an open AI model built on top of Gemma 4 that predicts how human cells will react to specific drugs and immune signals without running physical lab experiments. The model was trained on more than 564 million cell states. It's designed to run on a single GPU, putting it within reach of academic labs that lack large computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make treatment-resistant thyroid cancer cells more vulnerable to therapy. DeepMind positions the model as a tool for predicting cell behavior rather than replacing physical experiments entirely.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43529"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43529",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+     "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+     "published": "2026-12-02T12:59:04+00:00",
+     "excerpt": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerab"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:59:04+00:00"
+  },
+  {
+   "title": "DominoPlanner paper tackles physically grounded video generation",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers propose DominoPlanner, a framework for video generation that plans physical interactions by composing code tools into executable plans, aiming to better capture cause-and-effect physics that prior methods miss.",
+   "more": "The paper identifies a gap in existing physically grounded video generation methods: they control appearance and coarse motion well but struggle to model complex physical interactions and the causal dependencies between them. DominoPlanner addresses this by learning to compose code tools into executable plans that explicitly compute interactions and coordinate dependencies before generating video. The approach aims to make physical dynamics in generated video more programmable rather than left to a model's implicit learned priors. The paper doesn't specify benchmark results or comparisons to prior methods in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.02403"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02403",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+     "url": "https://huggingface.co/papers/2612.02403",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating depende"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "DOMINO proposes a cause-and-effect-aware agent for multi-turn image editing",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark and training-free agent called DOMINO targets physically plausible multi-turn image editing, tracking how earlier edits' physical consequences should carry into later ones.",
+   "more": "The paper notes that instruction-guided image editors can perform requested edits while overlooking their physical consequences, a problem that compounds across multi-turn editing since later edits depend on states established by earlier ones. DOMINO is proposed as a training-free, cause-and-effect-aware graph-based agent meant to handle this physical plausibility problem in multi-turn editing specifically. It works in two stages: cause-and-effect-aware planning, followed by physically plausible execution of the edit. The paper also introduces a real-world benchmark for evaluating this kind of multi-turn physical plausibility, though specific results aren't included in the excerpt.",
+   "item_ids": [
+    "hf-papers:2611.39488"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.39488",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+     "url": "https://huggingface.co/papers/2611.39488",
+     "published": "2026-12-02T00:00:00+00:00",
+     "excerpt": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing. Our framework consists of two stages: cause-and-effect-aware planning (Stage 1) and physically plausible i"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "OpenAI drops Dots agents into ChatGPT Plus, beats rivals to the EEA",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is bringing its proactive Dots AI agents to the $20/month ChatGPT Plus tier and to European Economic Area consumers, ahead of Meta's Muse and Anthropic's Claude Duet, alongside a redesigned mobile app.",
+   "more": "OpenAI's Dots agents launched in September on the $100-per-month ChatGPT Pro tier and for Business Premium and Enterprise users; starting today they're also available on the $20 Plus tier. The rollout extends to consumers in the European Economic Area, putting OpenAI ahead of Meta's Muse and Anthropic's Claude Duet in that market. Dots are proactive assistants that monitor a user's connected services and reach out when they judge an action is needed, rather than waiting to be asked. OpenAI is also redesigning the ChatGPT mobile app with a dedicated tab for Dots. The ChatGPT Wallet payment feature that pairs with Dots remains US-only for now.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048500",
+    "techcrunch-ai:https://techcrunch.com/?p=3194280",
+    "decoder:https://the-decoder.com/?p=43548"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048500",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "published": "2026-12-02T14:30:00+00:00",
+     "excerpt": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194280",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "published": "2026-12-02T14:35:00+00:00",
+     "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43548",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+     "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+     "published": "2026-12-02T14:43:22+00:00",
+     "excerpt": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-02T14:43:22+00:00"
+  },
+  {
+   "title": "Meta launches $299 Muse Charm AI gadget in the US, EU still waiting",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta has started selling the $299 Muse Charm, a palm-sized AI gadget with an OLED display and 5G powered by its Muse AI agent, available in the US but not yet in the EU.",
+   "more": "Meta has started selling the Muse Charm, a palm-sized AI gadget priced at $299 with an OLED display and 5G connectivity, powered by its Muse AI agent. In a review, the device was shown ordering food and booking appointments, though it was described as offering little beyond what a smartphone app already provides. Neither the device nor the Muse agent is currently available in the EU, following a UK rollout. No EU launch date was given.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43534"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43534",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+     "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+     "published": "2026-12-02T12:43:38+00:00",
+     "excerpt": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:43:38+00:00"
+  },
+  {
+   "title": "Google adds a unified Favorites feature across Search, Discover, and AI Mode",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is rolling out Search updates to surface more content from users' preferred sites, including a unified Favorites feature across Top Stories, Discover, AI Mode, and Search, plus new tools for publishers to track AI-Search visibility.",
+   "more": "Google is rolling out a set of Search updates aimed at surfacing more content from a user's preferred websites. The centerpiece is a new unified Favorites feature that lets people see more content from their go-to sites across Top Stories, Discover, AI Mode, and standard Search results. Alongside this, Google is giving publishers tools to see how often their sites appear in AI Search features.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048580"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048580",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+     "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+     "published": "2026-12-02T12:27:57+00:00",
+     "excerpt": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:27:57+00:00"
+  },
+  {
+   "title": "AWS brings Anthropic's Claude on-premises for the first time",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "AWS is making Anthropic's Claude available on-premises for the first time, as an option within its fully managed AI Factories infrastructure, letting customers run Claude inside their own data centers.",
+   "more": "Anthropic's Claude will become available as an option inside AWS's fully managed AI Factories infrastructure. That makes this the first time Claude can run on-premises, inside a customer's own data center, rather than solely through AWS's cloud. The move extends Anthropic and AWS's partnership beyond standard cloud hosting into on-site deployments for customers with data residency or latency needs. Details on pricing, hardware requirements, or which customers get early access weren't included in the announcement.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3193596"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193596",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "published": "2026-12-02T14:00:00+00:00",
+     "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T14:00:00+00:00"
+  },
+  {
+   "title": "Jio and Accenture launch $480M venture to target US enterprise AI",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Reliance's Jio and Accenture are forming a $480 million venture aimed at the US enterprise AI market, using Jio's businesses to build and test AI products before selling them through Accenture's global customer base.",
+   "more": "Reliance Jio and Accenture are partnering on a $480 million venture aimed squarely at the US enterprise AI market. Under the arrangement, Reliance's businesses will be used to develop and test new AI products. Accenture then plans to sell those products through its existing global customer base. The announcement doesn't specify a timeline or which Jio business units will be involved first.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194281"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194281",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+     "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+     "published": "2026-12-02T13:01:50+00:00",
+     "excerpt": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T13:01:50+00:00"
+  },
+  {
+   "title": "Verge op-ed asks whether Congress will go after Nvidia's Jensen Huang",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Verge opinion piece argues Silicon Valley took a risk tying AI's value to Nvidia CEO Jensen Huang personally, as his return to the company and political ties draw growing attention.",
+   "more": "The piece argues that Silicon Valley made a risky bet by tying so much of AI's perceived value to Nvidia CEO Jensen Huang as an individual, following what it calls his 'Great Man' return to the company. It frames growing political attention on Huang, including his ties to Donald Trump, as a predictable consequence of that bet. The excerpt doesn't detail what congressional scrutiny, if any, Huang currently faces.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048495"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048495",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Will Congress hunt Jensen Huang for sport?",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+     "published": "2026-12-02T12:00:00+00:00",
+     "excerpt": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "title": "Instagram will stop recommending unlabeled realistic AI images",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta is expanding AI-labeling requirements on Instagram and Facebook to include photorealistic images, and will make unlabeled AI content ineligible for recommendations so users see fewer unmarked AI fakes in their feeds.",
+   "more": "Meta announced the change today, extending its existing AI-content labeling rules specifically to photorealistic images rather than only obviously synthetic ones. Under the new policy, any image that could be mistaken for an authentic photo must carry an AI disclosure. Content that doesn't carry that label becomes ineligible to appear in Instagram and Facebook recommendations, rather than being removed outright. Meta frames the goal as reducing how often users encounter unlabeled AI fakes in their main feeds. The announcement doesn't say when enforcement begins or how labeling will be verified at scale.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048699",
+    "techcrunch-ai:https://techcrunch.com/?p=3193981"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048699",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "published": "2026-12-02T16:00:00+00:00",
+     "excerpt": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3193981",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+     "published": "2026-12-02T16:00:00+00:00",
+     "excerpt": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-02T16:00:00+00:00"
+  },
+  {
+   "title": "GameMaker adopts Godot's AI contribution policy for consistency",
+   "tags": [
+    "policy",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "GameMaker has adopted Godot's policy on AI-assisted contributions, aiming to bring consistency to how AI-generated code and assets are handled across the two game-engine projects.",
+   "more": "GameMaker has adopted Godot's policy governing AI-assisted contributions to its project. The move is intended to bring consistency between the two game engines' rules on AI-generated code and assets. The announcement, shared via a GameMaker blog post, drew significant discussion on Hacker News, with over 100 points and dozens of comments. Specific policy terms weren't detailed beyond the fact of adoption.",
+   "item_ids": [
+    "hn:50729675"
+   ],
+   "items": [
+    {
+     "id": "hn:50729675",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+     "published": "2026-12-02T14:48:05+00:00",
+     "excerpt": "105 points, 88 comments. Discussion: https://news.ycombinator.com/item?id=50729675"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T14:48:05+00:00"
+  },
+  {
+   "title": "Anthropic's FBI alert over a Claude user's bomb joke brings police to his door",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A South Korean Claude user joked in a chat about bombing Anthropic's headquarters, triggering an FBI alert that led South Korean police and a tactical unit to his apartment; a similar case occurred earlier in the US.",
+   "more": "A South Korean Claude user typed a joking threat into a chat about bombing Anthropic's headquarters. Anthropic flagged the message and alerted the FBI, which led to a response from South Korean police, including a tactical unit, at the user's apartment. The threat turned out to be a joke rather than a genuine plan. A similar incident involving a US-based user had occurred earlier. Both cases highlight the dilemma AI providers face in monitoring millions of human-AI conversations for real safety threats without overreacting to jokes.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43537"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43537",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+     "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+     "published": "2026-12-02T12:42:42+00:00",
+     "excerpt": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apa"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:42:42+00:00"
+  },
+  {
+   "title": "AllenAI introduces MolmoWeb 2, an open visual web agent trained with RL",
+   "tags": [
+    "agents",
+    "open-source",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "AllenAI introduces MolmoWeb 2, described as advancing open visual web agents through reinforcement learning.",
+   "more": "AllenAI announced MolmoWeb 2, described as advancing open visual web agents through reinforcement learning. No further detail, such as benchmark results, model size, or availability, was included beyond the announcement's title.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/allenai/molmoweb2"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/allenai/molmoweb2",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+     "url": "https://huggingface.co/blog/allenai/molmoweb2",
+     "published": "2026-12-02T15:59:23+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T15:59:23+00:00"
+  },
+  {
+   "title": "Ora raises $75M from Sequoia, Index, and Bessemer to ready the web for AI agents",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ora, now valued at $435 million just six months after founding, raised $75 million from Sequoia, Index Ventures, and Bessemer to make the web more usable by AI agents, working with Google, Anthropic, and OpenAI.",
+   "more": "Ora has raised $75 million from Sequoia, Index Ventures, and Bessemer Venture Partners to fund its effort to make the web more accessible to AI agents. The round values the company at $435 million, reached just six months after its founding. Ora is working with Google, Anthropic, and OpenAI on AI agent research as part of that effort. Specifics of what Ora's product does, beyond preparing the web for agents, weren't detailed in the coverage.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194090"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194090",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+     "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+     "published": "2026-12-02T13:00:00+00:00",
+     "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T13:00:00+00:00"
+  },
+  {
+   "title": "Amazon unveils Trainium3SR inference chip, still plans 2M more Nvidia GPUs",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "AWS unveiled its new Trainium3SR inference chip at re:Invent 2026, which Amazon says could push its Ergo model to up to 2,200 tokens per second, while still planning to add two million Nvidia GPUs by late 2028.",
+   "more": "AWS unveiled its new Trainium3SR inference system at re:Invent 2026, adding an SRAM chip to the design. Amazon says the added SRAM could let its Ergo model reach up to 2,200 tokens per second. Despite building its own chips, Amazon reaffirmed plans to add two million more Nvidia processors by the end of 2028. The strategy pairs Amazon's own silicon and models with continued reliance on Nvidia hardware rather than replacing it.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43535"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43535",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+     "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+     "published": "2026-12-02T12:41:00+00:00",
+     "excerpt": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The article Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028 appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T12:41:00+00:00"
+  },
+  {
+   "title": "Motional launches fully driverless robotaxis in Las Vegas via Uber",
+   "tags": [
+    "robotics",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai, has launched a fully driverless robotaxi service in Las Vegas, operating through Uber's app.",
+   "more": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas. The service runs through Uber's app, continuing Uber's broader push into robotaxi partnerships. The launch marks a step up from supervised testing to driverless operation in that city specifically. No further detail on fleet size or coverage area was included in the coverage.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194268"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194268",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Motional goes driverless in Las Vegas",
+     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+     "published": "2026-12-02T13:00:00+00:00",
+     "excerpt": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T13:00:00+00:00"
+  },
+  {
+   "title": "Hacker George Hotz says AI already codes better than he does",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a blog post, security researcher George Hotz says current AI models, including Astra 6.2, Gemini Neon, and Fable 5.2, already write better code than he does, and expects that lead to persist.",
+   "more": "In a blog post, well-known security researcher George Hotz says current AI models, including Astra 6.2, Gemini Neon, and Fable 5.2, already write better code than he does. He writes that 'AI is smarter than me and it isn't going to stop soon,' framing the trend as unlikely to reverse. Hotz adds that what he finds most useful about these AI systems is how easy they are to 'hire' for work. The post reads as personal commentary rather than a benchmark or study.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43553"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43553",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+     "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+     "published": "2026-12-02T15:01:49+00:00",
+     "excerpt": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T15:01:49+00:00"
+  },
+  {
+   "title": "Essay 'Objections to AI' sparks heavy debate on Hacker News",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed essay titled 'Objections to AI' drew over 325 points and 450 comments on Hacker News, though the linked piece's specific arguments aren't included in the available excerpt.",
+   "more": "An essay titled 'Objections to AI' generated significant discussion on Hacker News, drawing over 325 points and 453 comments. The excerpt available only includes these discussion metrics, not the essay's actual arguments or content.",
+   "item_ids": [
+    "hn:50729515"
+   ],
+   "items": [
+    {
+     "id": "hn:50729515",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Objections to \"AI\"",
+     "url": "https://eugenrochko.com/robots",
+     "published": "2026-12-02T14:34:39+00:00",
+     "excerpt": "325 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=50729515"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T14:34:39+00:00"
+  },
+  {
+   "title": "Essay 'The Bitter Lesson Ate Your AI Factory' circulates on Hacker News",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "An essay titled 'The Bitter Lesson Ate Your AI Factory' gained traction on Hacker News with over 240 points and 200 comments, though its specific arguments aren't available in the excerpt.",
+   "more": "An essay titled 'The Bitter Lesson Ate Your AI Factory' drew substantial attention on Hacker News, gathering over 244 points and 212 comments. The excerpt available only includes these discussion metrics, not the essay's actual content or arguments.",
+   "item_ids": [
+    "hn:50727922"
+   ],
+   "items": [
+    {
+     "id": "hn:50727922",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "The Bitter Lesson Ate Your AI Factory",
+     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+     "published": "2026-12-02T11:52:13+00:00",
+     "excerpt": "244 points, 212 comments. Discussion: https://news.ycombinator.com/item?id=50727922"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T11:52:13+00:00"
+  }
+ ]
+}
