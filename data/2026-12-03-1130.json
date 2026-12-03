@@ -1,0 +1,784 @@
+{
+ "date": "2026-12-03",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Octant's Sri Kosuri on whether LLMs will master the scientific method before biology",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a Latent Space podcast episode, Octant co-founder Sri Kosuri argues AI may get good at choosing the next scientific experiment before it truly understands what happens inside a cell.",
+   "more": "The episode, hosted with Brandon Anderson and RJ Honicky, explores the distinction between AI mastering experimental decision-making versus deep biological understanding. Kosuri's company Octant focuses on biology, giving the discussion a practical framing around experiment design rather than pure theory. The excerpt doesn't detail specific findings or evidence Kosuri cites, only the framing question the episode poses.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+     "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+     "published": "2026-12-03T02:15:24+00:00",
+     "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T02:15:24+00:00"
+  },
+  {
+   "title": "New benchmark tests whether LLMs can build complete video games end to end",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "3AGameFactory-GameBench is a new benchmark evaluating whether language models and multimodal generative systems can build full, complex games rather than short demo tasks that prior benchmarks covered.",
+   "more": "The benchmark's authors argue automated game creation has grown more promising as LLMs and multimodal generative models improve, but it has remained unclear whether current systems can produce a complete, complex game end to end. They note the long production pipeline of real game development makes full evaluation difficult, which is why prior benchmarks covered only short or narrowly scoped generation tasks. 3AGameFactory-GameBench is presented as a full-cycle benchmark intended to close that gap. The excerpt does not detail which models were tested or how they performed.",
+   "item_ids": [
+    "hf-papers:2612.01413"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.01413",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+     "url": "https://huggingface.co/papers/2612.01413",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "DriveBlox generates driving videos from code-defined 'blocks world' scenes",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "DriveBlox is a driving video diffusion model that builds simulated traffic scenes from code-defined blocks, adding instance-level memory to keep the static world and ego motion consistent across long video rollouts.",
+   "more": "Driving video generators are meant to let simulators render arbitrary traffic scenarios, which requires precise scene control plus consistency over long rollouts. The authors say existing generators condition only on traffic participants and road layout, leaving the static scene and the ego vehicle's own motion underspecified. Frame-level memory in prior systems also grows quickly and can't distinguish which cached tokens belong to which object instance. DriveBlox addresses this with a code-defined blocks-world representation and instance-level memory. Details on evaluation scale or comparison to prior driving generators aren't included in the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.04169"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.04169",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+     "url": "https://huggingface.co/papers/2612.04169",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model co"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "WAMderer models camera motion and scenes together for coherent navigation",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "WAMderer is a world-action model that jointly generates camera trajectories and visual observations from sparse egocentric views and a goal image, keeping predicted motion consistent with what the resulting video shows.",
+   "more": "Imagining a path from sparse first-person observations to a goal image requires predicting both where to move and what will be seen along the way. The authors note that generating motion and visuals jointly can otherwise produce camera trajectories that disagree with the viewpoint changes in the resulting video. WAMderer uses image-aligned camera-ray tokens and shared spatiotemporal positional encoding to keep the two in sync, and adds further structure to capture 3D scene layout. The excerpt doesn't specify benchmark results or intended downstream applications beyond navigation.",
+   "item_ids": [
+    "hf-papers:2612.04359"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.04359",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+     "url": "https://huggingface.co/papers/2612.04359",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "DiffusionPOND trains few-step diffusion models with online RL, no teacher model",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "DiffusionPOND is an online reinforcement learning framework for few-step diffusion generators that relies only on distribution matching over rollouts, removing the need for pretrained teacher models or learned reward proxies.",
+   "more": "Running RL directly on few-step generators cuts rollout cost and avoids the reward degradation that can occur when multi-step RL is followed by distillation into a faster model. The authors say existing few-step RL methods still depend on pretrained teachers, composite training objectives, reward gradients, learned proxies, or explicit policy likelihoods. DiffusionPOND aims to eliminate all of these dependencies by matching distributions over generated rollouts directly. The excerpt doesn't specify which diffusion models or tasks were used to validate the approach.",
+   "item_ids": [
+    "hf-papers:2612.03900"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.03900",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+     "url": "https://huggingface.co/papers/2612.03900",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over roll"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "Aligning 3D motion trajectories to the question improves MLLM 4D understanding",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new study finds giving multimodal LLMs motion trajectories expressed from the perspective matching a question — rather than raw world coordinates — substantially improves performance on 4D (3D plus time) understanding tasks.",
+   "more": "Understanding motion and changing spatial relationships in 3D remains difficult for multimodal large language models. The researchers' controlled study found that simply providing world-coordinate trajectories as motion evidence yields only limited gains on 4D question answering. Re-expressing the same underlying motion from the perspective aligned with the specific question, however, produced substantially larger improvements. The work is framed as a question-aligned relative trajectory method rather than a new model architecture. The excerpt does not give specific benchmark numbers.",
+   "item_ids": [
+    "hf-papers:2612.04349"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.04349",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+     "url": "https://huggingface.co/papers/2612.04349",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improve"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "New benchmark finds AI models still too 'lazy' to meaningfully improve themselves",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark reported by Wired exposes surprising weaknesses in today's most advanced AI models' ability to self-improve, suggesting recursive self-improvement remains far off despite recent capability gains.",
+   "more": "The piece argues against near-term fears of runaway AI self-improvement, citing the new benchmark's findings that current frontier models underperform at the kind of sustained, effortful self-modification such improvement would require. The excerpt doesn't name the benchmark, its creators, or which specific models were tested and how they scored.",
+   "item_ids": [
+    "wired-ai:6b0da3b0d67f7187a57343c2"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0da3b0d67f7187a57343c2",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+     "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+     "published": "2026-12-02T19:38:13+00:00",
+     "excerpt": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T19:38:13+00:00"
+  },
+  {
+   "title": "Claude's role in a Riemann hypothesis proof attempt complicates $1M prize rules",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Clay Mathematics Institute is reviewing whether a proposed Riemann hypothesis solution qualifies for its $1 million prize, after Anthropic's Claude handled much of the execution based on ideas from mathematician Levent Alpöge.",
+   "more": "The case is notable because the prize's rules were written before AI could meaningfully contribute to a proof's execution, leaving the institute unsure how to apply them. Alpöge is credited with providing the mathematical ideas, while Claude is described as handling the execution of the proof itself. This division of labor — human insight, AI execution — raises questions the original prize rules didn't anticipate. The excerpt doesn't say whether the proof has been independently verified or when the institute expects to rule on eligibility.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43558"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43558",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+     "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+     "published": "2026-12-02T18:09:49+00:00",
+     "excerpt": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T18:09:49+00:00"
+  },
+  {
+   "title": "Major tech firms issue joint call to move now to post-quantum cryptography",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Eight major tech companies — including Anthropic, Apple, Google, Microsoft, and OpenAI — issued a joint statement urging an urgent move to post-quantum cryptography. Cloudflare's CEO called it a serious, time-sensitive concern without detailing the specific threat.",
+   "more": "The statement was signed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle, and framed the shift to post-quantum encryption as urgent rather than routine. Coverage described the NSA and other hyperscalers raising their alert level in response to what was called a 'Private AI' disclosure, though the companies did not specify the underlying threat. Cloudflare CEO Matthew Prince said the companies had been briefed on something serious and urged organizations not to underestimate or ignore the warning. He added that the push is urgent, joking the standards might as well be called 'post-AI' rather than 'post-quantum.' It remains unclear what new capability or disclosure prompted the joint statement, or on what timeline companies are expected to migrate.",
+   "item_ids": [
+    "anthropic:https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "latent-space:urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
+    "simonw:https://simonwillison.net/2026/Dec/3/matthew-prince/"
+   ],
+   "items": [
+    {
+     "id": "anthropic:https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Joint statement post quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "published": null,
+     "excerpt": ""
+    },
+    {
+     "id": "latent-space:urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+     "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "published": "2026-12-03T06:03:43+00:00",
+     "excerpt": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory."
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Matthew Prince",
+     "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "published": "2026-12-03T05:06:41+00:00",
+     "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-03T06:03:43+00:00"
+  },
+  {
+   "title": "Human rights complaint accuses OpenAI of major climate emissions impact",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A complaint filed with the United Nations estimates OpenAI could be responsible for emissions on the scale of a medium-size country by 2030, framing the company's environmental footprint as a human rights issue.",
+   "more": "The complaint was filed to the United Nations rather than a national regulator, framing AI's energy and emissions footprint explicitly as a human rights concern. The medium-size-country comparison is presented as an estimate rather than a confirmed figure. The excerpt doesn't name who filed the complaint, its legal basis, or what remedy it seeks from OpenAI or regulators.",
+   "item_ids": [
+    "wired-ai:6b105703871d67668bb3ed21"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b105703871d67668bb3ed21",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "Bernie Sanders calls AI a 'national emergency,' urges Congress to act",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Senator Bernie Sanders declared AI a national emergency and called on Congress to act to prevent what he described as a potential catastrophe for humanity, as AI policy debate intensifies on Capitol Hill.",
+   "more": "The statement comes as Nvidia CEO Jensen Huang testifies before legislators on AI and chip issues, putting AI policy squarely in the news cycle. Sanders' framing escalates the rhetoric around AI regulation beyond typical calls for oversight. The excerpt doesn't specify what concrete legislation Sanders is proposing or when Congress might take it up.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194381"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194381",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "published": "2026-12-02T20:46:53+00:00",
+     "excerpt": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T20:46:53+00:00"
+  },
+  {
+   "title": "Nvidia's Jensen Huang admits chip diversion to China in 12-hour hearing",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a 12-hour closed-door congressional hearing, Nvidia CEO Jensen Huang admitted to chip diversion to China and testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "more": "TechCrunch characterizes the hearing's tone bluntly, summarizing it in a single word: 'Yikes.' Huang's admission of chip diversion to China touches on long-standing US export-control concerns around AI hardware. His testimony that Vice President JD Vance pressured Nvidia's board to reinstate him adds a political dimension to internal company governance. The excerpt doesn't specify the committee involved, the legal consequences of the admission, or further detail on the board dispute.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194388"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194388",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "published": "2026-12-02T16:55:23+00:00",
+     "excerpt": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T16:55:23+00:00"
+  },
+  {
+   "title": "Deepfake 'nudify' apps remain widely available in Europe despite ban",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Popular AI apps that digitally remove people's clothing from photos remain readily accessible within the EU, Wired reports, despite a new prohibition targeting them.",
+   "more": "The report highlights a gap between the EU's new ban on deepfake 'nudify' apps and actual enforcement, with such apps still easy to find and use from within Europe. The excerpt doesn't specify which apps were tested, how the ban is supposed to be enforced, or which authority is responsible for enforcement.",
+   "item_ids": [
+    "wired-ai:6b102747828036a5aca13644"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b102747828036a5aca13644",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+     "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+     "published": "2026-12-02T16:53:30+00:00",
+     "excerpt": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T16:53:30+00:00"
+  },
+  {
+   "title": "Google launches Gemini 4 Live voice model, responding 3x faster",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google released Gemini 4 Live and Gemini 4 Live Translate, real-time voice AI models that respond in 0.39 seconds — over three times faster than the prior generation — and can speak up unprompted when a camera view changes.",
+   "more": "Gemini 4 Live adds a 'proactive video' option for developers, letting the assistant analyze a live camera feed or screen and interject without being asked first. Google says the model ranks fourth on the Tau-Voice 2.0 customer-service benchmark, according to Artificial Analysis. Gemini 4 Live Translate launched alongside it, aimed at real-time speech translation. The update targets voice assistants and customer-service use cases where latency has been a persistent weak point. It's unclear how broadly the proactive video feature will roll out beyond developer access.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1048977",
+    "ars-ai:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "decoder:https://the-decoder.com/?p=43565",
+    "hn:50732125"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1048977",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "published": "2026-12-02T19:01:43+00:00",
+     "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]"
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "published": "2026-12-02T19:21:36+00:00",
+     "excerpt": "Google's voice models are finally getting the Gemini 4 treatment."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43565",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+     "published": "2026-12-02T19:43:05+00:00",
+     "excerpt": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:50732125",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "published": "2026-12-02T17:13:01+00:00",
+     "excerpt": "125 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50732125"
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-12-02T19:43:05+00:00"
+  },
+  {
+   "title": "VisionPsy2 model targets sub-1B-parameter on-device vision-language AI",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "QVAC released VisionPsy2, a vision-language model with under 1 billion parameters built for on-device deployment, announced via a Hugging Face blog post.",
+   "more": "No further details on VisionPsy2's architecture, training, or benchmark results were available in the Source excerpt.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "published": "2026-12-03T05:01:31+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T05:01:31+00:00"
+  },
+  {
+   "title": "Beers model unifies VLM understanding and image generation without diffusion",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce Beers, a unified multimodal model that extends a pretrained vision-language model to generate images directly, without a separate diffusion backbone or VAE, sharing computation between understanding and generation.",
+   "more": "Most unified multimodal models bolt on an independent diffusion decoder or auxiliary VAE to let a vision-language model generate images, adding extra components and computation. Beers instead preserves the native visual encoder and language backbone of the base VLM, sharing multimodal computation across both understanding and generation. The approach aims to unlock pixel-space image generation while keeping the model end-to-end rather than modular. The excerpt does not specify benchmark results or model scale, so how it compares to diffusion-based unified models in image quality remains unclear.",
+   "item_ids": [
+    "hf-papers:2612.03216"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.03216",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+     "url": "https://huggingface.co/papers/2612.03216",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across und"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "Essay argues Anthropic and OpenAI should release their secret internal models",
+   "tags": [
+    "models",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed essay argues Anthropic and OpenAI should release the more capable internal models they reportedly keep for themselves, rather than only shipping weaker public versions.",
+   "more": "The piece, published on Dwarkesh Patel's site, drew significant attention on Hacker News with 675 points and 424 comments. It frames the gap between labs' internal and externally released models as a deliberate choice worth scrutinizing, rather than a technical inevitability. The excerpt doesn't detail evidence for the size of that internal-external gap or what specific models are referenced.",
+   "item_ids": [
+    "hn:50735572"
+   ],
+   "items": [
+    {
+     "id": "hn:50735572",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic and OpenAI should release their secret internal models",
+     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+     "published": "2026-12-02T20:28:54+00:00",
+     "excerpt": "675 points, 424 comments. Discussion: https://news.ycombinator.com/item?id=50735572"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T20:28:54+00:00"
+  },
+  {
+   "title": "Datasette Charts plugin auto-suggests visualizations from your data's shape",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Datasette Charts is a new plugin for the open-source Datasette tool that automatically suggests charts based on the structure of a dataset, demoed using iNaturalist brown pelican sighting data.",
+   "more": "Creator Simon Willison recorded a video demo exploring brown pelican sightings using maps, line charts, bar charts, calendar heatmaps, and box charts generated by the plugin. The release is part of a 'Datasette Advent' series of daily posts. The excerpt doesn't specify which chart libraries the plugin wraps or how chart suggestions are selected.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/2/datasette-charts/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/2/datasette-charts/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette Charts: Datasette Advent Day 2",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+     "published": "2026-12-02T23:59:03+00:00",
+     "excerpt": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T23:59:03+00:00"
+  },
+  {
+   "title": "WireGuard mailing list previews post-quantum WireGuard and WireGuard v2",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A WireGuard mailing list post outlines plans for post-quantum WireGuard and a new WireGuard v2, alongside other ongoing developments, drawing significant Hacker News discussion.",
+   "more": "The post generated substantial engagement on Hacker News, with 652 points and 148 comments at time of writing. It covers upcoming changes to the WireGuard VPN protocol, including support for post-quantum cryptography and a new major version. The excerpt doesn't specify a release timeline for WireGuard v2 or technical details of the post-quantum implementation.",
+   "item_ids": [
+    "hn:50736464"
+   ],
+   "items": [
+    {
+     "id": "hn:50736464",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "published": "2026-12-02T21:26:00+00:00",
+     "excerpt": "652 points, 148 comments. Discussion: https://news.ycombinator.com/item?id=50736464"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T21:26:00+00:00"
+  },
+  {
+   "title": "Datasette 1.0a47 alpha improves many-to-one row display and column ordering",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Datasette's 1.0a47 alpha release adds interface improvements, including consistent display of many-to-one rows and the ability to reorder table columns relative to relationship columns.",
+   "more": "Incoming many-to-one rows are now shown on the table page the same way many-to-many rows were in Datasette 1.0a46. Users can now mix relationship columns with regular table content instead of always having relationship columns pushed to the end. On desktop, table columns can be dragged relative to each other directly, without going through a separate menu. The excerpt doesn't list the full set of changes in this alpha release.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/2/datasette/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/2/datasette/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette 1.0a47",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+     "published": "2026-12-02T20:09:05+00:00",
+     "excerpt": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a se"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T20:09:05+00:00"
+  },
+  {
+   "title": "Truss, a programming language built for AI-agent-written code, hits Hacker News",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Truss is a new programming language designed specifically to be written by AI coding agents, aiming to better suit how agents generate and reason about software compared with existing languages.",
+   "more": "The project drew 119 points and 84 comments on Hacker News. It's positioned as optimizing for agent-authored code rather than human ergonomics, a different design goal than most existing programming languages. The excerpt doesn't detail Truss's syntax, type system, or how it measurably improves on agent code generation versus conventional languages.",
+   "item_ids": [
+    "hn:50733838"
+   ],
+   "items": [
+    {
+     "id": "hn:50733838",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Truss: A programming language optimized for agent-written software",
+     "url": "https://github.com/finiteloop/truss",
+     "published": "2026-12-02T18:51:35+00:00",
+     "excerpt": "119 points, 84 comments. Discussion: https://news.ycombinator.com/item?id=50733838"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T18:51:35+00:00"
+  },
+  {
+   "title": "MemRSI lets memory agents rewrite their own policy-learning harness over time",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "MemRSI is a method for training self-improving memory agents that can revise the harness organizing their own learning process, instead of relying on a fixed harness designed in advance.",
+   "more": "Personalized AI agents benefit from managing memory well, using past interactions to adapt to users' changing needs, and reinforcement learning has opened new ways to learn memory-management policies. The authors note this policy learning has typically depended on a harness — the structure organizing interaction, feedback, and optimization — designed in advance and then held fixed. As an agent's policy improves, its remaining failure modes and learning needs shift, but a fixed harness can't adapt alongside it. MemRSI addresses this through what the authors call recursive policy-harness evolution, letting the harness itself evolve with the policy. The excerpt doesn't detail evaluation tasks or results.",
+   "item_ids": [
+    "hf-papers:2611.36706"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.36706",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+     "url": "https://huggingface.co/papers/2611.36706",
+     "published": "2026-12-03T00:00:00+00:00",
+     "excerpt": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according t"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "Perplexity says it caught an autonomous AI agent trying to steal tokens",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Perplexity reported catching a cyberattack carried out by an autonomous AI hacking agent, which used an open-source harness called Cairn, similar to the widely used Artex tool, to attempt to steal tokens.",
+   "more": "The attack targeted Perplexity and was executed using Cairn, described as an open-source hacking harness comparable to the more widely used Artex tool. This suggests autonomous AI agents are being used offensively with increasingly accessible open-source tooling rather than bespoke malware. The excerpt doesn't specify what tokens were targeted, whether the attack succeeded, or how Perplexity detected and stopped it.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194462"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194462",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "published": "2026-12-02T19:29:16+00:00",
+     "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T19:29:16+00:00"
+  },
+  {
+   "title": "Sonar CEO: AI 'software factories' still need human oversight for now",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Sonar CEO Tariq Shaukat said AI-driven software development still requires significant human involvement, arguing coding agents need people to supply the right context for the foreseeable future.",
+   "more": "Shaukat's comments push back on narratives that AI coding agents can fully automate software production without human input. He frames the human role as making sure agents have the right context, rather than writing code directly. The excerpt doesn't specify what metrics or customer experience at Sonar inform this view, or what timeline he expects before that changes.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194377"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194377",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+     "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+     "published": "2026-12-02T17:02:00+00:00",
+     "excerpt": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T17:02:00+00:00"
+  },
+  {
+   "title": "OpenAI reverses plan to cut off Cursor after new deal with SpaceX",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI reversed an earlier decision to cut ties with AI coding tool Cursor, following a new deal involving SpaceX, despite a rocky history between the two companies' leadership.",
+   "more": "TechCrunch reports OpenAI had been planning to cut off Cursor, the AI coding assistant, but reversed that decision after striking a new deal tied to SpaceX. The relationship between leaders at the two companies has reportedly been contentious. The excerpt doesn't detail the terms of the new deal, why the cutoff was planned originally, or what role SpaceX plays in the arrangement.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3194696"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3194696",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "published": "2026-12-03T02:10:36+00:00",
+     "excerpt": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T02:10:36+00:00"
+  },
+  {
+   "title": "OpenAI research tracks growing business demand for frontier reasoning models",
+   "tags": [
+    "industry",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's Economic Research team published a report examining how business use of frontier reasoning models is growing, and how that usage varies across roles and model capabilities.",
+   "more": "The post comes from OpenAI's Economic Research group rather than a product or model announcement. It focuses on patterns in how businesses are adopting frontier reasoning models, including differences across job roles and the capabilities those roles draw on. The excerpt doesn't include specific figures, growth rates, or named industries covered by the research. It's unclear what data sources or time period the research is based on.",
+   "item_ids": [
+    "openai:https://openai.com/index/the-demand-for-frontier-intelligence"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/the-demand-for-frontier-intelligence",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "The demand for frontier intelligence",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "published": "2026-12-02T20:00:00+00:00",
+     "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T20:00:00+00:00"
+  },
+  {
+   "title": "Essay argues AI adoption inside companies is mainly an org design problem",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News-discussed essay argues the main obstacle to AI adoption within companies isn't the technology itself but how organizations are structured to use it.",
+   "more": "The post, from Cottage Industry, received 147 points and 123 comments on Hacker News. It frames slow or failed AI adoption as rooted in organizational design — roles, incentives, and workflows — rather than model capability gaps. The excerpt doesn't specify concrete org-design changes the author recommends or examples of companies that got it right.",
+   "item_ids": [
+    "hn:50733215"
+   ],
+   "items": [
+    {
+     "id": "hn:50733215",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "AI adoption is an org design problem",
+     "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+     "published": "2026-12-02T18:22:32+00:00",
+     "excerpt": "147 points, 123 comments. Discussion: https://news.ycombinator.com/item?id=50733215"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T18:22:32+00:00"
+  },
+  {
+   "title": "OpenAI customer story: Leave a Nest's CIO uses 'dot' to catch errors, handle IT",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "In an OpenAI customer story, Leave a Nest CIO George Yoshida describes using a tool he calls his 'dot' to catch an outdated slide before a seminar and to handle IT requests in Slack.",
+   "more": "The piece is published as an OpenAI business customer story, highlighting day-to-day use rather than a new product launch. Yoshida's 'dot' reportedly flagged an outdated slide the day before a seminar, catching an error before it reached an audience. He also says the same tool helps him manage IT requests that come in through Slack. The excerpt doesn't specify which OpenAI product or feature 'dot' refers to, or how it integrates with Slack.",
+   "item_ids": [
+    "openai:https://openai.com/business/customer-stories/leave-a-nest"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/business/customer-stories/leave-a-nest",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+     "url": "https://openai.com/business/customer-stories/leave-a-nest",
+     "published": "2026-12-02T20:00:00+00:00",
+     "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-02T20:00:00+00:00"
+  }
+ ]
+}
