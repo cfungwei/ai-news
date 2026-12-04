@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-04",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "HumanLean fact-checks AI-generated math solutions, makes them human-readable",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers built HumanLean, a system that fact-checks AI-generated math solutions and rewrites them so humans can follow the reasoning, addressing widespread errors in AI math output.",
+   "more": "AI-generated math solutions are reportedly littered with problems, prompting researchers to build an AI-based fix. The resulting system, HumanLean, both verifies the correctness of AI math solutions and ensures the results are written in a way that is easy for humans to check and understand.",
+   "item_ids": [
+    "wired-ai:6b009f81835bfa4de33ecb69"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b009f81835bfa4de33ecb69",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+     "published": "2026-12-04T10:30:00+00:00",
+     "excerpt": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T10:30:00+00:00"
+  },
+  {
+   "title": "Paper proposes agentic AI for 3D geometric perception from images and video",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper applies agentic AI — dynamically composing tools and adapting strategies — to geometric perception, recovering 3D structure and motion from images and video, rather than using fixed feed-forward or optimization pipelines.",
+   "more": "AI agents increasingly compose tools and adapt their strategies rather than following a fixed procedure, and this paper applies that approach to geometric perception: recovering 3D structure and motion from images and video. The authors note that visual evidence captured in the wild often requires different reasoning strategies depending on the scene, which fixed pipelines handle poorly. They position the work against existing feed-forward, optimization-based, and hybrid methods for this task.",
+   "item_ids": [
+    "hf-papers:2612.06322"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.06322",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Agentic Geometric Perception",
+     "url": "https://huggingface.co/papers/2612.06322",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "EviPilot trains embodied VLM agents to gather and act on visual evidence",
+   "tags": [
+    "research",
+    "agents",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces EviPilot, a vision-language model trained with a code-based harness so embodied agents learn when and how to use perception tools and react to execution feedback.",
+   "more": "EviPilot is a VLM trained through a unified code-based harness connecting visual reasoning to environment interaction. A persistent Python workspace lets the model compose perception and spatial tools, compute over their outputs, and respond to feedback from acting in the environment. The authors frame this as addressing a gap in embodied agents: knowing when to invoke tools and how to combine their outputs, not just interpreting what they see.",
+   "item_ids": [
+    "hf-papers:2612.05163"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05163",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+     "url": "https://huggingface.co/papers/2612.05163",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "AnyFlow 2.0 tackles diversity loss in few-step video diffusion distillation",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper introduces AnyFlow 2.0, a single-stage video diffusion distillation method meant to fix the diversity loss seen in prior joint trajectory-and-distribution approaches like the original AnyFlow.",
+   "more": "Joint trajectory and distribution distillation tries to preserve a teacher model's dynamics and diversity while correcting distributional drift in few-step diffusion models. The authors say prior methods, including the original AnyFlow, still lose diversity, which they attribute to insufficient guidance within large transitions and to applying trajectory and distribution supervision to different states. AnyFlow 2.0 is proposed as a single-stage distillation method meant to address both issues at once.",
+   "item_ids": [
+    "hf-papers:2612.05524"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05524",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+     "url": "https://huggingface.co/papers/2612.05524",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "Paper addresses computer-use agents taking actions not grounded in the screen",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper studies why computer use agents, which operate desktop apps from screenshots, often take plausible but ungrounded actions, tracing it to imitation learning on human demonstrations.",
+   "more": "Computer use agents perceive screenshots and operate real desktop applications over long horizons, but the authors find they frequently take actions that look plausible for the task without being grounded in what's actually on screen. They attribute this to imitation learning on human demonstrations, where nearly every action has its intended effect, letting the agent learn to predict the next action from the instruction and history rather than the current screen. The paper proposes grounded policy learning to address this gap.",
+   "item_ids": [
+    "hf-papers:2612.04357"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.04357",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Grounded Policy Learning for Computer Use Agents",
+     "url": "https://huggingface.co/papers/2612.04357",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previou"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "WBench-Long benchmarks world models on hour-long interactive sessions",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, WBench-Long, tests interactive world models' ability to follow navigation commands and keep spatial memory over sessions lasting up to an hour, far longer than prior tests.",
+   "more": "Existing benchmarks for interactive world models rarely evaluate interactions beyond a few minutes, but WBench-Long introduces 840 first-person navigation sessions across 120 environments with durations from one minute to one hour. The evaluation uses shared equal-duration inverse-action scripts and local motion estimation to limit accumulated pose-estimation drift, plus gated revisit verification.",
+   "item_ids": [
+    "hf-papers:2612.05396"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05396",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+     "url": "https://huggingface.co/papers/2612.05396",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts, local motion estimation to limit accumulated pose estimation drift, and gated revisit verification to exc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "Study finds pretrained VLMs already know how to explore for missing evidence",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper on active perception finds that pretrained vision-language models already have exploration strategies for finding evidence outside their current view, without a separately trained exploration policy.",
+   "more": "Vision-language models interpret what they see well, but often need evidence that's out of view — inside a closed container or behind an occluding object. Active perception addresses this by acquiring missing evidence, which normally requires anticipating a view not yet seen, typically through an exploration strategy trained separately from the model that interprets observations. The authors show that pretrained VLMs already know how to explore for this evidence.",
+   "item_ids": [
+    "hf-papers:2612.03306"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.03306",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Rethinking Active Perception with Passive VLMs",
+     "url": "https://huggingface.co/papers/2612.03306",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and ident"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "Unpublished Anthropic and OpenAI research spurred post-quantum crypto warnings",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Unpublished research from Anthropic and OpenAI reportedly prompted US agencies to warn that AI could threaten current encryption standards sooner than expected, per the Financial Times.",
+   "more": "According to the Financial Times, unpublished research from OpenAI and Anthropic triggered the latest US encryption warnings, prompting a call to move toward post-quantum cryptography. The widely used RSA-2048 standard hasn't been broken or affected so far. In response, the NSA reportedly asked both companies to pause their relevant research and limit future work on the topic to small teams.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43639"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43639",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+     "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+     "published": "2026-12-04T11:27:36+00:00",
+     "excerpt": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T11:27:36+00:00"
+  },
+  {
+   "title": "AI toy makers pull back as bans loom in New York and California",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI-powered kids' toys are being delisted from Amazon and face upcoming bans in New York and California, pushing toy makers to pivot toward marketing AI companions to the elderly instead.",
+   "more": "AI kids' toys have been delisted on Amazon and face bans soon taking effect in New York and California. With that market closing off, AI toy makers are pivoting toward the elderly as a new target market instead of children. The report frames this holiday season as a steep decline for a product category that drew regulatory scrutiny.",
+   "item_ids": [
+    "wired-ai:6b1182e6848c0b6b1a8ecce1"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1182e6848c0b6b1a8ecce1",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Kids Toys Are Close to Extinction This Christmas",
+     "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+     "published": "2026-12-04T11:00:00+00:00",
+     "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T11:00:00+00:00"
+  },
+  {
+   "title": "Alibaba's Qwen4-35B-A3B runs tasks 6x cheaper than its predecessor",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Alibaba released Qwen4-35B-A3B, an open, image-capable language model using only 3 of its 35 billion parameters per task, cutting cost to $0.55 per task, about 6x less than Qwen3.8-27B.",
+   "more": "Qwen4-35B-A3B is an open language model with image processing that uses the flagship Qwen4-Max architecture but activates only 3 billion of its 35 billion parameters per task. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, roughly six times less than Qwen3.8-27B. The weights run locally via Ollama, vLLM, and SGLang.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43630"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43630",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+     "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+     "published": "2026-12-04T10:17:36+00:00",
+     "excerpt": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared fir"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T10:17:36+00:00"
+  },
+  {
+   "title": "OpenAI's revenue falls nearly 20% short of forecast ahead of potential IPO",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's annualized revenue has stalled at $50 billion, missing its internal forecast by nearly 20%, largely blamed on GPT-6.2's weak launch, while rival Anthropic raised $81 billion in its IPO.",
+   "more": "OpenAI is reportedly missing its own internal revenue forecast by close to 20 percent as it weighs a potential IPO. Its annualized revenue has stalled at $50 billion, which the report attributes mainly to a weak launch for GPT-6.2. The shortfall comes as rival Anthropic raised $81 billion in its own IPO.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43638"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43638",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+     "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+     "published": "2026-12-04T11:23:35+00:00",
+     "excerpt": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T11:23:35+00:00"
+  },
+  {
+   "title": "Essay argues generative AI use is building up 'intellectual debt'",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "An essay titled 'Intellectual Debt After Generative AI' topped Hacker News today, drawing 185 points and 164 comments in discussion of debt accrued by outsourcing thinking to generative AI.",
+   "more": "The essay, titled \"Intellectual Debt After Generative AI,\" was the top Hacker News discussion of the day, drawing 185 points and 164 comments.",
+   "item_ids": [
+    "hn:50757517"
+   ],
+   "items": [
+    {
+     "id": "hn:50757517",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Intellectual Debt After Generative AI",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "published": "2026-12-04T07:24:44+00:00",
+     "excerpt": "185 points, 164 comments. Discussion: https://news.ycombinator.com/item?id=50757517"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T07:24:44+00:00"
+  }
+ ]
+}
