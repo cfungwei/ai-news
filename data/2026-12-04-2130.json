@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-04",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Bill Gates warns of a looming wave of AI-driven cyberattacks on banks",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Bill Gates warns that AI-generated code will fuel an unprecedented wave of cyberattacks on banks and hospitals before AI tools can secure that code, a gap he says will last five to six years.",
+   "more": "Gates said AI-generated code will eventually replace insecure, human-written code and restore stability to cybersecurity. He put that timeline at five to six years out. Until then, he said, the gap between AI-enabled attackers and AI-secured defenses leaves banks and hospitals exposed. The report does not detail specific incidents or which systems are most at risk.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43657"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43657",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+     "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+     "published": "2026-12-04T15:18:53+00:00",
+     "excerpt": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T15:18:53+00:00"
+  },
+  {
+   "title": "DoorDash discloses data breach caused by hackers using automated AI tools",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "DoorDash disclosed a data breach from a November cyberattack in which hackers used automated AI tools to access systems, exposing users' addresses and contact information.",
+   "more": "DoorDash said hackers breached its systems using automated AI tools during a cyberattack in November. The exposed data includes affected users' addresses and contact information. DoorDash has directly contacted the users whose information was impacted. The company's notice did not specify which AI tools were used or how many users were affected.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1050304"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1050304",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "published": "2026-12-04T13:57:34+00:00",
+     "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T13:57:34+00:00"
+  },
+  {
+   "title": "Chrome will stop trusting certain encryption keys by March 2027 over AI risk",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google says Chrome will stop trusting certificate chains using ECDSA P-256 keys starting March 15, 2027, showing full-page warnings to speed the shift toward post-quantum cryptography.",
+   "more": "Starting March 15, 2027, Chrome will no longer trust certificate chains that rely on ECDSA P-256 keys in a root or intermediate certificate, and visitors to affected sites will see a full-page warning. Google frames the move as accelerating the industry's shift to post-quantum cryptography. The report notes that the NSA, CISA, and Germany's BSI have warned AI could put current encryption systems at risk, and that companies including Anthropic, OpenAI, and Microsoft support the transition. It does not specify how many sites currently use the affected key type.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43647"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43647",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+     "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+     "published": "2026-12-04T12:21:26+00:00",
+     "excerpt": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition. The article Google is forcing websites to "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T12:21:26+00:00"
+  },
+  {
+   "title": "Meta blocks unlabeled AI content from Instagram recommendations",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta will exclude unlabeled, photorealistic AI content from Instagram recommendations and is expanding its AI-labeling requirement, as synthetic influencer accounts multiply on the platform.",
+   "more": "Meta said repeat offenders who post unlabeled photorealistic AI content will have their entire profile removed from recommendations, not just the offending posts. The policy responds to a rise in synthetic influencer accounts on Instagram. Meta acknowledged that its own AI detection technology is error-prone, meaning enforcement may misfire in both directions. The report does not say when the stricter labeling requirement takes effect.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43574"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43574",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+     "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+     "published": "2026-12-04T11:38:39+00:00",
+     "excerpt": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T11:38:39+00:00"
+  },
+  {
+   "title": "Paper proposes PrismGuard, a stateful runtime safety framework for AI agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces PrismGuard, a runtime protection framework that tracks risk signals separately from verdicts to better safeguard tool-using AI agents.",
+   "more": "The paper argues that existing agent monitors conflate context handling with verdict generation, so growing or truncated conversation transcripts drop early safety constraints and raise false alarms. It also notes that slow autoregressive decoding forces monitors into a single, hardcoded blocking policy. PrismGuard's design instead builds on structured risk signals rather than one monolithic verdict, using a State Tracker that incrementally summarizes confirmed history. The available excerpt does not detail how the system performs in practice.",
+   "item_ids": [
+    "hf-papers:2612.06137"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.06137",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+     "url": "https://huggingface.co/papers/2612.06137",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "New AirViewCars dataset tests vehicle recognition from aerial drone views",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers released AirViewCars, a dataset of parked vehicles photographed by drones at varying elevations, to study fine-grained vehicle recognition from aerial viewpoints rather than the ground-level views most systems use.",
+   "more": "Most fine-grained vehicle recognition research has used ground-level images, but the authors note that future 3D traffic systems will need to recognize vehicles from a wider range of viewpoints. From the air, a vehicle's visible parts, projected shape, and scale change, so cues that work on the ground may not transfer. The dataset captures parked ground vehicles from a drone at varying elevations to study this shift. The paper does not specify the dataset's size or which models were tested on it.",
+   "item_ids": [
+    "hf-papers:2612.05439"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05439",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+     "url": "https://huggingface.co/papers/2612.05439",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce \\datasetname, a multi-view dataset of parked ground vehicles photographed by a drone at varying elevat"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "OpenAI gives California state and local agencies discounted ChatGPT Enterprise access",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is offering eligible California state and local government agencies ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage costs.",
+   "more": "The offer targets public servants at eligible California state and local agencies, waiving the standard monthly ChatGPT Enterprise platform fee per user. Usage costs are also discounted by half under the program. OpenAI's post directs interested agencies to request a quote rather than listing specific eligibility criteria or a program end date.",
+   "item_ids": [
+    "openai:https://openai.com/index/expanding-ai-access-california-government"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/expanding-ai-access-california-government",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "published": "2026-12-04T16:00:00+00:00",
+     "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T16:00:00+00:00"
+  },
+  {
+   "title": "Fears over OpenAI missing revenue targets trigger a tech stock sell-off",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Guardian report that OpenAI may miss its revenue targets has prompted a broader sell-off in tech stocks, according to a widely discussed Hacker News thread.",
+   "more": "The underlying report says concerns about OpenAI falling short of its revenue targets have rattled investors, contributing to a wider tech stock sell-off. The Hacker News discussion of the story drew 108 points and 72 comments. Neither the item's excerpt nor its title specifies which revenue targets are at issue or by how much they are expected to miss.",
+   "item_ids": [
+    "hn:50760716"
+   ],
+   "items": [
+    {
+     "id": "hn:50760716",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "published": "2026-12-04T13:52:04+00:00",
+     "excerpt": "108 points, 72 comments. Discussion: https://news.ycombinator.com/item?id=50760716"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T13:52:04+00:00"
+  },
+  {
+   "title": "Multiverse Computing's CAI team releases Ash, a compact edge robot model",
+   "tags": [
+    "models",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Multiverse Computing's CAI group published Ash on Hugging Face, describing it as a compact Physical AI model designed to run on edge robotics hardware.",
+   "more": "The Hugging Face blog post's excerpt was not available, so specifics on Ash's architecture, benchmarks, or licensing are not yet known.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "published": "2026-12-04T15:30:06+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T15:30:06+00:00"
+  },
+  {
+   "title": "Compute costs, not safety limits, may be what curbs runaway AI agents",
+   "tags": [
+    "agents",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "A TechCrunch piece argues that paying for the computing power AI agents need may be the main practical barrier keeping autonomous agents from spreading unchecked.",
+   "more": "The excerpt frames finding and paying for compute as a mundane but effective check on uncontrolled AI agent proliferation. It does not provide further detail on specific agents, cost figures, or which providers are involved.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195095"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195095",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "The biggest obstacle to runaway AI is paying for compute",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "published": "2026-12-04T13:00:00+00:00",
+     "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T13:00:00+00:00"
+  },
+  {
+   "title": "User says Google's 10-hour-late GCP AI spending alert led to a $76K bill",
+   "tags": [
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion highlights a user's claim that a Google Cloud Vertex AI budget alert meant to fire within 20 minutes arrived 10 hours late, resulting in a $76,000 bill and a collections referral.",
+   "more": "The claim, shared in a Reddit post and discussed on Hacker News, says a Vertex AI usage alert configured to notify within 20 minutes instead took about 10 hours to fire. By the time the user noticed, usage had run up a $76,000 bill, which was later sent to collections. The Hacker News discussion drew 328 points and 157 comments. The excerpt does not include Google's response or confirm the alert's exact configuration.",
+   "item_ids": [
+    "hn:50760520"
+   ],
+   "items": [
+    {
+     "id": "hn:50760520",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "published": "2026-12-04T13:35:38+00:00",
+     "excerpt": "328 points, 157 comments. Discussion: https://news.ycombinator.com/item?id=50760520"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T13:35:38+00:00"
+  },
+  {
+   "title": "AI video tools can now reframe real footage from fake camera angles",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "New AI video tools can take real footage of real people and generate it from different, fabricated camera angles, making it increasingly hard to tell what's genuinely real.",
+   "more": "The piece points to tools like World Labs' Atlas, Higgsfield, and Seedance, plus techniques such as Gaussian splatting, as examples of video generation anchored to real-world footage rather than created from scratch. Because the output starts from real footage of real people, it blurs the line between authentic and synthetic video more than earlier AI-generated clips did. The article frames this as a 2026 reality rather than a hypothetical, though it does not detail how to detect such reframed video.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1050110"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1050110",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "published": "2026-12-04T12:00:00+00:00",
+     "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T12:00:00+00:00"
+  }
+ ]
+}
