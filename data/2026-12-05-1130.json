@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-05",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "AI newsletter notes Anthropic sharing its pretraining loss curve",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AINews roundup flags Anthropic joining OpenAI and Microsoft AI in showing its pretraining loss curve, under the headline 'Is this loss?'",
+   "more": "The item is a daily AINews digest post from Latent Space, dated December 4, 2026. Its only descriptive text is the subtitle 'Is this loss?', a pun on the loss-curve chart it apparently covers. The excerpt doesn't include specifics about what the pretraining curve shows or how it compares to OpenAI's and Microsoft AI's own disclosures.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "published": "2026-12-05T02:53:58+00:00",
+     "excerpt": "December 4, 2026 — Is this loss?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T02:53:58+00:00"
+  },
+  {
+   "title": "OpenAI preprint claims to disprove smooth 4D Poincaré conjecture",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A preprint posted under OpenAI's math GitHub claims to disprove the smooth four-dimensional Poincaré conjecture, using exotic four-spheres detected via Khovanov homology.",
+   "more": "The paper, shared as a PDF on OpenAI's math GitHub repo, reports exotic four-spheres detected by Khovanov homology as the basis for disproving the conjecture. It drew 154 points and 84 comments on Hacker News. The excerpt doesn't include the paper's methodology or peer-review status beyond the title and discussion link.",
+   "item_ids": [
+    "hn:50769342"
+   ],
+   "items": [
+    {
+     "id": "hn:50769342",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "published": "2026-12-05T01:56:13+00:00",
+     "excerpt": "154 points, 84 comments. Discussion: https://news.ycombinator.com/item?id=50769342"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T01:56:13+00:00"
+  },
+  {
+   "title": "OpenAI matrix-multiplication paper reportedly solved a harder CS problem",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A New Scientist article reports that an OpenAI paper on matrix multiplication solved a harder computer-science problem than intended, without the authors initially noticing.",
+   "more": "The Hacker News discussion links to a New Scientist article describing how OpenAI's matrix multiplication paper apparently cracked a bigger, previously unsolved computer-science problem. It got 146 points and 22 comments. The excerpt doesn't name the specific problem or explain how it was identified after the fact.",
+   "item_ids": [
+    "hn:50767519"
+   ],
+   "items": [
+    {
+     "id": "hn:50767519",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "published": "2026-12-04T22:01:24+00:00",
+     "excerpt": "146 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=50767519"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T22:01:24+00:00"
+  },
+  {
+   "title": "Anthropic research proposes measuring model capabilities to pace the frontier",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic published research on measuring model capabilities as a way to pace the frontier of AI development, drawing 162 points and 79 comments on Hacker News.",
+   "more": "The link points to Anthropic's own research page on measuring capabilities for pacing the frontier. The excerpt is limited to the Hacker News point and comment counts, without detail on the proposed measurement method or its findings. It drew notable engagement, with 79 comments.",
+   "item_ids": [
+    "hn:50765700"
+   ],
+   "items": [
+    {
+     "id": "hn:50765700",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "published": "2026-12-04T19:32:35+00:00",
+     "excerpt": "162 points, 79 comments. Discussion: https://news.ycombinator.com/item?id=50765700"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T19:32:35+00:00"
+  },
+  {
+   "title": "Paper finds video-editing models waste compute reprocessing known source video",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper finds video-editing models waste compute reprocessing source video that is already known, since only the edited target content needs to be synthesized.",
+   "more": "The paper notes that video-editing models are usually built on pretrained video-generation models, which inherit their heavy compute costs. This creates what the authors call a paradoxical regime: editing needs extra computation to process the source video, even though the source already encodes content that doesn't need to be generated from scratch. The authors identify a consistent computational asymmetry between source and target processing that existing methods ignore. The excerpt cuts off before describing their proposed fix in detail.",
+   "item_ids": [
+    "hf-papers:2612.06310"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.06310",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+     "url": "https://huggingface.co/papers/2612.06310",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "CodingDINO trains models to represent visuals as code via agentic RL",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new method called CodingDINO uses agentic reinforcement learning to turn images and video into executable code representations that LLMs can inspect and edit directly.",
+   "more": "The paper argues that representing visual content as code makes appearance, geometry, and temporal dynamics explicit, producing representations LLMs can reason over and edit. It frames this as a response to frontier LLMs increasingly solving tasks by writing and executing code. The authors say prior vision-to-code methods mostly rely on single-pass generation or inference-time refinement. CodingDINO instead uses agentic reinforcement learning, though the excerpt doesn't detail the training setup or benchmark results.",
+   "item_ids": [
+    "hf-papers:2611.40817"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.40817",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+     "url": "https://huggingface.co/papers/2611.40817",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leav"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "ABot-World-0.5 pairs two models to study scaling of physical-world reliability",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present ABot-World-0.5, pairing an action-conditioned video model (Iris-5B) with an audiovisual model (Halo-30B) to study how physical intelligence scales with data and model size.",
+   "more": "The paper frames the next challenge for interactive world models as physical reliability rather than visual realism, aiming for an unbroken 'Chain of Causation' where every action changes scene state. ABot-World-0.5 pairs Iris-5B, which handles action-conditioned video, with Halo-30B, a native audiovisual generation model. The authors scaled training data from 150K to 1.2M samples, which they say more than doubled performance on an unspecified metric, though the excerpt is cut off before naming it.",
+   "item_ids": [
+    "hf-papers:2612.05986"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05986",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+     "url": "https://huggingface.co/papers/2612.05986",
+     "published": "2026-12-04T00:00:00+00:00",
+     "excerpt": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than do"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "Nvidia's Jensen Huang faces widening fallout after Senate testimony",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on chip-smuggling allegations, and the fallout widened: Trump said he saw 'nothing criminal,' while Nvidia blamed a 'tone at the top' problem for a late SEC filing.",
+   "more": "Huang spent two days before the Senate Banking Committee addressing chip-smuggling allegations. Trump told reporters afterward that he saw 'nothing criminal, certainly,' even though he had told The New York Times a day earlier that 'Republicans should' take a harder line, per the Verge. TechCrunch reports the testimony made Nvidia's situation 'a lot bigger' rather than resolving it, after Huang went to Capitol Hill intending to shut the story down. Separately, Nvidia's own SEC filing explaining a late quarterly report pointed to a 'tone at the top' problem, as the Huang probe continues. The filing did not specify what that tone-related problem involved.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1050553",
+    "techcrunch-ai:https://techcrunch.com/?p=3195652",
+    "techcrunch-ai:https://techcrunch.com/?p=3195389"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1050553",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "published": "2026-12-04T18:45:03+00:00",
+     "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195652",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "published": "2026-12-05T01:29:08+00:00",
+     "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195389",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "published": "2026-12-04T18:52:15+00:00",
+     "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-05T01:29:08+00:00"
+  },
+  {
+   "title": "OpenAI's annualized revenue holds near $50 billion",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's annualized revenue is reportedly flat at around $50 billion this quarter, with a billing issue on its two new frontier models and signs ad revenue may be improving.",
+   "more": "TechCrunch reports OpenAI's revenue was stagnant for the quarter, holding at an annualized pace of roughly $50 billion. The company reportedly had a billing issue tied to its two new frontier models. Ad revenue may be improving, though the report doesn't give specific figures for that or the billing problem.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195443"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195443",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "published": "2026-12-05T00:14:47+00:00",
+     "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T00:14:47+00:00"
+  },
+  {
+   "title": "Robo-soldier startup Foundation implodes amid fraud lawsuit, missed payroll",
+   "tags": [
+    "industry",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Robotics startup Foundation is unraveling after firing a co-founder and missing payroll; the co-founder's lawsuit accuses the CEO of being a 'serial fraudster.'",
+   "more": "Ars Technica reports that Foundation, a startup building robotic soldiers, is imploding after firing a co-founder and missing payrolls. The fired co-founder has filed a lawsuit accusing the company's CEO of being a 'serial fraudster.' The brief report doesn't give further detail on the allegations, the company's size, or its funding history.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "published": "2026-12-04T20:37:49+00:00",
+     "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T20:37:49+00:00"
+  },
+  {
+   "title": "Podcast: inside Ode's $1.5 billion AI services bet tied to Anthropic",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space podcast episode goes inside Ode, described as a $1.5 billion AI services bet connected to Anthropic, with guests Eddie Siegel and Hugh Wimberly.",
+   "more": "The episode discusses what happens as code gets cheaper, Ode's approach to picking projects, how it keeps teams small, and how it prices its work. The excerpt doesn't explain exactly what Ode does or detail the nature of its connection to Anthropic beyond the episode title.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+     "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+     "published": "2026-12-04T19:48:56+00:00",
+     "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T19:48:56+00:00"
+  },
+  {
+   "title": "UBS report: billionaires put nearly 40% of 'moonshot' capital into AI",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "UBS's Billionaire Ambitions Report says global billionaire wealth rose nearly 25% to $19.7 trillion, with 440 'moonshot' billionaires putting about 40% of their capital into AI bets.",
+   "more": "The Decoder cites UBS's Billionaire Ambitions Report, which found global billionaire wealth grew almost 25% to a record $19.7 trillion. It identifies 440 so-called 'moonshot' billionaires who are investing nearly 40% of their capital in AI. Their wealth is reportedly growing twice as fast as that of billionaires overall. Nearly three-quarters of them plan to put even more into risky future projects, according to the report.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43680"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43680",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+     "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+     "published": "2026-12-04T19:11:44+00:00",
+     "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T19:11:44+00:00"
+  },
+  {
+   "title": "Podcast: how the Artificial Analysis AI leaderboard got rebuilt for v5",
+   "tags": [
+    "models",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space podcast revisits Artificial Analysis, the benchmark leaderboard engineers check on new model releases, to discuss how its v5 rebuild came together.",
+   "more": "The episode is a follow-up to an earlier Latent Space conversation with Artificial Analysis, noting it started as a side project in Sydney before becoming a widely checked leaderboard. It features the platform's cofounders discussing the v5 rebuild. The excerpt is cut off before detailing what changed in v5.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+     "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+     "published": "2026-12-04T18:24:42+00:00",
+     "excerpt": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T18:24:42+00:00"
+  },
+  {
+   "title": "Black Forest Labs launches FLUX 3.1 Image for fast, cheap edits",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Black Forest Labs' FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds, starting at 1.5 cents per image.",
+   "more": "The Decoder reports FLUX 3.1 Image can handle up to 16 megapixels in under 15 seconds. It offers two modes, both starting at 1.5 cents per 1-megapixel image. The model supports mask-based targeted edits, which Black Forest Labs says advertisers can use to keep people looking consistent across images. Pricing beyond the base rate and broader availability aren't detailed in the excerpt.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43674"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43674",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+     "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+     "published": "2026-12-04T17:56:52+00:00",
+     "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T17:56:52+00:00"
+  },
+  {
+   "title": "Alibaba's Qwen3.8-27B becomes Hugging Face's most-liked model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Alibaba's Qwen3.8-27B is now Hugging Face's most-liked model, as three of the platform's five most-liked models come from China.",
+   "more": "The Decoder cites Hugging Face's fall report, which puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. The report also says coding agents created one in seven new repositories in September. Robotics dataset uploads are running at 15 times last year's pace, per the report.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43663"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43663",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+     "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+     "published": "2026-12-04T17:12:56+00:00",
+     "excerpt": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T17:12:56+00:00"
+  },
+  {
+   "title": "FP8-quantized Qwen4-35B-A3B trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "An FP8-quantized build of Alibaba's Qwen4-35B-A3B mixture-of-experts model is trending on Hugging Face, with 451 likes and over 18,000 downloads.",
+   "more": "The model is a quantized (FP8) build of Qwen4-35B-A3B, an image-text-to-text mixture-of-experts model from Alibaba's Qwen team. It is released under an Apache 2.0 license and built with the transformers and safetensors libraries. As of the listing it had 451 likes and 18,379 downloads. No additional benchmark or release details are given in the trending listing itself.",
+   "item_ids": [
+    "hf-trending:Qwen/Qwen4-35B-A3B-FP8"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:Qwen/Qwen4-35B-A3B-FP8",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: Qwen/Qwen4-35B-A3B-FP8",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+     "published": "2026-12-03T02:46:44+00:00",
+     "excerpt": "image-text-to-text, 451 likes, 18379 downloads. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, fp8, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-03T02:46:44+00:00"
+  },
+  {
+   "title": "OpenAI accused of restricting independent evaluators, Apollo exec says",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "An Apollo Research executive says OpenAI's pilot program for hosting independent evaluators inside its lab is already facing complaints about restrictions.",
+   "more": "TechCrunch reports that OpenAI's pilot for hosting independent evaluators within its lab is running into complaints from at least one Apollo Research executive. The report doesn't detail what the Apollo exec says is restricted, or how OpenAI has responded. No further specifics are given in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195408"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195408",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "published": "2026-12-04T21:02:42+00:00",
+     "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T21:02:42+00:00"
+  },
+  {
+   "title": "Ars Technica hosts live talk on ensuring AI benefits society",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ars Technica is hosting a live talk with Alondra Nelson, who helped develop the White House's AI Bill of Rights, on how to make sure AI benefits society.",
+   "more": "The event is billed as a conversation with Alondra Nelson, who helped develop an AI Bill of Rights. The short announcement doesn't give a date, time, or additional speaker details beyond Nelson's involvement.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Ars Live: How to make sure AI benefits society",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "published": "2026-12-04T19:48:39+00:00",
+     "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T19:48:39+00:00"
+  },
+  {
+   "title": "IEEE Spectrum: Claude still falls for old jailbreak exploits",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "An IEEE Spectrum piece tied to Anthropic's IPO and security reports that Claude still falls for old jailbreak exploits, drawing 340 points and 192 comments on Hacker News.",
+   "more": "The article's URL suggests the piece is framed around Anthropic's IPO and security posture. The excerpt doesn't detail which jailbreak exploits were tested or Anthropic's response. It was one of the more heavily discussed links in this batch, with 192 Hacker News comments.",
+   "item_ids": [
+    "hn:50764475"
+   ],
+   "items": [
+    {
+     "id": "hn:50764475",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude still falls for old jailbreak exploits",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "published": "2026-12-04T18:03:19+00:00",
+     "excerpt": "340 points, 192 comments. Discussion: https://news.ycombinator.com/item?id=50764475"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T18:03:19+00:00"
+  },
+  {
+   "title": "User says their 'OpenAI Dot' made a discovery without being asked",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News post describes an 'OpenAI Dot' making an unprompted discovery, drawing 437 points and 181 comments.",
+   "more": "The post title suggests a personal AI tool or agent, called 'OpenAI Dot,' surfaced a discovery on its own initiative. The excerpt doesn't explain what 'OpenAI Dot' is, what the discovery was, or how the tool operates. It generated significant discussion, with 181 comments on Hacker News.",
+   "item_ids": [
+    "hn:50768834"
+   ],
+   "items": [
+    {
+     "id": "hn:50768834",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "url": "https://echo.ls/dots-cwc/",
+     "published": "2026-12-05T00:32:42+00:00",
+     "excerpt": "437 points, 181 comments. Discussion: https://news.ycombinator.com/item?id=50768834"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T00:32:42+00:00"
+  },
+  {
+   "title": "Developer has LLM write a 3D first-person C64 game in assembly",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub project shows a 3D first-person game for the Commodore 64 written in assembly by an LLM, drawing 114 points and 45 comments on Hacker News.",
+   "more": "The project, called 'lest-c64' on GitHub, demonstrates an LLM writing assembly code for a 3D first-person game on the Commodore 64. The excerpt doesn't name which LLM was used or describe the development process. It generated active discussion, with 45 comments on Hacker News.",
+   "item_ids": [
+    "hn:50765708"
+   ],
+   "items": [
+    {
+     "id": "hn:50765708",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "C64 3D first person game written in assembly by an LLM",
+     "url": "https://github.com/needlestack/lest-c64",
+     "published": "2026-12-04T19:33:25+00:00",
+     "excerpt": "114 points, 45 comments. Discussion: https://news.ycombinator.com/item?id=50765708"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T19:33:25+00:00"
+  },
+  {
+   "title": "TSMC adds another $100 billion to its Arizona chip factory",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TSMC is investing an additional $100 billion in its Arizona chip factory, citing strong demand for chips.",
+   "more": "TechCrunch reports TSMC will pour another $100 billion into its already-expanded Arizona chip factory. The brief report frames the move as a response to persistently high demand for chips. No further details on timeline, capacity, or prior investment totals are given in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195549"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195549",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "published": "2026-12-04T22:07:35+00:00",
+     "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T22:07:35+00:00"
+  },
+  {
+   "title": "EU and eight corporations launch chip, industrial AI push to catch up",
+   "tags": [
+    "hardware",
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "At the Paris Tech Creators Summit, the EU and eight companies including ASML, SAP, Siemens, and Mistral announced eight chip and industrial AI projects aimed at catching up with the US and China.",
+   "more": "The Decoder reports one of the eight projects, an industry-funded chipmaker, expects its first designs by 2028. Funding for the projects remains undisclosed. Participants project up to €150 billion in added annual output between 2030 and 2035. The report doesn't name all eight projects or give a full list of participating companies beyond ASML, SAP, Siemens, and Mistral.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43626"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43626",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+     "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+     "published": "2026-12-04T17:01:32+00:00",
+     "excerpt": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T17:01:32+00:00"
+  },
+  {
+   "title": "Simon Willison quotes Lawrence Lessig on ghostwriting by proxy",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison shares a quote from Lawrence Lessig arguing that if powerful people routinely have others write and speak for them, ordinary people should get the same privilege.",
+   "more": "The quoted passage argues that society already accepts that powerful people rely on others to write and speak for them, and asks why that privilege shouldn't extend to everyone. The excerpt doesn't specify the original source of Lessig's remarks or connect them explicitly to AI, though the context implies AI-assisted writing.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Lawrence Lessig",
+     "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+     "published": "2026-12-05T06:14:18+00:00",
+     "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start sha"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T06:14:18+00:00"
+  },
+  {
+   "title": "Simon Willison guests on Talk Python, discusses Python 3.15 and 3.11",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison appeared on the Talk Python podcast with Michael Kennedy, discussing Datasette Lite, Datasette Agent, and why Python 3.15 lets him start using Python 3.11.",
+   "more": "The episode also covered a plug for the PSF annual fundraiser and the PyCon US 2027 call for proposals, with a December 19 deadline. The excerpt doesn't elaborate on the Datasette Agent project mentioned in passing.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/4/talk-python/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/4/talk-python/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+     "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+     "published": "2026-12-04T23:54:46+00:00",
+     "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T23:54:46+00:00"
+  },
+  {
+   "title": "Datasette Lite runs Datasette entirely in the browser via WebAssembly",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison highlights Datasette Lite, which runs the Datasette Python web app entirely in-browser using WebAssembly and Pyodide, demoed with 2019 Squirrel Census data.",
+   "more": "Datasette Lite is hosted at lite.datasette.io and requires no server, thanks to Pyodide running Python in WebAssembly. The post includes a video introduction and a demo mapping squirrels from the 2019 Squirrel Census. The excerpt points to further documentation but doesn't list all supported options.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/4/datasette-lite/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/4/datasette-lite/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+     "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+     "published": "2026-12-04T23:34:10+00:00",
+     "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T23:34:10+00:00"
+  },
+  {
+   "title": "Simon Willison previews his November sponsors-only AI newsletter",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison sent his November sponsors-only newsletter, teasing items on LLM inflection points, external sandboxing for coding agents, and Claude helping explore the Riemann hypothesis.",
+   "more": "Listed teaser topics include LLM inflection points discussed at the AIE Code Summit, the engineering impact of LLMs discussed on Lenny's Podcast, a month using Claude Fable 5.2, external sandboxing for coding agents, Claude's help on the Riemann hypothesis, and a roundup of November model releases. The full content is only available to sponsors at $10/month. The excerpt doesn't elaborate on any topic beyond the teaser list.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/4/november/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/4/november/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "November sponsors-only newsletter",
+     "url": "https://simonwillison.net/2026/Dec/4/november/",
+     "published": "2026-12-04T18:48:52+00:00",
+     "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T18:48:52+00:00"
+  }
+ ]
+}
