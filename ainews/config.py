@@ -87,3 +87,19 @@ def load_env():
         key, sep, value = line.partition("=")
         if sep and not key.strip().startswith("#"):
             os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
+
+
+# Hosts a Run needs besides the Sources: installing packages, the digests branch, Telegram.
+RUN_HOSTS = ("pypi.org", "files.pythonhosted.org", "github.com", "api.telegram.org")
+
+
+def allowed_hosts():
+    """Every host a Run talks to, for the routine environment's Custom network allowlist."""
+    from urllib.parse import urlparse
+
+    urls = [s["url"] for s in sources()] + [s["base_url"] for s in sources() if s.get("base_url")]
+    urls.append(settings().get("votes_url") or "")
+    hosts = {urlparse(u).hostname for u in urls if u} | set(RUN_HOSTS)
+    if any(s["kind"] in ("hf_papers", "hf_trending") for s in sources()):
+        hosts.add("huggingface.co")
+    return sorted(h for h in hosts if h)
