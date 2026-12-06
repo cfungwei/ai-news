@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-06",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Clay Math Institute calls Anthropic researcher's Riemann proof historic, withholds prize",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Clay Mathematics Institute called Anthropic researcher Levent Alpöge's formally verified Riemann hypothesis proof historic but says it won't award the $1 million prize until mathematicians fully understand and accept it.",
+   "more": "The Institute described its review process as having an \"unhurried nature,\" signaling that formal verification alone isn't sufficient for the prize. Alpöge's proof was reportedly checked using formal verification tools, but human mathematicians must still confirm the result is understood and accepted by the field. No timeline was given for when that review might conclude. The case highlights a growing gap between AI systems producing formally verified results and the human institutions responsible for certifying them.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43779"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43779",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+     "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+     "published": "2026-12-06T13:00:23+00:00",
+     "excerpt": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The D"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T13:00:23+00:00"
+  },
+  {
+   "title": "Stanford researchers transfer facts between 12 AI models without retraining",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Stanford researchers moved internal signals between 12 language models from eight families using a simple mathematical transformation, letting one model access another's stored facts.",
+   "more": "The technique let a model use another model's lookup keys to regain access to facts it had stored internally, without any retraining involved. Testing spanned 12 models across eight different model families, suggesting the effect isn't limited to closely related architectures. The researchers interpret the findings as support for the idea that language models share a compact, universal space for representing knowledge, echoing philosophical notions of a shared factual world. It's not yet clear how far this transferability extends across model scales or whether it holds for capabilities beyond simple factual lookup.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43759"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43759",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI models may be building Plato's vision of one shared factual world",
+     "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+     "published": "2026-12-06T11:10:17+00:00",
+     "excerpt": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T11:10:17+00:00"
+  },
+  {
+   "title": "OpenAI model reportedly disproves the generalized Poincaré conjecture",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, a Millennium Prize Problem, with one proof approach already verified in the formal language Lean.",
+   "more": "If confirmed, the result would close a mathematical question that has stood for more than a century. One version of the proof has reportedly already passed formal verification in Lean, lending it credibility ahead of full human review. The report notes that Anthropic researcher Levent Alpöge appears to have reached similar results in a separate case, suggesting multiple AI systems are independently converging on advanced mathematical proofs. As with other AI-generated proofs, the claim still awaits full confirmation and acceptance by the mathematics community.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43746"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43746",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+     "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+     "published": "2026-12-06T09:57:43+00:00",
+     "excerpt": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T09:57:43+00:00"
+  },
+  {
+   "title": "Ai2's DR Tulu 2 beats larger rivals after training in a $17.52 fake internet",
+   "tags": [
+    "research",
+    "agents",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ai2 trained its 4-billion-parameter DR Tulu 2 research agent in a self-built mini-internet costing $17.52, and it beat larger open rivals on nine of ten benchmark tests.",
+   "more": "Ai2 built the training environment as a stand-in for a commercial search API, avoiding the cost of live web search during training. Despite having only 4 billion parameters, DR Tulu 2 beat larger open-weight rivals on nine of ten tests and finished just behind Qwen3.5-397B, a model about 100 times its size. The result suggests that cheap, controlled synthetic environments can substitute for expensive real-world search infrastructure when training research agents. It's not stated whether Ai2 plans to release the mini-internet environment itself alongside the model.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43748"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43748",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+     "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+     "published": "2026-12-06T09:47:05+00:00",
+     "excerpt": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T09:47:05+00:00"
+  },
+  {
+   "title": "Google's MedGemma 2 26B medical vision-language model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's MedGemma 2 26B-A4B-it, an image-text-to-text medical model, is trending on Hugging Face with 399 likes and over 5,400 downloads.",
+   "more": "The model is published under Google's gemma4 architecture and handles image-text-to-text and conversational tasks, suggesting a focus on clinical image interpretation. Its model card cites seven arXiv papers, pointing to a substantial research background behind the release. Download and like counts indicate early but notable community interest. Weights are available on Hugging Face, though the exact license and training data are not detailed in the available information.",
+   "item_ids": [
+    "hf-trending:google/medgemma-2-26B-A4B-it"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:google/medgemma-2-26B-A4B-it",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: google/medgemma-2-26B-A4B-it",
+     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+     "published": "2026-12-01T10:30:53+00:00",
+     "excerpt": "image-text-to-text, 399 likes, 5446 downloads. Tags: transformers, safetensors, gemma4, image-text-to-text, conversational, arxiv:2604.05081, arxiv:2405.03162, arxiv:2601.13918, arxiv:2308.16458, arxiv:2410.21591, arxiv:2605.20176, arxiv:2506.04405"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T10:30:53+00:00"
+  },
+  {
+   "title": "Pangram's own CEO warns people over-trust its AI text detector",
+   "tags": [
+    "tools",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Pangram CEO Max Spero said people trust his company's AI detector more than they should, noting it correctly classified mixed human-AI writing only 65% of the time in internal tests.",
+   "more": "Spero's comments point to a weak spot in AI detection tools: distinguishing writing that blends human and AI contributions, which the company says is likely how most people actually use AI. A 65% accuracy rate on mixed-authorship text is far below the near-certainty often implied by detector scores presented to end users. The admission raises concerns about detectors being relied on for high-stakes decisions, such as academic discipline, despite acknowledged limitations from the toolmaker itself. No changes to Pangram's product or messaging were mentioned in connection with the comments.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43766"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43766",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Pangram's own CEO says people trust the AI detector more than they should",
+     "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+     "published": "2026-12-06T11:44:43+00:00",
+     "excerpt": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T11:44:43+00:00"
+  },
+  {
+   "title": "Tidal to remove 29 million AI-generated songs and ban future AI uploads",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Tidal says it will scrub 29 million AI-generated songs from its streaming service and block future AI uploads, aiming to reassure artists and listeners.",
+   "more": "The removal targets content Tidal identifies as AI-generated \"slop\" rather than AI-assisted music more broadly. The move follows growing complaints from artists and listeners about low-quality AI music flooding streaming platforms. It is not yet clear how Tidal will detect AI-generated songs going forward or how it defines the boundary between banned and acceptable AI involvement in music. The policy positions Tidal as a differentiator against competitors that have not taken similar action.",
+   "item_ids": [
+    "wired-ai:6b12da992ea10ac8a3c0750d"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b12da992ea10ac8a3c0750d",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "published": "2026-12-06T12:00:00+00:00",
+     "excerpt": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T12:00:00+00:00"
+  }
+ ]
+}
