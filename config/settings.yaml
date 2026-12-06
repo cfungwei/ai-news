@@ -1,11 +1,26 @@
 timezone: "+08:00"          # Digest dates and schedule are in GMT+8.
 editions: ["06:30", "11:30", "16:30", "21:30"]
-                            # One Run per Edition. Must match the routine's cron
-                            # (30 6,11,16,21 * * *). Each uses one of the Pro plan's 5 routine
-                            # runs a day. A failed Edition's news arrives in the next one.
+                            # One Run per Edition. The routine's cron runs in UTC, so these
+                            # GMT+8 times are cron 30 22,3,8,13 * * *. Each uses one of the Pro
+                            # plan's 5 routine runs a day. A failed Edition's news arrives in
+                            # the next one.
 fetch_attempts: 3           # Attempts per network step before it counts as failed.
 first_run_lookback_hours: 24
 health_summary_day: Monday  # The weekly Source health summary goes to Telegram on this day.
 site_url: "https://cfungwei.github.io/ai-news/"
 digests_branch: digests
 votes_url: "https://ai-news-votes.ai-news-fungi.workers.dev"              # The Cloudflare Worker in worker/; empty hides the vote buttons.
+
+# Only for the API curate path (ainews/curate.py) and the eval. Normal Runs curate in the
+# routine and never read this.
+curate:
+  model: claude-opus-5-5
+  judge_model: claude-sonnet-5-5   # LLM-as-judge for Summary faithfulness in the eval.
+  effort: medium
+  max_tokens: 16000
+  max_retries: 4                   # SDK retries on 429, 5xx and connection errors.
+  prices:                          # USD per million tokens, for the cost each call reports.
+    claude-opus-5-5:   {input: 4.00, output: 20.00, cache_read: 0.20}
+    claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_read: 0.10}
+    claude-sonnet-5:   {input: 2.00, output: 10.00, cache_read: 0.20}
+    claude-haiku-5-5:  {input: 0.10, output: 0.50, cache_read: 0.01}
