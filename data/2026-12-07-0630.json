@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-07",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Latent Space argues for treating AI engineering as systems engineering",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space essay makes the case for a systems-thinking approach to AI engineering, rather than treating model and application building as separate concerns.",
+   "more": "The post frames AI engineering as requiring systems-level thinking rather than narrow, component-by-component development. It argues this framing better captures how AI applications actually fail and succeed in production. The excerpt available does not detail the specific frameworks, tools, or case studies referenced in the full essay. It reads as an opinion and framework piece rather than an announcement of a new tool or product.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "The Case for AI Systems Engineering",
+     "url": "https://latent.space/p/aisys/",
+     "published": "2026-12-06T21:52:58+00:00",
+     "excerpt": "A systems thinking approach to AI Engineering"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T21:52:58+00:00"
+  },
+  {
+   "title": "Datasette adds sandboxed custom HTML+JS 'Apps' for querying attached data",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison demos Datasette Apps, a new Datasette plugin feature letting users build custom HTML+JavaScript applications that run sandboxed queries against attached databases.",
+   "more": "Willison demonstrates the feature by building a custom dashboard app against iNaturalist pelican sightings data inside Datasette. Datasette Apps run in a sandbox with controlled access to query attached databases, rather than having unrestricted access. The feature is implemented via the datasette-apps plugin, and Willison points to its README for further detail. The post is part of his ongoing 'Datasette Advent' series of daily feature posts in December.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/6/datasette-apps/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/6/datasette-apps/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+     "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+     "published": "2026-12-06T21:40:29+00:00",
+     "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T21:40:29+00:00"
+  },
+  {
+   "title": "Pangram's CEO cautions against treating its AI detector as infallible",
+   "tags": [
+    "tools",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Pangram CEO Max Spero said people shouldn't assume the startup's AI-content detection tool is always correct, pushing back on treating it as infallible.",
+   "more": "Spero's comments acknowledge limitations in Pangram's AI-detection technology, which is used to flag AI-generated text and media. The remarks come as AI detectors broadly face scrutiny over false positives and false negatives. No specific accuracy figures or recent failure cases were cited in the report. The statement is notable for coming from the company's own CEO rather than an outside critic.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195745"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195745",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "published": "2026-12-06T16:32:36+00:00",
+     "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T16:32:36+00:00"
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder",
+   "tags": [
+    "industry",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anything is shutting down its AI app-building product about a year after reaching a $100 million valuation, and is telling customers to migrate to rival Replit.",
+   "more": "The company's AI app builder let users vibe-code applications, but it is winding the product down roughly a year after its valuation reportedly hit $100 million. Anything is directing its existing customers to migrate their projects to Replit, a competing vibe-coding platform. No reason for the shutdown was given in the report. The closure adds to a string of AI app-building startups facing pressure despite early high valuations.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195787"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195787",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "published": "2026-12-06T21:42:49+00:00",
+     "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T21:42:49+00:00"
+  },
+  {
+   "title": "SNL spoofs Jensen Huang's Senate hearing over Nvidia",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Saturday Night Live aired a sketch mocking Nvidia CEO Jensen Huang's recent appearance before the Senate, dubbing it a 'bipartisan whoopass.'",
+   "more": "The sketch satirizes Huang's testimony before a Senate hearing, playing up how lawmakers from both parties criticized him. The report frames the sketch's existence as an unsurprising next step after a hearing that drew wide attention. No details of the hearing's original subject matter or Huang's testimony are given beyond the sketch's framing. The item is entertainment coverage rather than reporting on the hearing itself.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195784"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195784",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "published": "2026-12-06T21:03:40+00:00",
+     "excerpt": "This was probably inevitable."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T21:03:40+00:00"
+  },
+  {
+   "title": "OpenAI's CFO says its '$3B ad run rate' figure was annualized from one day",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's CFO reportedly clarified that a widely cited '$3 billion ad run rate' figure was extrapolated from a single day's advertising revenue rather than a sustained rate.",
+   "more": "The claim, discussed in a widely upvoted (324 points, 187 comments) Hacker News thread linking to a tweet, suggests the $3 billion annualized ad run-rate figure that had circulated was based on one day's revenue projected over a full year. This would make the figure a rough extrapolation rather than a measured steady-state rate. The report does not include OpenAI's official statement or further context on actual ad revenue. The figure's origin and the CFO's exact wording are not detailed beyond the tweet reference.",
+   "item_ids": [
+    "hn:50784182"
+   ],
+   "items": [
+    {
+     "id": "hn:50784182",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "published": "2026-12-06T14:46:23+00:00",
+     "excerpt": "324 points, 187 comments. Discussion: https://news.ycombinator.com/item?id=50784182"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T14:46:23+00:00"
+  },
+  {
+   "title": "Show HN: StudyBolt bundles AI study tools into one platform",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "StudyBolt, shown on Hacker News, combines multiple AI-powered study tools into a single platform and has reached 101 points with no comments yet.",
+   "more": "The Show HN submission describes StudyBolt as combining various AI study tools into one platform, without detailing which specific tools or features are included. It had gathered 101 upvotes but no discussion comments at the time of the report. No information on pricing, launch stage, or the team behind it is given. As a Show HN post, it represents an independent launch rather than coverage by a news outlet.",
+   "item_ids": [
+    "hn:50787683"
+   ],
+   "items": [
+    {
+     "id": "hn:50787683",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "StudyBolt – Every AI study tool combined into one platform",
+     "url": "https://studybolt.ai/",
+     "published": "2026-12-06T20:59:31+00:00",
+     "excerpt": "101 points, 0 comments. Discussion: https://news.ycombinator.com/item?id=50787683"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T20:59:31+00:00"
+  },
+  {
+   "title": "Anthropic: thinner news coverage drove more voting questions to Claude",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic found about 10% of US Claude.ai conversations touched on politics on Election Day, with users asking for voting help more often on races that got less news coverage.",
+   "more": "The 10% figure is the highest share of politics-related conversations Anthropic says it has observed during a US election. Anthropic reported a pattern where races or ballot measures with less media coverage correlated with more users asking Claude for help deciding how to vote. The report does not specify which races or measures had the least coverage or give a breakdown by state. It suggests AI chatbots may be filling information gaps left by shrinking local or down-ballot news coverage.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43783"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43783",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Less news coverage pushed Claude users to seek more voting guidance",
+     "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+     "published": "2026-12-06T14:01:43+00:00",
+     "excerpt": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T14:01:43+00:00"
+  },
+  {
+   "title": "US Attorney General says Nvidia did not commit any crimes",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Attorney General Todd Blanche told multiple Sunday news shows that he sees no criminal wrongdoing by Nvidia, amid ongoing scrutiny of the chipmaker.",
+   "more": "Blanche made the comments across several Sunday political talk shows, defending Nvidia against unspecified allegations that have drawn government attention. The remarks follow a period of scrutiny that reportedly included a Senate hearing involving Nvidia CEO Jensen Huang. No specifics were given about what conduct had been investigated or which agency raised the questions. Blanche's public defense suggests the Justice Department does not plan further action against the company for now.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195780"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195780",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "published": "2026-12-06T20:29:22+00:00",
+     "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T20:29:22+00:00"
+  },
+  {
+   "title": "YouTube to demonetize AI-generated music and adds likeness detection",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "YouTube is cutting AI-generated music out of its monetization and royalty pools, following similar moves by Tidal and Deezer, and is rolling out a likeness-detection tool to flag AI voice imitators.",
+   "more": "The policy change mirrors steps already taken by streaming services Tidal and Deezer to keep fully AI-generated tracks out of royalty payouts. Alongside the music crackdown, YouTube is launching a likeness-detection tool aimed at flagging AI-generated imitators of artists' voices. YouTube already runs likeness detection for video content, so the tool extends that capability to audio. No details were given on how creators can appeal flagged content or how the detection technology works.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1051064"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051064",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "YouTube is demonetizing AI music",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T16:21:15+00:00",
+     "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T16:21:15+00:00"
+  },
+  {
+   "title": "ISTA-DASLab's GGUF quantization of Qwen4-35B-A3B trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GGUF-quantized build of Qwen4-35B-A3B from ISTA-DASLab is trending on Hugging Face, using a mixed-precision GSQ/RCO quantization scheme for the mixture-of-experts model.",
+   "more": "The repository packages Qwen4-35B-A3B, a mixture-of-experts model, using a GSQ/RCO mixed-precision quantization scheme in GGUF format for local inference. It has drawn 475 likes on Hugging Face despite showing 0 recorded downloads. The listing links to two arXiv papers describing the quantization approach, suggesting ISTA-DASLab is applying recent compression research to a large open model. It is a third-party conversion rather than an official release from Qwen's maintainers, and no benchmark results accompany the listing.",
+   "item_ids": [
+    "hf-trending:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "published": "2026-12-05T18:27:15+00:00",
+     "excerpt": "text-generation, 475 likes, 0 downloads. Tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4, text-generation, arxiv:2604.18556, arxiv:2605.00649, base_model:Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T18:27:15+00:00"
+  },
+  {
+   "title": "Apple may build an App Store section for third-party AI agents",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Bloomberg's Mark Gurman reports Apple could bundle third-party AI agent extensions into a dedicated App Store section, going beyond earlier plans to let Siri tap outside services.",
+   "more": "The report builds on existing speculation that Siri's planned agentic overhaul would let it call third-party services through extensions. Gurman's account suggests Apple could go further by giving those agent extensions their own discoverable section within the App Store, rather than surfacing them only inside Siri. Apple has been working to make Siri a more fully agentic assistant capable of completing multi-step tasks via outside apps. No launch timeline or list of participating developers was given.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1051081"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051081",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Apple could build an App Store for AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "published": "2026-12-06T19:11:59+00:00",
+     "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T19:11:59+00:00"
+  },
+  {
+   "title": "Opinion: Silicon Valley's AI predictions deserve more scrutiny",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Decoder opinion piece argues AI predictions from Silicon Valley figures, using Geoffrey Hinton's 2016 claim that AI would replace radiologists, shouldn't be taken at face value.",
+   "more": "The piece traces Hinton's viral 2016 prediction that AI would replace radiologists to an offhand remark based on one former PhD student's narrow experience reading scans without talking to patients. It uses that example to argue that prominent AI figures' predictions often spread widely despite a thin evidentiary basis. The article does not name other specific predictions it considers equally overstated. It is framed as commentary rather than new reporting or research.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43792"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43792",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+     "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+     "published": "2026-12-06T17:34:57+00:00",
+     "excerpt": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T17:34:57+00:00"
+  }
+ ]
+}
