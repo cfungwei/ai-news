@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-06",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "OpenAI and Anthropic disclose cryptography weaknesses, plan 2027 upgrade",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI and Anthropic said in a joint statement that unreleased models helped them separately find weaknesses in cryptography underlying internet security, calling it not an immediate threat, and pledged to adopt NIST post-quantum standards by mid-2027.",
+   "more": "The two companies said the flaws are baked into the underlying mathematics of current cryptographic systems and have always existed, rather than being newly introduced. They disclosed the findings to the US government immediately and said they are the frontier AI companies referenced in the government's call to speed up the post-quantum transition. Which specific algorithms are affected remains undisclosed. The companies said the weaknesses do not affect NIST's post-quantum standards themselves and are not an immediate threat to the public. Both plan to move their own systems to NIST post-quantum standards by mid-2027. The statement drew over 1,000 points and hundreds of comments on Hacker News.",
+   "item_ids": [
+    "anthropic:https://www.anthropic.com/news/joint-statement-cryptography",
+    "verge-ai:https://www.theverge.com/?p=1050928",
+    "techcrunch-ai:https://techcrunch.com/?p=3195735",
+    "decoder:https://the-decoder.com/?p=43733",
+    "hn:50775641",
+    "simonw:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+   ],
+   "items": [
+    {
+     "id": "anthropic:https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Joint statement cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "published": null,
+     "excerpt": ""
+    },
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1050928",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "published": "2026-12-05T19:49:32+00:00",
+     "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195735",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "published": "2026-12-05T20:22:40+00:00",
+     "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43733",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+     "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+     "published": "2026-12-05T20:04:56+00:00",
+     "excerpt": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder"
+    },
+    {
+     "id": "hn:50775641",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "published": "2026-12-05T17:22:31+00:00",
+     "excerpt": "1081 points, 729 comments. Discussion: https://news.ycombinator.com/item?id=50775641"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Joint statement from OpenAI and Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "published": "2026-12-05T18:13:53+00:00",
+     "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ"
+    }
+   ],
+   "coverage": 6,
+   "newest": "2026-12-05T20:22:40+00:00"
+  },
+  {
+   "title": "Brazil bills Google over YouTube's fake AI doctor content",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Brazilian authorities reportedly sent Google a bill tied to AI-generated \"fake doctor\" content on YouTube, in a story that drew 181 points and 72 comments on Hacker News.",
+   "more": "A report indicates Brazilian authorities issued a bill to Google tied to AI-generated content on YouTube impersonating doctors. The story drew notable attention on Hacker News, reaching 181 points and 72 comments.",
+   "item_ids": [
+    "hn:50777949"
+   ],
+   "items": [
+    {
+     "id": "hn:50777949",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "published": "2026-12-05T21:20:56+00:00",
+     "excerpt": "181 points, 72 comments. Discussion: https://news.ycombinator.com/item?id=50777949"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T21:20:56+00:00"
+  },
+  {
+   "title": "LessWrong post argues Anthropic isn't living up to its stated ideals",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A LessWrong essay arguing Anthropic is not living up to its ideals drew significant attention on Hacker News, reaching 346 points and 232 comments.",
+   "more": "The post, published on LessWrong, argues that Anthropic's actions do not match its publicly stated ideals. It generated substantial discussion on Hacker News, reaching 346 points and 232 comments, making it one of the most-discussed items in this Edition.",
+   "item_ids": [
+    "hn:50777628"
+   ],
+   "items": [
+    {
+     "id": "hn:50777628",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic is not living up to its ideals",
+     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "published": "2026-12-05T20:43:01+00:00",
+     "excerpt": "346 points, 232 comments. Discussion: https://news.ycombinator.com/item?id=50777628"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T20:43:01+00:00"
+  },
+  {
+   "title": "Nvidia's Jensen Huang faced closed-door congressional testimony",
+   "tags": [
+    "policy",
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia CEO Jensen Huang reportedly said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door congressional testimony.",
+   "more": "During a closed-door congressional hearing, Nvidia CEO Jensen Huang reportedly said \"I do not recall\" 138 times and \"I don't know\" 122 times.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195721"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195721",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "published": "2026-12-05T16:45:11+00:00",
+     "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T16:45:11+00:00"
+  },
+  {
+   "title": "Simon Willison previews Datasette Agent for Datasette Advent Day 4",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison posted a video introducing Datasette Agent, an AI assistant for analyzing SQLite data in Datasette, including a demo of its integration with Datasette Charts.",
+   "more": "The video demo shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart explaining a gap in the visualized data. Willison recorded the video using the agent.datasette.io preview instance, which supports sign-in via GitHub. The post is part of Willison's \"Datasette Advent\" series, appearing as Day 4.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/5/datasette-agent/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "published": "2026-12-05T23:57:34+00:00",
+     "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T23:57:34+00:00"
+  },
+  {
+   "title": "datasette-llm 0.2a0 adds a `datasette llm` sub-command for API keys",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison released datasette-llm 0.2a0, adding a `datasette llm` sub-command that exposes standard LLM commands, including setting API keys, directly through Datasette.",
+   "more": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself depends on Willison's LLM library. The new 0.2a0 release adds a `datasette llm` sub-command to Datasette, making the standard LLM commands available without needing LLM installed directly. This lets users configure an API key with a command such as `datasette llm keys set openai`. Previously, users who installed Datasette via Homebrew or `uv tool install datasette` needed a separate step to use LLM directly.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/5/datasette-llm/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette-llm 0.2a0",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "published": "2026-12-05T23:12:52+00:00",
+     "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin th"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T23:12:52+00:00"
+  },
+  {
+   "title": "Pioneer Works faces backlash for hosting Palantir holiday party",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Brooklyn arts venue Pioneer Works apologized after backlash over hosting Palantir's holiday party, with artists condemning the event and the venue forced to cancel its Press Play festival.",
+   "more": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, hosted a holiday party for data analytics company Palantir. Dozens of artists, including resident DJ Haram, publicly criticized the venue for the association. The backlash forced Pioneer Works to cancel its Press Play literary arts festival. A security guard was also reportedly involved in the fallout, though further detail was not available.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1050956"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1050956",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "published": "2026-12-05T22:46:47+00:00",
+     "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T22:46:47+00:00"
+  },
+  {
+   "title": "YouTube cuts 'fully AI' music tracks from subscription payouts",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "YouTube said it will stop paying subscription royalties to music tracks that are \"fully AI\" generated, though it stopped short of removing or fully demonetizing AI-generated music.",
+   "more": "YouTube said it is cutting \"fully AI\" generated music tracks off from its subscription revenue payouts. The company stopped short of removing such tracks from the platform entirely or fully demonetizing them otherwise.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195729"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195729",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "published": "2026-12-05T18:51:03+00:00",
+     "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T18:51:03+00:00"
+  },
+  {
+   "title": "AtomicChat's abliterated Qwen4-35B-A3B GGUF trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "An uncensored, abliterated GGUF quantization of Qwen4-35B-A3B from AtomicChat has drawn over 472,000 downloads and 803 likes on Hugging Face's trending models list.",
+   "more": "The model is a GGUF quantization built for use with llama.cpp, based on Qwen/Qwen4-35B-A3B. Its tags include \"uncensored,\" \"abliteration,\" and \"imatrix,\" alongside \"image-text-to-text.\" The upload is licensed under Apache 2.0. On Hugging Face's trending list, it has accumulated 803 likes and 472,538 downloads.",
+   "item_ids": [
+    "hf-trending:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "published": "2026-12-04T06:23:33+00:00",
+     "excerpt": "image-text-to-text, 803 likes, 472538 downloads. Tags: gguf, llama.cpp, qwen4, uncensored, abliteration, imatrix, atomic-chat, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T06:23:33+00:00"
+  },
+  {
+   "title": "Latent Space previews NeurIPS 2026 with alphaXiv's Top 100 Papers list",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space asked five contributors to each pick a standout 2026 AI paper ahead of NeurIPS, highlighting four papers including \"Recursive Language Models,\" part of a wider index of 100 papers compiled with alphaXiv.",
+   "more": "Latent Space asked five people to each bring one paper pick from 2026, yielding four distinct papers after overlaps. Both Daniel and swyx independently picked \"Recursive Language Models.\" The picks are part of a broader 2026 Paper Index built with alphaXiv, covering 100 papers in total. The post serves as a preview ahead of the NeurIPS 2026 conference.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+     "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+     "published": "2026-12-06T05:37:01+00:00",
+     "excerpt": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-06T05:37:01+00:00"
+  },
+  {
+   "title": "Freehand's bash-shell agent beats dev harnesses in 11 task comparisons",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Freehand gives language models a Bash shell and lets them manage their own memory, and reportedly beat developers' own agent harnesses in all 11 comparisons at about half the cost per task.",
+   "more": "In tests spanning top models from OpenAI, Anthropic, and Google, Freehand's bash-shell approach outperformed the models' own developer harnesses in all 11 comparisons tested. It did so at roughly half the average cost per task. Smaller models, by contrast, scored higher when given fixed instructions rather than open-ended bash access. The underlying post, \"The bitter lesson for agent memory,\" was published on Hatchery's blog and drew 288 points and 96 comments on Hacker News.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43735",
+    "hn:50779419"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43735",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+     "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+     "published": "2026-12-05T20:00:14+00:00",
+     "excerpt": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:50779419",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "published": "2026-12-06T00:06:28+00:00",
+     "excerpt": "288 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50779419"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-06T00:06:28+00:00"
+  },
+  {
+   "title": "Developer gives Claude control of a $100 drone via instructions",
+   "tags": [
+    "robotics",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A blog post describes giving Claude a $100 drone and a set of instructions, drawing 171 points and 53 comments on Hacker News.",
+   "more": "The project reportedly involved handing Claude control of a low-cost, roughly $100 drone along with a set of instructions for operating it. The post generated notable discussion on Hacker News, reaching 171 points and 53 comments.",
+   "item_ids": [
+    "hn:50778976"
+   ],
+   "items": [
+    {
+     "id": "hn:50778976",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "I gave Claude a $100 drone and some instructions",
+     "url": "https://oleksgorpynich.com/blog/claude-drone",
+     "published": "2026-12-05T23:13:03+00:00",
+     "excerpt": "171 points, 53 comments. Discussion: https://news.ycombinator.com/item?id=50778976"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-05T23:13:03+00:00"
+  }
+ ]
+}
