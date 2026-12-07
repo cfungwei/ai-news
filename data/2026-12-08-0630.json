@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-08",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "tags": [
+    "policy",
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports Nvidia struck a secret deal with Beijing regulators that let Chinese AI labs access chip technology, which DeepSeek says it used to train a frontier LLM in 2024.",
+   "more": "According to the report, DeepSeek said it used technology covered by a secret arrangement between Nvidia and Chinese regulators to train a frontier large language model in 2024. The report frames the deal as a factor that helped Chinese AI labs narrow the gap with US competitors. TechCrunch's excerpt does not specify the deal's terms, when it was struck, or whether other Chinese labs relied on the same arrangement.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196131"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196131",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "published": "2026-12-07T21:23:35+00:00",
+     "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T21:23:35+00:00"
+  },
+  {
+   "title": "NYC schools disable AI features in Google Search",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "New York City public schools have disabled AI features in Google Search, with officials saying 'we are taking a stand' against the technology in classrooms.",
+   "more": "The decision affects Google Search's AI features across NYC public schools, according to the Hacker News submission's title quoting officials: 'We Are Taking a Stand.' The story drew significant engagement, with 107 points and 69 comments on Hacker News. No further detail on which specific AI features were disabled or the officials' full reasoning is included in the excerpt.",
+   "item_ids": [
+    "hn:50798847"
+   ],
+   "items": [
+    {
+     "id": "hn:50798847",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+     "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+     "published": "2026-12-07T18:47:02+00:00",
+     "excerpt": "107 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50798847"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:47:02+00:00"
+  },
+  {
+   "title": "Paradox admits AI-assisted writing in Crusader Kings 3",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Paradox admitted to undisclosed AI-assisted writing in Crusader Kings 3 after fans grew suspicious of quality drops, highlighting gaps in Steam's AI disclosure rules.",
+   "more": "Fans of Crusader Kings 3 grew suspicious of writing quality before Paradox's admission, according to Ars Technica. The outlet frames the episode as evidence that Steam's existing AI disclosure requirements can be insufficient to catch undisclosed use. The excerpt does not detail which parts of the game's writing were AI-assisted or Paradox's response beyond the admission.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+     "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+     "published": "2026-12-07T17:52:54+00:00",
+     "excerpt": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T17:52:54+00:00"
+  },
+  {
+   "title": "Anthropic's Amodei says investor used 'mafia-style threats' over SB 1047",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic CEO Dario Amodei says an investor made 'mafia-style' threats in 2024 to pressure the company into opposing California's SB 1047 outright, but Anthropic pursued a compromise instead.",
+   "more": "Amodei writes that the investor's threats were aimed at getting Anthropic to oppose SB 1047, California's AI safety bill, entirely rather than seek a middle ground. By his account, Anthropic pursued a compromise position anyway. That choice drew criticism from both opponents of regulation and AI safety advocates, according to The Decoder. The excerpt does not name the investor or detail the specific nature of the threats.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43815"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43815",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+     "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+     "published": "2026-12-07T16:09:36+00:00",
+     "excerpt": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T16:09:36+00:00"
+  },
+  {
+   "title": "OpenAI seeks to dismiss Tumbler Ridge school shooting lawsuits",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is seeking to dismiss lawsuits over the Tumbler Ridge school shooting, denying responsibility days after a judge rejected its bid to keep ChatGPT conversation excerpts sealed.",
+   "more": "The move comes days after a federal judge rejected OpenAI's request to keep excerpts of ChatGPT conversations under seal in the case. OpenAI is denying legal responsibility for the Tumbler Ridge school shooting as part of its dismissal bid. TechCrunch's excerpt does not detail the plaintiffs' specific claims or the judge's reasoning for unsealing the conversations.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195793"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195793",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "published": "2026-12-07T15:47:33+00:00",
+     "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T15:47:33+00:00"
+  },
+  {
+   "title": "Cohere releases open-weight Transcribe 2 speech-to-text models",
+   "tags": [
+    "models",
+    "open-source",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Cohere released Transcribe 2 and a smaller Transcribe 2 Nano, two Apache 2.0 speech-to-text models that score well on the Hugging Face OpenASR leaderboard and include a dictation-friendly speech-cleaning mode.",
+   "more": "Cohere released the two models under the Apache 2.0 license, with the full Transcribe 2 weighing 4.32GB and the Nano variant just 933MB. Both score well on the Hugging Face OpenASR leaderboard, and Cohere is running a live demo of the models. The models include a mode that cleans speech, which TechCrunch notes is suitable for dictation use cases. Developer Simon Willison used Claude Opus 5.5 to help build a web app that upgrades the models to handle live transcription.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195839",
+    "decoder:https://the-decoder.com/?p=43830",
+    "simonw:https://simonwillison.net/2026/Dec/7/transcribe-2/"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195839",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Cohere updates its open source transcription model, launches a nano version",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "published": "2026-12-07T14:00:00+00:00",
+     "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43830",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+     "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+     "published": "2026-12-07T18:34:50+00:00",
+     "excerpt": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder ."
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "A web app for running live transcription through Cohere Transcribe 2",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "published": "2026-12-07T21:46:56+00:00",
+     "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone th"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-07T21:46:56+00:00"
+  },
+  {
+   "title": "Google's MedGemma-2 medical model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's medgemma-2-E4B-it, a medical-focused image-text-to-text model built on Gemma 4, is trending on Hugging Face with 408 likes and links to seven research papers.",
+   "more": "The model, part of Google's MedGemma line, is built on the Gemma 4 architecture and listed on Hugging Face as both image-text-to-text and any-to-any. Its model card links to seven arXiv papers, suggesting research underpinning beyond a single report. It has drawn 408 likes and 5,849 downloads on the platform. Hugging Face's listing gives no further detail on specific medical benchmarks or release notes.",
+   "item_ids": [
+    "hf-trending:google/medgemma-2-E4B-it"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:google/medgemma-2-E4B-it",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: google/medgemma-2-E4B-it",
+     "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+     "published": "2026-12-01T10:29:45+00:00",
+     "excerpt": "any-to-any, 408 likes, 5849 downloads. Tags: transformers, safetensors, gemma4, image-text-to-text, any-to-any, arxiv:2604.05081, arxiv:2405.03162, arxiv:2601.13918, arxiv:2308.16458, arxiv:2410.21591, arxiv:2605.20176, arxiv:2506.04405"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-01T10:29:45+00:00"
+  },
+  {
+   "title": "OpenBMB's MiniCPM5-15B-A2.5B trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenBMB's MiniCPM5-15B-A2.5B, a mixture-of-experts text-generation model built for long-context and tool-calling, is trending on Hugging Face with 970 likes.",
+   "more": "The model is tagged minicpm5_moe, indicating a mixture-of-experts architecture, and is tagged for on-device and edge-AI use. Hugging Face lists it for conversational text generation with long-context and tool-calling support, and its weights are published as safetensors. It has drawn 970 likes and 16,940 downloads on the platform so far. OpenBMB has not published additional benchmark or release details in the listing itself.",
+   "item_ids": [
+    "hf-trending:openbmb/MiniCPM5-15B-A2.5B"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:openbmb/MiniCPM5-15B-A2.5B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: openbmb/MiniCPM5-15B-A2.5B",
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+     "published": "2026-11-18T12:49:58+00:00",
+     "excerpt": "text-generation, 970 likes, 16940 downloads. Tags: transformers, safetensors, minicpm5_moe, text-generation, minicpm, minicpm5, moe, long-context, tool-calling, on-device, edge-ai, conversational"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-11-18T12:49:58+00:00"
+  },
+  {
+   "title": "Nvidia, Microsoft, OpenAI back new AI agent interoperability standard",
+   "tags": [
+    "agents",
+    "industry",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative to connect AI agents across platforms using 'Interoperable Context' standards, first reported by Bloomberg.",
+   "more": "The companies announced on Monday that they will adopt new and existing 'Interoperable Context' standards, which let different AI agents share skills, plugins, and instructions with one another. Bloomberg first reported the initiative before the companies' own announcement. The Verge's report does not yet detail which specific standards are involved or when adoption will take effect.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1051371"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051371",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "published": "2026-12-07T18:26:12+00:00",
+     "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:26:12+00:00"
+  },
+  {
+   "title": "Emaar founder bets on AI agents, warns labs of lawsuits",
+   "tags": [
+    "agents",
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Emaar founder Mohamed Ali Alabbar uses AI agents for job interviews and cost audits, but says he'll sue major AI providers if they fail to secure his companies against AI-driven cyberattacks.",
+   "more": "Alabbar, the Burj Khalifa developer's founder, has AI agents conducting job interviews and checking hotel renovations for unnecessary costs. He also recommends AI-driven employee reviews, which he says produce 'shocking insights.' At the same time, he says his companies face a wave of hostile AI cyberattacks, and he is threatening to sue major AI providers if their models' security failures enable such attacks. The Decoder's excerpt does not name the AI providers or detail the specific attacks.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43810"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43810",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+     "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+     "published": "2026-12-07T15:37:59+00:00",
+     "excerpt": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decod"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T15:37:59+00:00"
+  },
+  {
+   "title": "RMIT's Sans AI font scrambles text for scraping bots",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "RMIT University built Sans AI, a font and Chrome extension that scrambles webpage text for AI scrapers while remaining readable to humans, though it can't protect screenshots.",
+   "more": "The Chrome extension randomly swaps out the underlying code behind each letter, so AI scrapers that read the page's text see gibberish while human readers see normal text. RMIT University in Australia developed the tool. The Decoder notes it cannot protect text that appears in screenshots, since that bypasses the character-level swap. No details on availability or adoption are given in the excerpt.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43653"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43653",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+     "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+     "published": "2026-12-07T20:39:38+00:00",
+     "excerpt": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. The article Sans AI font turns scraped web text into gibberish for AI bots appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T20:39:38+00:00"
+  },
+  {
+   "title": "Google and Kaggle launch AI Evaluation Intensive course",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google and Kaggle are opening a new AI Evaluation Intensive course, scheduled for January 2027.",
+   "more": "The course, titled AI Evaluation Intensive, is scheduled to run in January 2027 according to the announcement's URL. Beyond the course name and timing, Google's blog post provides no further excerpt detail on curriculum, format, or cost.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "published": "2026-12-07T18:00:00+00:00",
+     "excerpt": "Abstract intersecting boxes"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:00:00+00:00"
+  },
+  {
+   "title": "Suno launches new AI-music disclosure label",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Suno introduced a new label for tracks that aims to redefine what counts as 'AI-generated' music, though it doesn't indicate how much AI was actually used.",
+   "more": "The label does not indicate whether a track involved no AI use or only minimal AI use, according to TechCrunch. The report frames this as an attempt by Suno, the AI music generation company, to reshape how AI involvement in music is disclosed to listeners. Further details on the label's design or rollout are not included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196015"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196015",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Suno wants to redefine what counts as AI-generated music with new label",
+     "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+     "published": "2026-12-07T20:00:00+00:00",
+     "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T20:00:00+00:00"
+  },
+  {
+   "title": "Tidal removes 29 million AI-generated songs from its service",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Tidal is removing 29 million AI-generated songs from its streaming service, saying about 85,000 AI tracks are uploaded daily and 96% of them are never played.",
+   "more": "Tidal says roughly 85,000 AI-generated songs are uploaded to the service each day. Of those, 96% never get a single listen, according to Ars Technica's report. The company is now removing a backlog of 29 million such tracks. The excerpt does not specify Tidal's method for identifying AI-generated songs or its timeline for the removal.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "published": "2026-12-07T14:27:44+00:00",
+     "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T14:27:44+00:00"
+  },
+  {
+   "title": "More US firms blame AI for layoffs, though economy still leads",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "US employers attributed nearly 21,000 planned layoffs to AI in November 2026, up sharply from October, though a 2025 survey found most HR leaders admit overstating AI's role in cuts.",
+   "more": "Outplacement firm Challenger, Gray & Christmas reported that US employers attributed almost 21,000 planned job cuts to AI in November 2026, up from just 1,265 in October. The Decoder notes this is a large jump, but cautions that attribution may be unreliable. A late-2025 survey found that 59% of HR leaders admitted they had deliberately overstated AI's role in layoffs because stakeholders preferred that explanation over citing cost-cutting. Economic conditions remain the top driver of layoffs overall, according to the article's framing.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43825"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43825",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+     "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+     "published": "2026-12-07T18:36:06+00:00",
+     "excerpt": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layoffs because stakeholders preferred that explanation to cost-cutting. The article More US companies are blaming AI for layoffs, though economic conditions remain the top driver appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:36:06+00:00"
+  },
+  {
+   "title": "Tesla and SpaceX call off merger over valuation dispute",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Tesla and SpaceX called off their proposed merger after disagreements over valuation, and Tesla is dissolving the special committee set up to handle it.",
+   "more": "Tesla said it is dissolving the special committee that had been formed to handle the merger process. TechCrunch's report attributes the breakdown to disagreements over valuation between the two companies. No further detail on the merger terms or next steps is included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195834"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195834",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "published": "2026-12-07T14:09:15+00:00",
+     "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T14:09:15+00:00"
+  },
+  {
+   "title": "Import AI 484: semi-autonomous research and Google's cell LLM",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Import AI's latest issue covers semi-autonomous AI research, a new 'cell LLM' from Google, and a reader's love letter to an AI.",
+   "more": "The newsletter's issue 484 covers three items per its title: semi-autonomous AI research, a cell-focused LLM from Google, and a love letter written to an AI. Its excerpt line, 'Who decides about the moon?', does not correspond clearly to any of the listed topics, and the post gives no further detail beyond the headline topics.",
+   "item_ids": [
+    "import-ai:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+   ],
+   "items": [
+    {
+     "id": "import-ai:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+     "source": "import-ai",
+     "source_name": "Import AI",
+     "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+     "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+     "published": "2026-12-07T14:02:45+00:00",
+     "excerpt": "Who decides about the moon?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T14:02:45+00:00"
+  },
+  {
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot",
+   "tags": [
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Iran says it captured a beached US Saronic Corsair autonomous drone boat that had rescued an F-16 pilot near the Strait of Hormuz, posting photos and video as evidence.",
+   "more": "Iran posted photos and video showing the beached autonomous vessel, identified as a Saronic Corsair drone boat, as evidence of the capture. The boat had reportedly been involved in rescuing a US F-16 pilot near the Strait of Hormuz. Ars Technica's excerpt does not specify when the rescue or capture took place, or how Iran obtained the vessel.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+     "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+     "published": "2026-12-07T19:02:43+00:00",
+     "excerpt": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T19:02:43+00:00"
+  },
+  {
+   "title": "AI's cryptography scare exposes a communication problem",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review says a recent AI-related cryptography scare revealed an ongoing communication problem about how such risks are explained to the public.",
+   "more": "Cryptography normally goes unnoticed when it's working, protecting things like bank information and state secrets with difficult math, the article notes. Last week it reportedly became a widely discussed topic, though the excerpt cuts off before explaining what specifically triggered the scare. MIT Technology Review frames the episode as exposing a recurring problem in how such risks are communicated to the public.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1151431"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1151431",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "published": "2026-12-07T18:28:21+00:00",
+     "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:28:21+00:00"
+  }
+ ]
+}
