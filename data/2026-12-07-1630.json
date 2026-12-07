@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-07",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "CodeV generates video via code-driven agentic control",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "CodeV is a new framework for video generation that uses code-driven spatiotemporal proxies to give finer control over scene composition, motion, and consistency across shots than prior models.",
+   "more": "The paper argues that video generation is shifting from coarse-grained synthesis toward fine-grained directorial control, but existing models still struggle with complex, compositional constraints. CodeV couples code-driven spatiotemporal proxy generation with an agentic coding approach to address this gap. The authors highlight three specific weaknesses it targets: fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene-state consistency across shots and viewpoints. Further technical details, such as benchmark results, are not included in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.07890"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.07890",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CodeV: Taming Video Generation via Agentic Coding",
+     "url": "https://huggingface.co/papers/2612.07890",
+     "published": "2026-12-07T00:00:00+00:00",
+     "excerpt": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generati"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "title": "Zoooo-WM paper proposes AI-driven persistent virtual societies",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present Zoooo-WM, a step toward 'social world models' that sustain persistent virtual societies where autonomous characters form relationships and generate stories people can watch or enter.",
+   "more": "The paper frames the long-term goal as social world models that preserve the social causes and consequences connecting events, relationships, and user actions over time. Zoooo-WM is presented as an early step toward this vision, built around three key capabilities, including long-horizon social evolution and explicit state control, though the available excerpt cuts off before detailing the third. The authors describe the eventual target as autonomous characters that accumulate experience and develop relationships within playable, cinematic worlds. It remains unclear from the excerpt what concrete results or evaluation the paper reports.",
+   "item_ids": [
+    "hf-papers:2611.35062"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.35062",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+     "url": "https://huggingface.co/papers/2611.35062",
+     "published": "2026-12-07T00:00:00+00:00",
+     "excerpt": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state contr"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "title": "PokéWorld benchmark probes video world models' long-term memory",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, PokéLogic, tests whether video world models trained on Pokémon Emerald correctly honor choices made hours earlier, addressing a gap where generated outcomes can contradict distant game history.",
+   "more": "The paper notes that video world models can produce plausible outputs given interactive inputs, but their results sometimes disagree with distant history in ways not well studied over long play sessions. To study this, the authors built PokéLogic from Pokémon Emerald gameplay annotated with program state, testing whether input effects persist correctly and whether history-dependent events trigger as expected. The authors say this is the first study of this consistency gap over hours of play. Further benchmark results are not included in the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.07628"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.07628",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+     "url": "https://huggingface.co/papers/2612.07628",
+     "published": "2026-12-07T00:00:00+00:00",
+     "excerpt": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "title": "EasySwitch improves reference switching for streaming AI avatars",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "EasySwitch is a new method for streaming avatar generation that lets a system switch between reference subjects and faithfully reproduce them when revisited, aimed at use cases like e-commerce advertising.",
+   "more": "Existing streaming avatar methods support continuous audio-visual generation but struggle when applications, such as e-commerce advertising, require switching between different reference subjects. The paper identifies two specific failure modes: reference subject information can be lost as temporal context evolves, and the generation process can unintentionally alter the avatar or background when reusing a prior reference. EasySwitch is proposed to address flexible reference switching while maintaining consistency of both avatar and background across a long-horizon streaming session. The excerpt does not include further detail on how the method works or its evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.05000"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05000",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+     "url": "https://huggingface.co/papers/2612.05000",
+     "published": "2026-12-07T00:00:00+00:00",
+     "excerpt": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency. However, reference subject information may be lost as temporal context evolves, and its use during generation may unintentionally alter the avatar or background, leadi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "title": "New ORGWorld benchmark tests AI agents as office coworkers",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, ORGWorld, tests whether AI agents can handle a full nine-hour workday across 56 simulated companies, measuring whether they infer obligations, reprioritize tasks, and coordinate with colleagues without supervision.",
+   "more": "ORGWorld consists of 56 simulated company environments, each modeling a full nine-hour workday. It is designed to test whether an agent can carry out organizational work correctly without supervision, a demand existing agent benchmarks have provided limited evidence for. Tasks require agents to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. The paper frames this as a way to measure whether agents can reliably fulfill organizational responsibilities under these combined demands. It is not clear from the available excerpt how current agents performed on the benchmark.",
+   "item_ids": [
+    "hf-papers:2612.04464"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.04464",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+     "url": "https://huggingface.co/papers/2612.04464",
+     "published": "2026-12-07T00:00:00+00:00",
+     "excerpt": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday buil"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison catalogs tell-tale signs of LLM-generated UI",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison rounds up recurring visual and interaction patterns, 'LLM UI smells,' that reveal when an interface was designed with heavy AI assistance, building on a collection by Taylor Finley.",
+   "more": "Willison notes that just as LLM-generated text has recognizable tells, UI design assembled with heavy help from tools like Claude develops its own recognizable patterns. He points to a Gist compiled by Taylor Finley cataloging many of these smells, and adds examples from his own experiments, including what he calls monospace 'eyebrows' and 'tactical furniture,' small all-caps sub-headings and decorative interface elements. The post is framed as a practical guide to help designers notice and avoid these patterns rather than as a technical paper.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "LLM UI Smells & How to Avoid Them",
+     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "published": "2026-12-07T05:33:18+00:00",
+     "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-head"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T05:33:18+00:00"
+  }
+ ]
+}
