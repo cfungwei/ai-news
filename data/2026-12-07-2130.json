@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-07",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "G42 CEO: global AI rules will come too late to stop a major incident",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "G42 CEO Peng Xiao warns there's no reliable way to contain advanced autonomous AI and that global rules will likely arrive only after a serious cybersecurity or biotech incident.",
+   "more": "Xiao said a serious cybersecurity or biotech incident caused by autonomous AI systems is only a matter of time, and that regulation is unlikely to keep pace with the technology. At the same time, G42 is expanding its data center infrastructure in the United Arab Emirates as part of a push to make the country a global AI hub. The comments pair a warning about containment risk with continued infrastructure buildout by Xiao's own company. The report doesn't give a timeline for either the feared incident or new global rules.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43802"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43802",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+     "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+     "published": "2026-12-07T12:04:44+00:00",
+     "excerpt": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub. The article G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T12:04:44+00:00"
+  },
+  {
+   "title": "OpenAI's chief scientist warns of AI arms race, urges limits",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI chief scientist Jakub Pachocki says he's growing more worried about an AI arms race and argues the industry needs to agree on a point at which development stops.",
+   "more": "In an interview with MIT Technology Review, Pachocki said each conversation leaves him more concerned about the future than the last. His biggest fear is an arms-race dynamic among AI developers that outpaces safety work. He argues the field needs to establish a stopping point rather than racing ahead unchecked. The interview doesn't specify what such a limit would look like or how it could be enforced across competing labs.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1151253"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1151253",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "published": "2026-12-07T11:21:08+00:00",
+     "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T11:21:08+00:00"
+  },
+  {
+   "title": "NSA weighs limits on AI cryptography research after labs' progress",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI and Google reported unexpectedly fast progress on math methods that could eventually help crack encryption.",
+   "more": "A joint statement from OpenAI and Anthropic said there is no immediate threat and that the weaknesses found don't affect quantum-resistant encryption standards. Still, the pace of progress was enough that the US government asked the labs to pause the work while it considers new limits. The report frames the move as a government response triggered by three leading labs converging on similar findings. It's unclear what specific restrictions the NSA is weighing or how long any pause might last.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43797"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43797",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+     "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+     "published": "2026-12-07T09:37:20+00:00",
+     "excerpt": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards. Still, the US government asked the labs to pause their work. The article US intelligence wants new limits on AI research that could one day "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T09:37:20+00:00"
+  },
+  {
+   "title": "QIZ Security raises $19M Series A for next-gen encryption",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "QIZ Security raised a $19 million Series A to build better encryption technology, targeting a part of online security it says is often overlooked amid rising cyber anxiety.",
+   "more": "QIZ Security closed a $19 million Series A to develop what it calls improved encryption technology. The company is positioning itself around a part of online security it argues is underappreciated even as cyber anxiety grows. Early coverage didn't name the round's investors or detail the specific technology involved.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195535"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195535",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+     "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+     "published": "2026-12-07T13:00:00+00:00",
+     "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T13:00:00+00:00"
+  },
+  {
+   "title": "Investor Marc Ganzi warns US grid is tapped out, knocks German rule",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns the US could be short 20 gigawatts of power by 2027, while criticizing Germany's data center renewable rule.",
+   "more": "Ganzi, who leads data center investor DigitalBridge, said the US faces a looming electricity shortfall of roughly 20 gigawatts as early as 2027 if grid capacity doesn't keep pace with AI-driven demand. He also criticized Germany's requirement that data centers use 50 percent renewable energy, comparing the country to a \"runner with one leg.\" His $42 trillion figure frames the scale of the AI infrastructure market he's investing against. The report doesn't say what policy Ganzi would prefer for Germany or how DigitalBridge plans to address the US shortfall.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43803"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43803",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+     "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+     "published": "2026-12-07T11:30:28+00:00",
+     "excerpt": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewable energy mandate. The article Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T11:30:28+00:00"
+  },
+  {
+   "title": "AI paranoia spreads as Hollywood stays quiet about AI use",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hollywood's growing but rarely disclosed use of AI-made assets is fueling public suspicion, with viewers increasingly flagging entertainment as AI-generated even when it isn't.",
+   "more": "Many viewers have said they won't support entertainment that uses AI-generated assets, but studios are largely staying quiet about when they use the technology. That opacity is feeding a culture of suspicion, with audiences calling out content as AI-made even when it isn't. The Verge ties the trend to a recent flashpoint involving a dragon in Shrek 5. It remains unclear how widely AI tools are actually used across Hollywood productions, since studios aren't disclosing it.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1049105"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1049105",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Welcome to the age of AI paranoia",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "published": "2026-12-07T12:30:00+00:00",
+     "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T12:30:00+00:00"
+  }
+ ]
+}
