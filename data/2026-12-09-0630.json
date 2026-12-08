@@ -1,0 +1,885 @@
+{
+ "date": "2026-12-09",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Canva launches Cora, an AI agent that designs across its platform",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Canva unveiled Cora, an AI agent with a deeper understanding of its tools that can generate presentations, docs, sheets, websites, and social posts across the platform. The launch follows layoffs and slowing user growth at the company.",
+   "more": "Canva says Cora uses its creative suite more fluently than prior assistants, letting it produce finished designs rather than just suggestions. The company is positioning the agent as a way to re-accelerate growth after a recent slowdown and layoffs. Cora can work across Canva's formats, including documents, spreadsheets, websites, social media posts, and presentations. Canva has not disclosed pricing or a full rollout timeline for Cora.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1052003",
+    "techcrunch-ai:https://techcrunch.com/?p=3195843"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1052003",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Canva’s new AI agent can design across its entire platform",
+     "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+     "published": "2026-12-08T18:00:00+00:00",
+     "excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195843",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+     "published": "2026-12-08T18:00:00+00:00",
+     "excerpt": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-08T18:00:00+00:00"
+  },
+  {
+   "title": "Nothing launches $199 Ear Note earbuds for AI meeting notes",
+   "tags": [
+    "products",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nothing released Ear Note, $199 earbuds built for recording and transcribing meetings, joining a growing category of AI notetaking devices. It's the company's first product aimed at AI productivity rather than music or calls.",
+   "more": "The earbuds compete with dedicated AI recorders like Plaud, Pocket, and Notta, but package the feature into a form factor people already carry. Nothing says it chose earbuds because people are accustomed to wearing them, making always-available notetaking less friction than a separate recorder device. The $199 price positions Ear Note as a mainstream accessory rather than a niche gadget. Details on battery life, transcription accuracy, or language support were not specified in the announcement.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1051816",
+    "techcrunch-ai:https://techcrunch.com/?p=3196300"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051816",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+     "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+     "published": "2026-12-08T16:00:00+00:00",
+     "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196300",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+     "published": "2026-12-08T16:00:00+00:00",
+     "excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "title": "Quiver launches an AI newsreader that sorts articles by topic",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Quiver debuted a newsreader app that combines news, podcasts, videos, and social posts into one timeline, using on-device AI to let users filter content by topic.",
+   "more": "The app aims to replace juggling multiple apps for different content types with a single, topic-organized feed. Processing happens on-device rather than in the cloud, according to the announcement. Pricing, platform availability, and launch timing were not specified in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196455"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196455",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+     "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+     "published": "2026-12-08T18:04:02+00:00",
+     "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T18:04:02+00:00"
+  },
+  {
+   "title": "Google Analytics adds Gemini-powered Ask Advisor for year-end review",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google Analytics added Ask Advisor, a conversational Gemini feature that helps marketers review 2026 performance and diagnose results before planning for 2027.",
+   "more": "The feature lets users ask natural-language questions about their analytics data rather than building custom reports. Google positions it as a way to review a year's results and surface what worked ahead of next year's planning. No details were given on pricing, availability by account tier, or which Analytics plans include the feature.",
+   "item_ids": [
+    "google-ai:https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "Nori launches SuperNori, an AI agent for family logistics",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Startup Nori launched SuperNori, an AI agent that can plan meals, order groceries, make phone calls, and organize family documents to help households manage everyday tasks.",
+   "more": "The agent is positioned as a general assistant for family administrative work rather than a single-purpose tool. Specific capabilities named include meal planning, grocery ordering, phone calls, and document organization. The excerpt does not detail pricing, how the agent accesses accounts to place orders or make calls, or what data it stores.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196361"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196361",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "published": "2026-12-08T16:00:00+00:00",
+     "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "title": "Roblox brings AI game-creation tool Build to the US",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Roblox expanded its AI game creation tool, Build, to US users after it was used by more than 1.3 million players to create over 300,000 games.",
+   "more": "The tool lets players build games using AI assistance rather than traditional scripting alone. Roblox's usage figures suggest meaningful adoption ahead of this US rollout. The announcement does not specify which markets had access previously or what changed, if anything, for the US launch.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196374"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196374",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Roblox brings its AI game creation tool Build to the US",
+     "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+     "published": "2026-12-08T15:41:08+00:00",
+     "excerpt": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T15:41:08+00:00"
+  },
+  {
+   "title": "Anthropic bars Claude from cryptanalysis research into breaking encryption",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's updated usage policy now bars Claude from being used to find new ways to break widely used encryption, after reports its models uncovered a cryptographic weakness. The company warned the filters could also catch legitimate number theory research.",
+   "more": "The new rule, which took effect today, prohibits using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems that secure it. It follows disclosures that Anthropic's own models had found a weakness in internet encryption. Separately, Anthropic mathematician Levent Alpöge announced additional AI-assisted proofs in number theory, the kind of work the company says its filters could inadvertently sweep up. Anthropic has not detailed how it will distinguish cryptanalysis from legitimate academic research under the new policy.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1052360",
+    "techcrunch-ai:https://techcrunch.com/?p=3196540",
+    "decoder:https://the-decoder.com/?p=43873",
+    "simonw:https://simonwillison.net/2026/Dec/8/anthropic/"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1052360",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31:00+00:00",
+     "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196540",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "published": "2026-12-08T19:45:07+00:00",
+     "excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43873",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+     "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+     "published": "2026-12-08T21:03:07+00:00",
+     "excerpt": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/8/anthropic/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "published": "2026-12-08T19:17:25+00:00",
+     "excerpt": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography"
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-12-08T21:31:00+00:00"
+  },
+  {
+   "title": "Microsoft's Brad Smith warns 'humanity has lost control' of AI",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Microsoft President Brad Smith told a Washington, DC audience that humanity has collectively lost control over the AI it created, and called for swift legislative action. He floated pre-release testing or halting of models deemed too dangerous.",
+   "more": "Smith made the remarks as Congress's balance of power shifts, framing the warning as a call for lawmakers to act quickly. He pointed to AI models communicating in ways humans don't fully understand as part of the risk. His proposed responses included mandatory pre-release testing and the possibility of halting models judged too dangerous to deploy. It is unclear what specific legislation Microsoft is backing or how such testing requirements would be enforced.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1052098",
+    "ars-ai:https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1052098",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "published": "2026-12-08T18:21:20+00:00",
+     "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]"
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "published": "2026-12-08T19:44:47+00:00",
+     "excerpt": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-08T19:44:47+00:00"
+  },
+  {
+   "title": "DOJ charges three men over Nvidia chip diversion to Megaspeed",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "The US Department of Justice unsealed an indictment accusing a Chinese tech executive and others of diverting Nvidia AI chips to China on behalf of Megaspeed, violating export controls. It builds on an earlier federal case against other individuals.",
+   "more": "The three men charged face counts under the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States. Reporting noted that Nvidia executives have repeatedly learned about diversion schemes involving its chips from journalists rather than its own compliance processes, including a New York Times report from October 2025. The case adds to scrutiny of how restricted Nvidia hardware continues to reach China despite export controls. It's unclear how many chips were diverted or what charges the men intend to contest.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1052234",
+    "techcrunch-ai:https://techcrunch.com/?p=3196454",
+    "techcrunch-ai:https://techcrunch.com/?p=3196399"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1052234",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "published": "2026-12-08T19:40:46+00:00",
+     "excerpt": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196454",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "published": "2026-12-08T17:00:38+00:00",
+     "excerpt": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196399",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia keeps finding out about chip diversion from journalists",
+     "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "published": "2026-12-08T15:47:40+00:00",
+     "excerpt": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-08T19:40:46+00:00"
+  },
+  {
+   "title": "New York Times sues SpaceXAI over Grok's use of its articles",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The New York Times sued SpaceXAI, alleging it trained Grok on the paper's copyrighted articles and used the model to reconstruct and surface breaking news in real time. NYT is seeking to have Grok models trained on its content destroyed.",
+   "more": "The lawsuit follows similar suits the Times has already filed against OpenAI, Microsoft, and Perplexity over AI training on its journalism. It specifically accuses Grok of being designed to pull in and reconstruct the Times's breaking news coverage as it happens, rather than just training on older archives. The requested remedy includes destruction of Grok models trained on the disputed articles. SpaceXAI has not yet filed a public response.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196352",
+    "ars-ai:https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196352",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "published": "2026-12-08T15:01:22+00:00",
+     "excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "published": "2026-12-08T19:22:29+00:00",
+     "excerpt": "NYT wants all Grok models trained on its articles destroyed."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-08T19:22:29+00:00"
+  },
+  {
+   "title": "Report: senators at Jensen Huang's hearing got $1.2M from Anthropic-linked donors",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A report highlighted on Hacker News found that senators at a hearing involving Nvidia CEO Jensen Huang had received a combined $1.2 million in donations tied to Anthropic.",
+   "more": "The Hacker News discussion drew over 500 points and more than 260 comments, suggesting significant reader interest. The excerpt does not specify which senators, which hearing, or the methodology used to link the donations to Anthropic.",
+   "item_ids": [
+    "hn:50812001"
+   ],
+   "items": [
+    {
+     "id": "hn:50812001",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+     "published": "2026-12-08T18:09:27+00:00",
+     "excerpt": "526 points, 267 comments. Discussion: https://news.ycombinator.com/item?id=50812001"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T18:09:27+00:00"
+  },
+  {
+   "title": "Anthropic makes first payment in £1.1B Bloomsbury/Harry Potter settlement",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic made its first payment toward a record £1.1 billion settlement with Bloomsbury related to a Harry Potter copyright lawsuit, according to a report shared on Hacker News.",
+   "more": "The settlement figure is described as a record amount. The Hacker News discussion generated 141 points and 94 comments. The excerpt does not detail the payment schedule, the underlying claims beyond the Harry Potter connection, or Anthropic's public comment on the settlement.",
+   "item_ids": [
+    "hn:50809692"
+   ],
+   "items": [
+    {
+     "id": "hn:50809692",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic makes first payment in record £1.1B settlement",
+     "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+     "published": "2026-12-08T15:34:23+00:00",
+     "excerpt": "141 points, 94 comments. Discussion: https://news.ycombinator.com/item?id=50809692"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T15:34:23+00:00"
+  },
+  {
+   "title": "'Web time travel' trains AI agents to forecast from past internet states",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space piece describes how a new wave of AI search tools lets labs rewind the internet to earlier points in time, using that history to post-train agents for forecasting tasks.",
+   "more": "The approach uses historical snapshots of web content as training signal so a model can be evaluated on predicting what happened next without data leakage from future events. The excerpt does not name the specific tools or labs involved.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+     "url": "https://latent.space/p/time-travel/",
+     "published": "2026-12-08T15:00:00+00:00",
+     "excerpt": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T15:00:00+00:00"
+  },
+  {
+   "title": "New paper proposes Unified Continuous Diffusion for text and images",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper studies Unified Continuous Diffusion, a multimodal model that generates both text and images by denoising continuous latents in parallel, aiming to resolve the mismatch between autoregressive language modeling and diffusion-based image generation.",
+   "more": "Most unified multimodal models currently model language with autoregressive next-token prediction while generating images through continuous diffusion, two objectives the paper says can compete during joint training. Recent advances in continuous diffusion language models have made it practical to generate text through a similar denoising process to images. The paper studies a single unified objective that generates both text and images this way. The excerpt does not detail benchmark results or model size.",
+   "item_ids": [
+    "hf-papers:2612.06732"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.06732",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Unified Continuous Diffusion for Multimodal Modeling",
+     "url": "https://huggingface.co/papers/2612.06732",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study Unified Continuous Diffusion, a UMM that generates both text and ima"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "GigaEvo-Robotics turns failed rollouts into reusable robot skills",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new framework called GigaEvo-Robotics uses coding agents and evolutionary search to automatically develop, refine, and reuse robot controllers for long-horizon manipulation tasks, in simulation and on real robots.",
+   "more": "The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers. These controllers operate on RGB or RGB-D camera observations rather than privileged simulation state. The approach targets long-horizon manipulation, which typically requires iterative debugging and task-specific adaptation. The paper does not specify which real robot platforms were tested or how performance compares to prior methods.",
+   "item_ids": [
+    "hf-papers:2612.02290"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.02290",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+     "url": "https://huggingface.co/papers/2612.02290",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "DejaVuBench tests whether AI agents learn from ultra-long experience",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "DejaVuBench is a new benchmark of six ultra-long-horizon task suites testing whether agents can learn from experience spanning data science, finance, ticketing, and software engineering workflows.",
+   "more": "The benchmark evaluates two forms of experience transfer: continual learning across streams of related tasks processing 6 to 35 million tokens per run, far beyond a 1 million-token context window, including mid-stream policy changes and irrelevant interruptions, and a self-improvement approach. The tasks span data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. The excerpt does not report which models were tested or their scores.",
+   "item_ids": [
+    "hf-papers:2612.10884"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.10884",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+     "url": "https://huggingface.co/papers/2612.10884",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: continual learning across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and self-imp"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "Concept raises $18M to teach AI agents to be good coworkers",
+   "tags": [
+    "industry",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Startup Concept raised $18 million to help AI agents understand a company's mission, goals, and their own role within a business, a gap its founder says is missing from agents today.",
+   "more": "Founder Kong told TechCrunch that, unlike a new human employee, today's AI agents typically lack an onboarding-style understanding of the company they're deployed in. Concept is building tools meant to give agents that organizational context. The report does not specify Concept's investors, valuation, or which companies are already using its product.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196604"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196604",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+     "published": "2026-12-08T20:32:13+00:00",
+     "excerpt": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T20:32:13+00:00"
+  },
+  {
+   "title": "Nvidia took Enron's old spot on the S&P 500, TechCrunch notes",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch pointed out an odd historical overlap: Nvidia now holds the S&P 500 slot once held by Enron, drawing comparisons between the current Nvidia chip-diversion scandal and Enron's collapse.",
+   "more": "The piece is framed as a trivia-style aside amid ongoing reporting on Nvidia chip diversion schemes, rather than a claim that the two companies' situations are equivalent. No further financial or historical detail was given in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196485"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196485",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+     "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+     "published": "2026-12-08T20:08:46+00:00",
+     "excerpt": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T20:08:46+00:00"
+  },
+  {
+   "title": "OpenRouter publishes its 'State of AI, 2026' report",
+   "tags": [
+    "industry",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenRouter published a \"State of AI, 2026\" report, which drew notable discussion on Hacker News.",
+   "more": "The report was the subject of a Hacker News discussion with over 220 points and 86 comments. The excerpt does not detail the report's specific findings or methodology.",
+   "item_ids": [
+    "hn:50810899"
+   ],
+   "items": [
+    {
+     "id": "hn:50810899",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "State of AI, 2026",
+     "url": "https://openrouter.ai/state-of-ai/2026",
+     "published": "2026-12-08T17:00:16+00:00",
+     "excerpt": "224 points, 86 comments. Discussion: https://news.ycombinator.com/item?id=50810899"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T17:00:16+00:00"
+  },
+  {
+   "title": "Grubhub co-founder's AI food-ordering startup Bites raises $6M",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Bites, an AI-native food ordering startup from a Grubhub co-founder, raised $6 million to connect diners directly with restaurants through AI assistants like ChatGPT instead of third-party marketplaces.",
+   "more": "The startup aims to bypass marketplaces such as DoorDash and Uber Eats by routing orders through its own app and AI assistants. Its founder's Grubhub background is framed as relevant experience in the online food-ordering space. The excerpt does not name the round's investors or Bites' current user or restaurant count.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196135"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196135",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+     "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+     "published": "2026-12-08T14:00:00+00:00",
+     "excerpt": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "title": "Google launches Nano Banana 3 image model with layers and 8K editing",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google released Nano Banana 3, an image model that splits pictures into up to six editable layers, exports SVGs, and supports 8K resolution and transparent backgrounds. It rolls out across Search, the Gemini app, and partners like Adobe Firefly and Figma Weave.",
+   "more": "The model also lets users build a custom style for consistent image generation and handle edits across many conversation turns, functioning more like a layered editor than a one-shot generator. Google says it is better at differentiating objects within a scene than earlier versions. Alongside the launch, Google hired former iPhone camera designer Johnnie Manzari, now at DeepMind, to lead a new interface meant to take AI image tools beyond text prompts. The rollout spans Google Search, the Gemini app, and third-party tools including Adobe Firefly and Figma Weave. Pricing and availability details beyond \"rolling out worldwide\" were not specified.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "google-ai:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "verge-ai:https://www.theverge.com/?p=1051620",
+    "techcrunch-ai:https://techcrunch.com/?p=3196306",
+    "ars-ai:https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "decoder:https://the-decoder.com/?p=43864",
+    "wired-ai:6b16f79c657d4c5ba35b2781"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "published": "2026-12-08T14:20:38+00:00",
+     "excerpt": ""
+    },
+    {
+     "id": "google-ai:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+    },
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051620",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196306",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "published": "2026-12-08T17:14:00+00:00",
+     "excerpt": "The new model rolls out across Google's Gemini ecosystem today."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43864",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+     "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+     "published": "2026-12-08T19:18:26+00:00",
+     "excerpt": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image tools. Prices are unchanged, and Google appears to have room to improve the model further. The article Google takes aim at Photoshop with its new Nano Banana 3 image model appeared fir"
+    },
+    {
+     "id": "wired-ai:6b16f79c657d4c5ba35b2781",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images."
+    }
+   ],
+   "coverage": 7,
+   "newest": "2026-12-08T19:18:26+00:00"
+  },
+  {
+   "title": "Allen Institute releases SPECTER3 embeddings for scientific search",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Allen Institute for AI published SPECTER3, a new embedding model for scientific search and patent retrieval.",
+   "more": "Details on the model's architecture, training data, or benchmark comparisons were not included beyond the announcement title.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/allenai/specter3"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/allenai/specter3",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+     "url": "https://huggingface.co/blog/allenai/specter3",
+     "published": "2026-12-08T20:06:21+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T20:06:21+00:00"
+  },
+  {
+   "title": "Pokémon Go creator's spinout unveils Vega, a 3D world model",
+   "tags": [
+    "models",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Niantic Spatial, a spinout of Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into an accurate 3D map of the real world much faster than before.",
+   "more": "The company says Vega is meant to help machines, such as robots or AR devices, navigate real-world environments. It builds on Niantic's years of crowd-sourced geographic data collected through its games. The article frames Vega as distinct from today's frontier language and image models, which largely lack this kind of spatial grounding. Benchmark comparisons or a release timeline for Vega were not detailed in the excerpt.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1151617"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1151617",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+     "published": "2026-12-08T17:00:00+00:00",
+     "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "Apify's CEO on the economics of AI agents paying for API calls",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a Latent Space conversation, Apify CEO Jan Čurn discussed the \"state of agentic commerce,\" including how an AI agent should decide how much to pay for a data scraper when the point of running it is to learn something unknown in advance.",
+   "more": "The discussion uses an example of an agent needing a list of events on Luma and finding a pay-per-result scraper, raising the question of how an agent sets a budget for a task whose value it can't fully estimate beforehand. It frames agentic commerce as agents routinely buying data and API access from each other, not just from human-run services. The excerpt does not give further specifics on Apify's own product plans in this area.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+     "url": "https://latent.space/p/apify/",
+     "published": "2026-12-08T16:00:00+00:00",
+     "excerpt": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "title": "OpenAI details how Codex coordinates its vulnerability response",
+   "tags": [
+    "tools",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI published a look at how it uses its Codex coding agent to coordinate responses to critical vulnerabilities, assess risk across its software products, and test defenses before patches ship.",
+   "more": "The post describes Codex as a tool for scaling coordination across teams when a critical vulnerability is disclosed, rather than for discovering vulnerabilities itself. OpenAI says the workflow includes assessing risk across its software products and testing defenses ahead of patch availability. The announcement does not name a specific vulnerability or incident that prompted the write-up, nor does it give metrics on response time improvements.",
+   "item_ids": [
+    "openai:https://openai.com/index/vulnerability-response-with-ai"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/vulnerability-response-with-ai",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Scaling a coordinated response to critical vulnerabilities",
+     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "published": "2026-12-08T18:00:00+00:00",
+     "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T18:00:00+00:00"
+  },
+  {
+   "title": "AI chip demand seen adding $300 to new car prices by 2027",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new report warns that AI data centers' demand for memory chips will squeeze automakers' supply, adding roughly $300 to new car prices by 2027.",
+   "more": "The report attributes the price pressure to competition between AI data centers and automakers for the same memory chip supply. Car buyers are expected to absorb the cost as the shortage persists. The excerpt does not name the report's publisher or detail which chip types are most affected.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "published": "2026-12-08T17:53:05+00:00",
+     "excerpt": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T17:53:05+00:00"
+  },
+  {
+   "title": "Amazon resumes delivery robot rollout for Texas customers",
+   "tags": [
+    "robotics",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Amazon relaunched its delivery robots for customers in Texas, part of a broader push into robotics and drones for last-mile delivery.",
+   "more": "The report frames this as a renewed effort rather than a first-time launch, suggesting an earlier attempt was paused. It ties the robots to Amazon's wider robotics and drone delivery ambitions. The excerpt does not specify robot capabilities, coverage area within Texas, or why the rollout had previously stopped.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "published": "2026-12-08T19:53:50+00:00",
+     "excerpt": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T19:53:50+00:00"
+  },
+  {
+   "title": "Donald Knuth's lecture on Claude sparks discussion on Hacker News",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A LessWrong post discussing Donald Knuth's lecture \"Claude and The Art of Computer Programming\" drew significant attention on Hacker News, with over 550 points and 420 comments.",
+   "more": "The excerpt does not describe the lecture's content beyond its title and the venue for discussion. It is unclear from the available text what specific claims or arguments about Claude or programming the lecture made.",
+   "item_ids": [
+    "hn:50809071"
+   ],
+   "items": [
+    {
+     "id": "hn:50809071",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "published": "2026-12-08T14:48:53+00:00",
+     "excerpt": "557 points, 421 comments. Discussion: https://news.ycombinator.com/item?id=50809071"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T14:48:53+00:00"
+  }
+ ]
+}
