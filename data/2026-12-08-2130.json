@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-08",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "AI-driven molecule screening accelerates anti-aging drug search",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Harvard geneticist David Sinclair says AI let his lab screen 65 billion virtual molecules for rejuvenation compounds in weeks instead of 160 years, though proof of efficacy remains lacking.",
+   "more": "Sinclair described the work as longevity research's 'ChatGPT moment,' according to The Decoder, after his lab used AI to screen 65 billion virtual molecules for potential rejuvenation compounds in just a few weeks rather than an estimated 160 years. The report notes Sinclair is a controversial figure among peers and has deep financial ties to the longevity industry, which raises questions about the claims. The excerpt does not say which compounds were identified or whether any have reached clinical testing.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43854"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43854",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+     "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+     "published": "2026-12-08T12:59:58+00:00",
+     "excerpt": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The article AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T12:59:58+00:00"
+  },
+  {
+   "title": "UK AI Security Institute: AI outperforms pros at fundraising, petitions",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A UK AI Security Institute review of two years of research across 80,000+ participants found language models out-raised fundraisers and out-debated champions, with a 10-minute chat doubling petition sign-ups.",
+   "more": "The UK's AI Security Institute reviewed two years of research on AI influence covering more than 80,000 participants, per The Decoder. It found language models outperformed world champion debaters and professional fundraisers at their own tasks, and that a 10-minute conversation with an AI model doubled the share of people willing to sign a petition. In some cases the models' advantage came down to sheer speed rather than persuasive skill. The excerpt does not specify which models were tested.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43844"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43844",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI systems raise more money and collect more signatures than seasoned pros",
+     "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+     "published": "2026-12-08T12:07:50+00:00",
+     "excerpt": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed. The article AI systems raise more money and collect more signatures than seasoned pros appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T12:07:50+00:00"
+  },
+  {
+   "title": "LoopMax speeds up decoding for looped transformer models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces LoopMax, a speculative decoding method for looped transformers, which reuse shared blocks across depths but suffer slower decoding than standard models. It aims to close that latency gap without hurting accuracy.",
+   "more": "Looped Transformers reach strong performance with compact parameter counts by repeatedly applying a shared stack of Transformer blocks across recurrent depths, but this reuse increases decoding latency compared to standard Transformers of similar size. Speculative decoding normally fixes this by having a fast draft model propose tokens that the full model verifies in parallel, but mismatches between draft and target can shorten the accepted sequence length. The paper, posted to Hugging Face's Daily Papers, proposes LoopMax, an aggressive speculative decoding scheme tailored to looped architectures. The excerpt does not specify how large the speedup is or which benchmarks were used.",
+   "item_ids": [
+    "hf-papers:2612.11533"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11533",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+     "url": "https://huggingface.co/papers/2612.11533",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "Chinese analyst: US AI dominance, not China, is Europe's real threat",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Analyst Victor Gao argued Europe should see US AI dominance rather than Chinese overcapacity as the bigger threat, framing open-source AI as the key weapon against American tech control, per The Decoder.",
+   "more": "Victor Gao, described by The Decoder as a Chinese policy voice, said countries that cede control of their AI to foreign players risk losing both sovereignty and cultural identity. He pointed to open-source AI as the key tool for countering American technology dominance. Gao also criticized Germany's energy policy and warned that the US AI investment bubble could burst. The excerpt does not say where or when these remarks were made.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43838"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43838",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+     "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+     "published": "2026-12-08T12:00:06+00:00",
+     "excerpt": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI bubble could be headed for a burst. The article A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T12:00:06+00:00"
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok's alleged copyright infringement",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The New York Times filed a copyright lawsuit against Elon Musk's SpaceX in federal court, alleging its Grok chatbot was trained on and reproduces Times articles without permission.",
+   "more": "The lawsuit was filed in a San Francisco federal court on Monday, according to The Verge. The Times claims SpaceX unlawfully used its news articles to train and run Grok, and that the chatbot promotes itself as a news source while regurgitating or closely paraphrasing Times reporting. The suit adds Grok to a growing list of AI chatbots facing copyright claims from publishers. The excerpt does not detail the damages sought or SpaceX's response.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1051811"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1051811",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "New York Times sues SpaceX over Grok copyright infringement",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "published": "2026-12-08T11:35:34+00:00",
+     "excerpt": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T11:35:34+00:00"
+  },
+  {
+   "title": "Ex-Anthropic researcher builds alternative to AI safety testing",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Former Anthropic researcher Denis Shilov argues frontier AI labs are doing 'safety theater' instead of rigorous security testing, and has built an alternative approach, per Wired.",
+   "more": "Denis Shilov, who previously worked at Anthropic, told Wired that frontier AI labs are engaging in what he calls 'safety theater' rather than genuine security testing of their models. In response, he built his own alternative testing approach. The excerpt does not describe what that alternative involves, which labs he is criticizing, or how it has been received so far.",
+   "item_ids": [
+    "wired-ai:6b16ae426bbd4126660051bf"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b16ae426bbd4126660051bf",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "published": "2026-12-08T08:53:06+00:00",
+     "excerpt": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T08:53:06+00:00"
+  },
+  {
+   "title": "Anthropic: check if simple code works before building an AI agent",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic published a guide for taking AI agents to production, recommending a five-phase process and urging teams to first check whether simple code can do the job instead of an agent.",
+   "more": "The guidance, published by Anthropic based on its work with customers, notes that building an agent prototype takes only a few days, but most of the real effort goes into system access, security reviews and approvals before production use. Anthropic recommends a five-phase process for taking agents live, and tells companies to first check whether simpler, non-agentic code can accomplish the task before reaching for an agent. The Decoder's write-up does not list the five phases in detail.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43857"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43857",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+     "published": "2026-12-08T13:11:17+00:00",
+     "excerpt": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job. The article Anthropic tells companies to check whether simple code will do before building an AI agent appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T13:11:17+00:00"
+  },
+  {
+   "title": "Suno to label AI music by 'human effort' without explaining its method",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Suno is rolling out new transparency features over the coming weeks that will label AI-generated music by the amount of human effort involved, but has not explained how it measures creativity.",
+   "more": "According to The Decoder, Suno plans to introduce labeling features that categorize its AI-generated music by how much human effort went into it. The rollout is set to happen over the coming weeks. The company has not disclosed the methodology it will use to measure or quantify creativity for these labels. The excerpt does not give further detail on the labels' design or how they will appear to listeners.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43839"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43839",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+     "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+     "published": "2026-12-08T08:52:05+00:00",
+     "excerpt": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T08:52:05+00:00"
+  },
+  {
+   "title": "Inco AI raises $45M to speed up AI inference with AI agents",
+   "tags": [
+    "industry",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Six-month-old startup Inco raised $45 million to use AI agents that make other AI models run faster and cheaper, betting its engineering know-how will offset the cost of the chips its approach needs.",
+   "more": "Inco is a six-month-old startup that uses AI agents to optimize and accelerate other AI systems' inference, according to TechCrunch. The company just closed a $45 million funding round. Its research is published openly for anyone to use, but it is betting that its hard-won engineering expertise will keep it ahead of competitors despite the high cost of the chips its approach requires. The excerpt does not name the investors or specify which models or chips are involved.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3195971"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3195971",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "published": "2026-12-08T11:00:00+00:00",
+     "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T11:00:00+00:00"
+  },
+  {
+   "title": "The Verge kicks off its 2026 year-in-review series",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge is publishing a series of year-end reflections on 2026's tech, political and cultural trends, including the year's AI breakthroughs and controversies.",
+   "more": "The piece opens a month-long series in which Verge reporters will look back at the last 12 months, mentioning AI breakthroughs alongside AI security incidents, CEO scandals and other tech and cultural moments from 2026. It does not single out one event, serving instead as an introduction to the retrospective series. The excerpt gives no further specifics on which AI stories the series will cover.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?post_type=vm_package&p=1051634"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?post_type=vm_package&p=1051634",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The Verge’s 2026 in review",
+     "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+     "published": "2026-12-08T13:35:49+00:00",
+     "excerpt": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T13:35:49+00:00"
+  }
+ ]
+}
