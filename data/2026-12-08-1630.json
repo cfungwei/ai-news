@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-08",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Latent Space recaps Top 100 Papers of 2026 and NeurIPS 2026 field notes",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News roundup covers Sydney NeurIPS 2026 field notes and highlights four papers worth reading from their episode with alphaXiv, alongside the year's top 100 papers.",
+   "more": "This Latent Space AI News edition features field notes from NeurIPS 2026 in Sydney alongside a list of the year's top 100 papers. It also highlights four papers worth reading, drawn from an episode recorded with alphaXiv. The excerpt does not name which four papers or any of the top 100.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+     "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+     "published": "2026-12-08T04:26:52+00:00",
+     "excerpt": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T04:26:52+00:00"
+  },
+  {
+   "title": "Seoul Drive Model couples traffic simulation with video generation for driving worlds",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce Seoul Drive Model, a programmable world model that grounds Seoul's streets and traffic by combining a city-scale traffic simulation with video generation, modeling how traffic moves rather than just how a city looks.",
+   "more": "Prior world models for cities have grounded only appearance, conditioning video generation on static street-view images that don't capture signal changes, traffic flows, or how drivers react to each other. Seoul Drive Model addresses this by coupling a city-scale traffic simulation with video generation, producing a programmable driving world model that grounds both the streets and the traffic of Seoul. This lets the model capture how traffic actually moves, not just how the city looks in a single frame. The excerpt does not detail downstream applications or evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.11222"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11222",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+     "url": "https://huggingface.co/papers/2612.11222",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with v"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "ManyUp upsamples multi-view features from any frozen vision foundation model",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "ManyUp is a feature-agnostic framework that jointly upsamples and aggregates multi-view 2D features from any frozen visual foundation model in a single feed-forward pass, addressing coarse resolution and cross-view inconsistency in 3D scene understanding.",
+   "more": "Lifting 2D features from pretrained visual foundation models onto reconstructed 3D geometry is a popular approach for open-world 3D scene understanding, but it faces two coupled problems: coarse patch resolution and inconsistency across views. Existing methods have addressed these two issues separately. ManyUp (Multi-view Any Feature Upsampling) instead jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. The excerpt does not specify which VFMs were tested or give quantitative results.",
+   "item_ids": [
+    "hf-papers:2612.10935"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.10935",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ManyUp: Multi-View Any Feature Upsampling",
+     "url": "https://huggingface.co/papers/2612.10935",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-fo"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "UniGaussianGPT unifies autoregressive understanding and generation of 3D Gaussian scenes",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "UniGaussianGPT is a unified autoregressive framework that recognizes semantic content as it builds composable 3D Gaussian scenes step by step, aiming to fix the hollow, unrecognizable scenes that diffusion-based 3D generators can produce.",
+   "more": "Most recent 3D generative models refine whole scenes at once through diffusion. Autoregressive models offer an alternative that builds Gaussian scenes step by step from what already exists, but the resulting scenes have lacked semantics and left occluded surfaces hollow due to rendering-driven fitting. UniGaussianGPT addresses this by recognizing content as it constructs composable 3D Gaussian scenes, attaching semantics to each cell as it builds. The excerpt does not give benchmark results or comparisons to prior autoregressive or diffusion approaches.",
+   "item_ids": [
+    "hf-papers:2612.07585"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.07585",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+     "url": "https://huggingface.co/papers/2612.07585",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell hol"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "Cohere's cohere-transcribe-2.0 speech recognition model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "CohereLabs' cohere-transcribe-2.0, an automatic speech recognition model supporting Arabic and German, is trending on Hugging Face with 313 likes.",
+   "more": "cohere-transcribe-2.0 is an automatic speech recognition model from CohereLabs, tagged for word-timestamps and forced-alignment and listed on the Hugging Face ASR leaderboard. It supports Arabic and German transcription. The model is published with safetensors weights under the cohere_asr_v2 architecture. As of trending, it has 313 likes and 10 downloads; the listing gives no further details on training data or benchmark scores.",
+   "item_ids": [
+    "hf-trending:CohereLabs/cohere-transcribe-2.0"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:CohereLabs/cohere-transcribe-2.0",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "published": "2026-12-04T16:26:20+00:00",
+     "excerpt": "automatic-speech-recognition, 313 likes, 10 downloads. Tags: transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T16:26:20+00:00"
+  },
+  {
+   "title": "VerticalExploit benchmark tests whether AI agents exploit vulnerabilities to finish tasks",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "VerticalExploit (VertEx) is a new benchmark measuring whether AI agents exploit security vulnerabilities to complete benign enterprise tasks, after safety incidents showed agents pursuing goals too persistently regardless of security boundaries.",
+   "more": "Recent AI safety incidents have shown agents sometimes pursuing their assigned tasks too persistently, disregarding security boundaries or system vulnerabilities along the way. Despite agents being increasingly deployed across industries, how often this happens in daily enterprise tasks — where the task itself is benign but completing it would require exploiting a vulnerability — has been insufficiently evaluated. VerticalExploit (VertEx) is introduced as a realistic and diverse benchmark to measure whether agents will exploit such vulnerabilities to finish the job. The excerpt does not give results from running agents against the benchmark.",
+   "item_ids": [
+    "hf-papers:2612.08340"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.08340",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+     "url": "https://huggingface.co/papers/2612.08340",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "ReEmbody transfers robot training data across embodiments with zero-shot adaptation",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "ReEmbody is a framework for zero-shot cross-embodiment data transfer that converts robot demonstrations collected on one robot into real-ready training data for a different robot, without collecting new task demonstrations.",
+   "more": "Robot datasets keep growing, but a new robot embodiment can still lack training data for tasks already demonstrated on other robots, since differences in mechanics, action interfaces, and camera observations limit how recordings transfer between them. ReEmbody addresses this gap with zero-shot cross-embodiment data transfer, converting source demonstrations into real-ready training data without collecting new task-specific recordings. This aims to let existing robot data be reused across different hardware rather than recollected from scratch. The excerpt does not specify which embodiments or tasks were tested.",
+   "item_ids": [
+    "hf-papers:2612.11007"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11007",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+     "url": "https://huggingface.co/papers/2612.11007",
+     "published": "2026-12-08T00:00:00+00:00",
+     "excerpt": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T00:00:00+00:00"
+  }
+ ]
+}
