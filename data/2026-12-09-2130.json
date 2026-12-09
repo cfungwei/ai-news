@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-09",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Dragos: Iran's water-utility malware was simple but likely AI-coded",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Security firm Dragos uncovered Turntag, an unsophisticated malware that nonetheless caused significant disruption, used in Iran's hacking campaign against more than 100 US water utilities, and believes it was AI-generated.",
+   "more": "Dragos names the malware Turntag and describes it as technically simple, yet disruptive enough to be notable within Iran's broader campaign targeting over a hundred US water utilities. The firm's assessment is that the code was likely written with AI assistance. The excerpt does not detail which utilities were affected, the scale of disruption caused, or the specific evidence pointing to AI involvement in writing the malware.",
+   "item_ids": [
+    "wired-ai:6b184e59d908f3fa1e5fbba8"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b184e59d908f3fa1e5fbba8",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+     "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+     "published": "2026-12-09T13:00:00+00:00",
+     "excerpt": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "title": "NY governor says AI helped drive over 500 proposed regulatory reforms",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "New York Governor Kathy Hochul announced sweeping regulatory changes across dozens of state agencies, crediting AI tools, with a draft document outlining 516 proposed reforms and more expected.",
+   "more": "Hochul's office shared a draft document with The Verge outlining 516 proposed regulatory changes spanning dozens of state agencies. The announcement, made Wednesday, frames the effort as a push to cut government red tape with the help of artificial intelligence. Hochul's office indicated further changes are still to come, though the excerpt does not specify which agencies or rules are affected, or how AI was used in drafting the reforms.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1052708"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1052708",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "published": "2026-12-09T12:00:00+00:00",
+     "excerpt": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T12:00:00+00:00"
+  },
+  {
+   "title": "SACR: weak security ownership leaves firms weeks behind AI-driven attackers",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "An analysis by Software Analyst Cyber Research finds companies remain weeks behind AI-driven attackers, tracing the gap to unclear security ownership, superficial checks, and a fragmented security market.",
+   "more": "SACR's analysis argues that autonomous AI agents have turned vulnerability discovery into a commodity, speeding up attackers' ability to find flaws. Despite that, the report finds defending companies are still weeks behind on actually fixing the vulnerabilities found. It traces the lag to three factors: unclear ownership of security responsibilities within organizations, security checks that create a false sense of protection rather than real coverage, and a fragmented security tooling market. The excerpt does not give specific company examples or numeric figures from the analysis.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43887"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43887",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+     "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+     "published": "2026-12-09T09:49:28+00:00",
+     "excerpt": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. The article Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T09:49:28+00:00"
+  },
+  {
+   "title": "ECOS method targets training collapse in on-policy self-distillation",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces ECOS, a technique for exploration-calibrated on-policy self-distillation that aims to fix training instability seen when reward-extrapolated targets cause runs to collapse within a few steps.",
+   "more": "On-policy self-distillation gives a student model dense, token-level supervision on its own trajectories. Reward extrapolation sharpens that supervision by amplifying the gap between teacher and student log-probabilities, producing more discriminative targets that can speed learning. The authors report that training with these extrapolated targets is highly unstable across random seeds, with some runs collapsing after only a few training steps. Their analysis finds a consistent signature behind the collapses, which motivates the ECOS method, though the paper's excerpt does not detail the fix itself.",
+   "item_ids": [
+    "hf-papers:2612.09310"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.09310",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+     "url": "https://huggingface.co/papers/2612.09310",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of th"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Armil paper proposes verifiable recursive self-improvement for AI infrastructure",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents Armil, a system letting a self-hosted optimizer improve the kernels and runtimes that run AI models across rounds, while guarding against silent errors that could corrupt future improvements.",
+   "more": "The authors note that language models can now optimize the kernels and runtimes that execute them, letting an optimizer speed up its own infrastructure over successive rounds. They flag a risk in this setup: gating promotions purely by aggregate metrics can admit silent numerical errors that corrupt the baseline and block later repairs. Armil is proposed as a system for what the paper calls verifiable recursive self-improvement (VRSI). In it, a self-hosted optimizer improves its own execution stack under verification meant to catch those errors before they propagate.",
+   "item_ids": [
+    "hf-papers:2612.11567"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11567",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "url": "https://huggingface.co/papers/2612.11567",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and c"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Google refreshes Nano Banana image model to version 3",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google released Nano Banana 3, an annual refresh of its image-generation model, which Latent Space's newsletter says pushes closer to replacing Photoshop-style editing with a focus on editability.",
+   "more": "The update is described as Google's state-of-the-art image generation model getting its annual refresh, dated December 8, 2026. Latent Space's coverage frames the release's theme as editability, suggesting the model's edit capabilities are its main improvement this round. The excerpt does not specify technical benchmarks, availability, or pricing for the new version.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Nano Banana 3: Editability is All You Need",
+     "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+     "published": "2026-12-09T12:07:44+00:00",
+     "excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T12:07:44+00:00"
+  },
+  {
+   "title": "Wired tries \"the Ex-bot,\" a deliberately rude anti-texting chatbot",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired writer tests the Ex-bot, a chatbot designed to be rude on purpose so it discourages users from contacting a former partner, rather than venting to friends instead.",
+   "more": "The chatbot's design choice is to be deliberately unpleasant, on the theory that rudeness is more effective than sympathy at stopping someone from texting an ex. The writer frames the experiment as a way to avoid both reaching out to the ex and repeatedly leaning on friends for breakup support. The excerpt does not name the bot's maker or describe how it is built.",
+   "item_ids": [
+    "wired-ai:6b12fd8a78fb7f47f0fce742"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b12fd8a78fb7f47f0fce742",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+     "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+     "published": "2026-12-09T11:45:00+00:00",
+     "excerpt": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T11:45:00+00:00"
+  },
+  {
+   "title": "Reflection Robotics aims new model at one-shot electronics manufacturing",
+   "tags": [
+    "robotics",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Reflection Robotics, which closed a $12 million seed round in July, is training a deep-learning model meant to be quickly taught precise manufacturing tasks, taking a quieter approach amid the current physical-AI hype.",
+   "more": "The seed round was co-led by Cota Capital and Fusion Fund. Rather than courting attention like much of the current wave of physical-AI startups, the team has kept a low public profile while developing its model. The goal described is a model that can be rapidly taught to perform precise tasks, aimed at electronics manufacturing specifically. The excerpt does not give further detail on the model's architecture, timeline, or current manufacturing partners.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196547"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196547",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+     "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+     "published": "2026-12-09T12:00:00+00:00",
+     "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T12:00:00+00:00"
+  }
+ ]
+}
