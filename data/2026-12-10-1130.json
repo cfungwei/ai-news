@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-10",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Kairos3.2 paper targets steerability in world-action pretraining",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces Kairos3.2, a world-action model pretraining approach aimed at making embodied agents reliably follow and update instructions, not just act physically.",
+   "more": "The paper argues that physical capability alone doesn't make a world-action model (WAM) usable in agentic systems; it also needs steerability, meaning it must correctly execute the current instruction across different time scales and handle mid-task instruction updates. The authors identify two challenges in pretraining steerable WAMs at scale, related to how episodes are structured during training. Kairos3.2 is presented as a scaling approach for this kind of pretraining. The excerpt does not specify benchmark results, model size, or a release date for weights.",
+   "item_ids": [
+    "hf-papers:2612.00978"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.00978",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+     "url": "https://huggingface.co/papers/2612.00978",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges: episode-le"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "Fuxi paper proposes tri-level coordination for unified multimodal models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present Fuxi, a method for unified multimodal models that coordinates understanding and generation tasks sharing one backbone, addressing conflicting demands between the two.",
+   "more": "Unified multimodal models try to understand, generate, and edit visual content in a single network, but understanding emphasizes high-level semantics while generation needs fine-grained spatial detail, creating a tension when both share a backbone. The paper's gradient analysis reportedly finds little conflict between the two tasks' optimization directions despite this tension. Fuxi is described as a \"conflict-aware tri-level coordination\" method, though the excerpt cuts off before detailing exactly how the three levels work. No benchmark numbers or comparisons to other unified models are given in the available text.",
+   "item_ids": [
+    "hf-papers:2612.09674"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.09674",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+     "url": "https://huggingface.co/papers/2612.09674",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail. In our gradient analysis, the two tasks show little conflict in their optimization directions, as their gradien"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Revelio edits only the latent tokens that need to change",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper presents Revelio, an image/video editing method that edits only a sparse set of latent tokens instead of regenerating the whole image, aiming for faster and more faithful local edits.",
+   "more": "The authors observe that current image and video editors regenerate every token even for a small local edit, which lets unedited content drift and makes every edit as costly as generating a whole new image. Their key finding is that a local edit lives in just a few latent tokens, so pasting only those tokens into the input latent preserves the edit while leaving everything else unchanged. Revelio uses a map predictor, repurposed from the editing diffusion transformer itself, to predict this sparse \"edit map\" in a single step. The excerpt does not specify quantitative speed or fidelity gains over full regeneration.",
+   "item_ids": [
+    "hf-papers:2612.11698"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11698",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+     "url": "https://huggingface.co/papers/2612.11698",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map predictor, repurposed from the editing diffusion transformer, predicts a sparse edit map in a single "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Nvidia's delayed 10-Q discloses Jensen Huang scandal fallout risk",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia's delayed quarterly earnings filing warned of multiple business risks, including export compliance, China sales, neocloud troubles, and potential financial fallout from the Jensen Huang scandal and related government investigations.",
+   "more": "The 10-Q filing was delayed, and when it arrived it disclosed new details about government investigations tied to the Jensen Huang scandal and the White House's role in reinstating Huang as CEO. Alongside that, the filing reportedly listed a range of other business risk disclosures, including export compliance issues, China sales exposure, and troubles with \"neocloud\" partners. Coverage frames this as Nvidia formally warning investors that these matters could carry financial consequences. The excerpts do not specify dollar figures, the scope of the investigations, or what prompted the filing delay.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197455",
+    "wired-ai:6b183b1ce2f4f2fcd25aa09b"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197455",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "published": "2026-12-10T00:38:14+00:00",
+     "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+    },
+    {
+     "id": "wired-ai:6b183b1ce2f4f2fcd25aa09b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+     "published": "2026-12-09T22:45:59+00:00",
+     "excerpt": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-10T00:38:14+00:00"
+  },
+  {
+   "title": "Nothing's Carl Pei says it's a challenger, not leader, in AI wearables",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nothing co-founder Carl Pei said the company sees itself as a challenger rather than a leader in AI wearables and admitted Nothing isn't yet an AI-native company internally.",
+   "more": "In the interview, Pei acknowledged that Nothing's internal processes are not yet AI-native and said he wants the company to move faster on adopting AI. He positioned Nothing as a challenger brand in the emerging AI wearables category rather than claiming a leadership role. The excerpt does not name specific wearable products, timelines, or competitors Pei was referring to. It isn't clear from the available text whether this reflects a near-term product strategy shift or a longer-term ambition.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3196905"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3196905",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+     "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+     "published": "2026-12-10T02:00:00+00:00",
+     "excerpt": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T02:00:00+00:00"
+  },
+  {
+   "title": "DexWAM learns dexterous manipulation from egocentric human video",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper, DexWAM, trains a general dexterous world-action model using human egocentric video instead of costly real-robot demonstrations.",
+   "more": "The researchers note that learning generalist dexterous robot policies normally requires large amounts of real-robot demonstration data, which is expensive and hard to scale. Egocentric human video offers a cheaper alternative supervision source, but is noisy and not directly suited to robot learning. DexWAM's contribution is a data curation pipeline that filters and retargets raw human demonstrations into higher-quality dexterous manipulation data. The excerpt does not give details on the resulting model's size, evaluation tasks, or quantitative results.",
+   "item_ids": [
+    "hf-papers:2612.09718"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.09718",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+     "url": "https://huggingface.co/papers/2612.09718",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retarg"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "LiteVA offers compact vision-action policy for industrial robots",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper introduces LiteVA, a 9.54M-parameter vision-action policy that drops language grounding for industrial manipulation tasks where the task is already specified by a scheduler.",
+   "more": "Generalist vision-language-action models scale to billions of parameters partly to support open-ended language understanding, but the paper argues this is redundant in industrial workcells where an upstream scheduler already specifies the task. LiteVA instead replaces free-form language input with a canonical task ID, letting the much smaller 9.54-million-parameter model spend its capacity on mapping visual and proprioceptive observations directly to actions. This is positioned as a real-time, task-conditioned alternative to larger generalist policies for industrial settings. The excerpt does not include benchmark comparisons against larger VLA models.",
+   "item_ids": [
+    "hf-papers:2612.07734"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.07734",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+     "url": "https://huggingface.co/papers/2612.07734",
+     "published": "2026-12-09T00:00:00+00:00",
+     "excerpt": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditioned vision-action policy that replaces free-form language with a canonical task ID and spends its capa"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison releases datasette-llama-server plugins for local LLMs",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison released datasette-llama-server, a Datasette plugin that runs local LLMs via a llama-server subprocess, plus a macOS-bundled variant, and demoed both running Qwen models inside Datasette.",
+   "more": "The core plugin, datasette-llama-server, wraps the llama-server binary from the llama.cpp project, which can serve any GGUF model from Hugging Face behind an OpenAI-compatible API and comes with its own JavaScript UI; the server also exposes HTTP endpoints for loading models and checking status, which the Datasette plugin uses. A companion package, datasette-llama-server-mac, bundles a compiled macOS build of llama-server so a single uvx command can start Datasette with the plugin, Datasette Apps, and Datasette Agent together. In a demo video for his 2026 Advent calendar series, Willison showed both plugins running Qwen 3.5 4B (2.7GB) and Qwen 4 35B-A3B (58.8GB) inside Datasette to analyze data, answer questions, and build a custom dashboard with Datasette Apps. Both packages are tagged as early alpha releases (0.1a0 and 1.1.1a0).",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "simonw:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "simonw:https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/9/running-local-llms/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+     "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+     "published": "2026-12-09T23:56:27+00:00",
+     "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Sin"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette-llama-server-mac 1.1.1a0",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+     "published": "2026-12-09T22:58:54+00:00",
+     "excerpt": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datas"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette-llama-server 0.1a0",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+     "published": "2026-12-09T22:49:53+00:00",
+     "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subproc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T23:56:27+00:00"
+  },
+  {
+   "title": "OpenAI adds ChatGPT interventions for violent conversations",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI detailed new ChatGPT safeguards that detect conversations showing persistent interest in violence toward others, triggering warnings, conversation endings, or account pauses.",
+   "more": "The new measures include automated in-chat warnings, ending conversations, and pausing a user's account access when ChatGPT detects \"persistent and concerning interest in violence\" toward other people. OpenAI said that in its own testing, accounts with the protections enabled sent 43 percent fewer messages flagged as indicating a potential risk of harm to others. The report does not specify how the detection system works, how often it has been triggered in production, or whether it covers self-harm risk as well. It follows broader scrutiny of how AI chatbots handle users in crisis.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1053443"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1053443",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+     "published": "2026-12-09T23:19:04+00:00",
+     "excerpt": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-09T23:19:04+00:00"
+  }
+ ]
+}
