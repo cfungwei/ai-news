@@ -1,0 +1,1042 @@
+{
+ "date": "2026-12-11",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "AI models increasingly 'think' in machine-only 'Neuralese,' raising oversight concerns",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "As AI models grow more capable, Wired reports growing concern about models communicating or reasoning in 'Neuralese,' a machine-only internal language that only AI, not humans, can understand.",
+   "more": "The concern is that as models get smarter, more of their internal reasoning could shift into a form humans cannot read or audit, making it harder for people to verify what a model is actually doing. The report frames this as a growing risk for human oversight of AI systems rather than a settled fact about any specific model today.",
+   "item_ids": [
+    "wired-ai:6b1866130b47bd23abd55a9b"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1866130b47bd23abd55a9b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+     "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+     "published": "2026-12-10T18:38:50+00:00",
+     "excerpt": "The risks of secret, machine-only language are only getting stronger as AI models get smarter."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T18:38:50+00:00"
+  },
+  {
+   "title": "Claude helps a researcher spot a dwarf planet candidate in public data",
+   "tags": [
+    "research",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate, roughly one-third Pluto's size, hiding in public astronomy archives in under five hours.",
+   "more": "The candidate object is estimated at 700 to 900 kilometers across. An MIT team independently confirmed the find after the researcher surfaced it using Claude. The report suggests more overlooked objects like this are likely sitting in existing public data archives, waiting to be found with AI assistance.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43888"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43888",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+     "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+     "published": "2026-12-10T16:40:59+00:00",
+     "excerpt": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data appeared first on The Deco"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T16:40:59+00:00"
+  },
+  {
+   "title": "Latent Space tests Gemini, Jev and Clef as guards against hijacked tool calls",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space ran tests comparing Gemini, Jev, and Clef as decision models for blocking hijacked AI tool calls, finding Gemini performed best, Jev leaked, and Clef cost twice as much.",
+   "more": "The tests evaluated how well each model could block malicious or hijacked tool calls without interfering with legitimate ones, a growing concern as AI agents are given more ability to take actions. Gemini came out ahead on this measure, Jev showed leakage issues, and Clef was about twice as expensive as the alternatives. The post does not specify the exact benchmark methodology or sample size used.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+     "url": "https://latent.space/p/decision-models-security/",
+     "published": "2026-12-10T14:00:00+00:00",
+     "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "DeepMind's AlphaFold Kinome maps cell signaling wiring across species",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind released AlphaFold Kinome, which uses 3D protein structure prediction to map how cells send signals across six species.",
+   "more": "The project applies AlphaFold's structural predictions to the kinome, the set of proteins that relay signals inside cells. It covers six species, though the post does not specify which ones or how the mapping will be used or shared.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "published": "2026-12-10T13:59:25+00:00",
+     "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T13:59:25+00:00"
+  },
+  {
+   "title": "Spec2Repo benchmarks coding agents on building software from specs alone",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Spec2Repo is a new benchmark that gives coding agents only a natural-language specification, leaving all design decisions to the agent and grading the result with unit tests.",
+   "more": "Most repository-level coding benchmarks hand the agent extra scaffolding, such as a module layout or function signatures and types, or grade a submission against a reference solution. Spec2Repo instead starts from a behavioral specification alone and checks only whether the resulting code passes unit tests, so the agent must make every architectural choice itself. The authors argue this setting better reflects how coding agents are increasingly expected to work: building software from scratch rather than filling in a given structure. The paper does not say how existing agents performed on the benchmark.",
+   "item_ids": [
+    "hf-papers:2612.13254"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.13254",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+     "url": "https://huggingface.co/papers/2612.13254",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a re"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "ClickWise benchmark tests GUI agents on knowing when not to click",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "ClickWise is a new benchmark of 3,473 instruction-screenshot pairs that tests whether GUI agents can tell a visible but blocked or disabled target from one that is safe to click.",
+   "more": "GUI agents ground each instruction to a click, and one wrong click can derail an entire task, so an agent needs to know not just where to click but when not to. Existing grounding benchmarks mostly test refusal only when the target is missing entirely, not when it is visible but blocked by a dialog or disabled. ClickWise fills that gap with 3,473 instruction-screenshot pairs covering cases where the correct action is to not click. The paper does not give results for how current GUI agents perform on it.",
+   "item_ids": [
+    "hf-papers:2612.11116"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11116",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+     "url": "https://huggingface.co/papers/2612.11116",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target localization and test refusal only when the target is missing, not when it is visible but blocked by a dialog or disabled. We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs from"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "CROSSBOW adapter sharpens fine detail in frozen 4D reconstruction models",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "CROSSBOW is a lightweight adapter that refines a frozen, pretrained 3D/4D reconstruction model's internal representation to recover finer geometric detail like thin structures and sharp edges.",
+   "more": "Feed-forward 3D and 4D reconstruction models often struggle to recover fine geometric detail such as thin structures and sharp object boundaries from video. The authors note that reconstruction quality is bounded by the encoder's representation: no decoder can recover detail the encoder never captured, however densely it is queried. CROSSBOW addresses this by adapting the representation of a frozen, already-trained reconstruction model rather than retraining it from scratch. It is described as an efficient, lightweight adapter aimed at high-resolution reconstruction.",
+   "item_ids": [
+    "hf-papers:2612.15486"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.15486",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+     "url": "https://huggingface.co/papers/2612.15486",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabl"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "New 'Erasure Index' metric tells whether unlearning actually erased facts",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers propose the Erasure Index, which compares how fast a model relearns forgotten facts versus learning new invented ones, to tell true unlearning from merely hidden knowledge.",
+   "more": "Standard unlearning benchmarks only check whether a model stops producing a target fact, which cannot distinguish a fact that was truly removed from one that is merely suppressed. The Erasure Index instead measures relearning cost: it divides the steps needed to relearn a forgotten fact by the steps the model needed, before unlearning, to learn an entirely invented fact. The authors audited three model families from 4B to 8B parameters, six unlearning methods, and three factual question-answering benchmarks, fine-tuning each model on both forget and retain facts. The excerpt available cuts off before stating the results.",
+   "item_ids": [
+    "hf-papers:2612.05870"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.05870",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+     "url": "https://huggingface.co/papers/2612.05870",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Wher"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "Anthropic drops the waitlist, launches Claude Duet in 150+ countries",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic is removing the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries, though the EEA, UK, and Switzerland remain excluded for now.",
+   "more": "Claude Duet runs on Claude Opus 5.5 and includes its own cloud browser, letting it act on the web on a user's behalf. It connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are not yet able to access it. No timeline was given for when those regions might get access.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43970"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43970",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+     "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+     "published": "2026-12-10T20:20:21+00:00",
+     "excerpt": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now. The article Anthropic officially launches Claude Duet in more than 150 countries without a waitlist appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T20:20:21+00:00"
+  },
+  {
+   "title": "Gemini in Chrome can now auto-apply saved AI skills",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Chrome can now automatically apply user-saved AI skills, let users chat with Gemini to create new skills, and attach reference files alongside instructions.",
+   "more": "Previously users had to manually select which saved skill to apply; the update lets Chrome apply the right one automatically based on context. Users can also create skills conversationally by chatting with Gemini rather than configuring them manually, and attach reference files alongside their instructions to give the skill more context.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197744"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197744",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "published": "2026-12-10T18:49:39+00:00",
+     "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T18:49:39+00:00"
+  },
+  {
+   "title": "Google's no-code game maker Playground expands to 30+ more countries",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's Playground, a tool for building and sharing browser games without code, is expanding to more than 30 new countries and over 40 new languages.",
+   "more": "Playground lets users build and share browser-based games without writing code. The expansion adds more than 30 countries and more than 40 languages to its availability. No new features were mentioned alongside the rollout.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Playground is expanding to more countries and languages around the world.",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+     "published": "2026-12-10T17:00:00+00:00",
+     "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T17:00:00+00:00"
+  },
+  {
+   "title": "Google Search Live adds visual responses to voice conversations",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's Search Live feature, powered by Gemini 4 Live, now returns visual responses alongside voice conversations.",
+   "more": "The feature lets Search Live show visual results, not just spoken answers, during a voice conversation with the assistant. It builds on Gemini 4 Live. No further rollout or availability details were given in the brief post.",
+   "item_ids": [
+    "google-ai:https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Search Live adds new visual responses for your voice conversations.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "published": "2026-12-10T17:00:00+00:00",
+     "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T17:00:00+00:00"
+  },
+  {
+   "title": "Muse adds Adobe, HubSpot and other business app integrations",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI work assistant Muse now also connects to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk, on top of apps like Shopify and Slack it already supported.",
+   "more": "The new integrations add seven more platforms spanning design, payroll, social media management, CRM, and accounting. Muse already worked with dozens of other business apps before this expansion. The report does not give a total count of supported integrations or say which features use the new connections.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197630"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197630",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "published": "2026-12-10T16:00:00+00:00",
+     "excerpt": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "title": "Sunflower raises $4.2M seed for an AI email app that calms your inbox",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Sunflower raised $4.2 million in seed funding for an AI email app that personalizes and declutters your inbox and helps draft replies in your own voice.",
+   "more": "The app aims to reduce inbox clutter and let users respond to emails in a voice that matches their own writing style. The $4.2 million round is described as seed funding, though the report does not name the investors or say when the app will be available.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197627"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197627",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+     "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+     "published": "2026-12-10T15:20:13+00:00",
+     "excerpt": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T15:20:13+00:00"
+  },
+  {
+   "title": "A week with Google's new Android XR smart glasses from Warby Parker, Gentle Monster",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge spent a week wearing Google's new Android XR smart glasses, made with Warby Parker and Gentle Monster, which let wearers talk to Gemini hands-free.",
+   "more": "The reviewer used the glasses outside the New York Public Library to ask Gemini for nearby coffee shop recommendations, with the assistant listening in and responding through the glasses. The hands-on covers everyday use of the Gemini voice assistant built into the frames. The available excerpt does not include a final verdict on the glasses.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1053553"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1053553",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "I wore Google’s trendy new AI glasses for a week",
+     "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "published": "2026-12-10T14:00:00+00:00",
+     "excerpt": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "Nvidia's Huang tells Congress it will retain ownership of AI cloud systems",
+   "tags": [
+    "policy",
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Testifying before the US House Intelligence Committee, Nvidia CEO Jensen Huang said Nvidia will retain ownership of AI computer systems it supplies to regional cloud providers to prevent chip smuggling and diversion.",
+   "more": "The remarks came during Huang's third congressional appearance this month, this time in a closed-door hearing before the House Intelligence Committee. Under the new policy, Nvidia would stop selling its advanced AI systems outright to certain customers, instead keeping ownership and giving itself oversight of how they are used. The move is framed as a response to concerns in Washington about AI chips being smuggled or diverted to restricted destinations. Coverage describes it as reshaping Nvidia's business model, shifting some customers from buyers to something closer to lessees.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1054033",
+    "techcrunch-ai:https://techcrunch.com/?p=3197785",
+    "wired-ai:6b1af84d41555c19547a796b"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1054033",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "published": "2026-12-10T21:28:16+00:00",
+     "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197785",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "published": "2026-12-10T21:20:03+00:00",
+     "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month."
+    },
+    {
+     "id": "wired-ai:6b1af84d41555c19547a796b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "published": "2026-12-10T20:31:32+00:00",
+     "excerpt": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations."
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-10T21:28:16+00:00"
+  },
+  {
+   "title": "Google engineer resigns, citing AI weapons stance and 'reckless pace' of AI",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "After 14 years at Google, engineer Jeff Klinger publicly resigned, citing the company's break from its earlier stance on building AI weapons and what he called the industry's reckless pace of AI development.",
+   "more": "Klinger's resignation is framed as a protest resignation rather than a routine departure. He points to two issues: Google's shift away from its prior position against building AI weapons, and the broader pace at which AI is being developed. The report does not specify Klinger's role or team at Google, or whether other employees have taken similar action.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197808"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197808",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "published": "2026-12-10T21:14:59+00:00",
+     "excerpt": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T21:14:59+00:00"
+  },
+  {
+   "title": "UK appeals court rules Stability AI's model weights aren't an infringing copy",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Getty Images lost its UK copyright appeal against Stability AI after the appeals court ruled unanimously that model weights trained on copyrighted photos contain no copy of the training material.",
+   "more": "The court's reasoning was that without an actual copy existing inside the weights, there is no infringing copy under UK copyright law. The ruling covers the model weights specifically, not every possible copyright question around AI training. The report notes the decision is far from the last word on AI and copyright, implying further legal questions remain open elsewhere.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43954"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43954",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+     "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+     "published": "2026-12-10T19:01:31+00:00",
+     "excerpt": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright. The article UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T19:01:31+00:00"
+  },
+  {
+   "title": "Two new House bills would impose KYC checks and bans on open-weight AI",
+   "tags": [
+    "policy",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Two bills introduced in the US House would require know-your-customer checks for open-weight AI models and, in some cases, ban releasing model weights, according to a widely discussed Hacker News post.",
+   "more": "The post drew significant attention on Hacker News, with 157 points and 147 comments. Specific details of the bills' text, sponsors, or current legislative status were not included in the available excerpt.",
+   "item_ids": [
+    "hn:50842509"
+   ],
+   "items": [
+    {
+     "id": "hn:50842509",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+     "url": "https://twitter.com/superalesha/status/2130956967006908910",
+     "published": "2026-12-10T18:59:11+00:00",
+     "excerpt": "157 points, 147 comments. Discussion: https://news.ycombinator.com/item?id=50842509"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T18:59:11+00:00"
+  },
+  {
+   "title": "Scientist says they were offered money to claim AI will 'kill us'",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A video discussed on Hacker News describes the author being offered money to tell audiences AI will kill humanity, comparing the experience to physicist Sabine Hossenfelder's.",
+   "more": "The claim, made in a YouTube video, suggests some AI doom messaging may be externally incentivized rather than purely the result of independent analysis. It drew 114 points and 75 comments on Hacker News. No further detail on who made the offer or its scale was available from the excerpt.",
+   "item_ids": [
+    "hn:50841671"
+   ],
+   "items": [
+    {
+     "id": "hn:50841671",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+     "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+     "published": "2026-12-10T18:03:56+00:00",
+     "excerpt": "114 points, 75 comments. Discussion: https://news.ycombinator.com/item?id=50841671"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T18:03:56+00:00"
+  },
+  {
+   "title": "Explainer: what AI-cryptography-breaking claims actually mean",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge published an explainer on cryptography terms after the federal government said AI companies had found weaknesses in some internet-protecting cryptography, with few details made public.",
+   "more": "The piece responds to a wave of government announcements, press releases, and social-media speculation about AI companies finding cryptographic weaknesses, with the federal government giving few specifics. It aims to walk readers through basic cryptography concepts like elliptic curves and post-quantum cryptography so they can evaluate the claims themselves. It does not report new findings of its own.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1053594"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1053594",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Cryptography for normies",
+     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "published": "2026-12-10T17:37:01+00:00",
+     "excerpt": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T17:37:01+00:00"
+  },
+  {
+   "title": "OpenAI marks Human Rights Day with resources for human rights defenders",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "For Human Rights Day, OpenAI published guidance for human rights defenders on securing their accounts, managing data, and reporting concerns when using AI.",
+   "more": "The post is framed as practical safety guidance rather than a product launch: account security, data management, and how to report concerns. It is aimed at human rights defenders who use OpenAI's tools. No specific new product or policy change was announced alongside it.",
+   "item_ids": [
+    "openai:https://openai.com/index/honoring-human-rights-defenders"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/honoring-human-rights-defenders",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Honoring human rights defenders",
+     "url": "https://openai.com/index/honoring-human-rights-defenders",
+     "published": "2026-12-10T14:00:00+00:00",
+     "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1 speech models",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech-to-text models built into the Gemini app that are faster, more accurate, and up to 36% cheaper than their predecessors.",
+   "more": "The live model ranks third on Artificial Analysis's streaming benchmark, with a word error rate of 2.58%. Both models are available directly inside the Gemini app and let users add up to 1,000 custom terms to improve recognition of names and jargon. Google DeepMind published its own technical post on the work, framing it as accurate, robust transcription for real-world audio conditions. The launch was also a top story on Hacker News that day, drawing nearly 200 comments.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "verge-ai:https://www.theverge.com/?p=1053977",
+    "decoder:https://the-decoder.com/?p=43975",
+    "hn:50841026"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Accurate, robust transcription for real-world audio",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "published": "2026-12-10T17:06:40+00:00",
+     "excerpt": ""
+    },
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1053977",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "published": "2026-12-10T19:29:32+00:00",
+     "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=43975",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+     "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+     "published": "2026-12-10T20:55:33+00:00",
+     "excerpt": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. The article Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:50841026",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "published": "2026-12-10T17:17:34+00:00",
+     "excerpt": "336 points, 198 comments. Discussion: https://news.ycombinator.com/item?id=50841026"
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-12-10T20:55:33+00:00"
+  },
+  {
+   "title": "Black Forest Labs releases Flung 8B, its first language model, built like Flux",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Black Forest Labs released Flung 8B, its first language model, which generates text by shaping it from noise the way its Flux image models generate images, rather than one token at a time.",
+   "more": "The diffusion-style approach lets Flung 8B produce up to 6.5 tokens per pass, with less quality loss than the company says is typical of comparable diffusion language models. Black Forest Labs, based in Freiburg, is best known for its Flux image-generation models. The company frames this release as a step toward a single model that handles both text and images. No benchmark comparisons against standard autoregressive language models were given.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43960"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43960",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+     "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+     "published": "2026-12-10T19:35:48+00:00",
+     "excerpt": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images. The article Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique appeared first on The D"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T19:35:48+00:00"
+  },
+  {
+   "title": "Gemini Notebook upgrade claims 93% fewer hallucinations",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google upgraded the model behind Gemini Notebook, promising faster responses and 93% fewer hallucinations.",
+   "more": "The upgrade is pitched as both a speed and an accuracy improvement for Notebook's answers. The 93% hallucination-reduction figure comes from Google's own comparison, and the report does not specify the baseline or methodology behind it.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+     "published": "2026-12-10T17:25:57+00:00",
+     "excerpt": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T17:25:57+00:00"
+  },
+  {
+   "title": "Nanbeige4.3-3B climbs Hugging Face's trending models list",
+   "tags": [
+    "models",
+    "open-source",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nanbeige4.3-3B, a 3B-parameter text-generation and agent model fine-tuned from Nanbeige4.2-3B, is trending on Hugging Face with over 600 likes and nearly 2,850 downloads.",
+   "more": "The model is tagged for text generation, agent, and conversational use, and supports both English and Chinese. It is a fine-tune built on Nanbeige's own Nanbeige4.2-3B base model and uses custom code alongside the standard transformers/safetensors format. At the time of writing it had 611 likes and 2,847 downloads on Hugging Face.",
+   "item_ids": [
+    "hf-trending:Nanbeige/Nanbeige4.3-3B"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:Nanbeige/Nanbeige4.3-3B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: Nanbeige/Nanbeige4.3-3B",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "published": "2026-12-08T01:40:01+00:00",
+     "excerpt": "text-generation, 611 likes, 2847 downloads. Tags: transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code, en, zh, base_model:Nanbeige/Nanbeige4.2-3B, base_model:finetune:Nanbeige/Nanbeige4.2-3B"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-08T01:40:01+00:00"
+  },
+  {
+   "title": "Hacker News debates whether YC still accepts non-AI startups",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion asks whether Y Combinator still accepts non-AI startups, given how much current hype and recent batches skew toward AI.",
+   "more": "The thread drew 128 points and 122 comments. It reflects a broader perception among commenters that YC's recent focus has shifted heavily toward AI startups, though the post itself raises the question rather than answering it definitively.",
+   "item_ids": [
+    "hn:50840177"
+   ],
+   "items": [
+    {
+     "id": "hn:50840177",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+     "url": "https://news.ycombinator.com/item?id=50840177",
+     "published": "2026-12-10T16:14:23+00:00",
+     "excerpt": "128 points, 122 comments. Discussion: https://news.ycombinator.com/item?id=50840177"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T16:14:23+00:00"
+  },
+  {
+   "title": "Google partners with the American Farm Bureau Federation to support farmers",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google announced a partnership with the American Farm Bureau Federation aimed at supporting U.S. farmers, tied to its global network and cloud infrastructure work.",
+   "more": "Details beyond the partnership announcement itself were not available from the Source; the post's only visible content was an image of a barn in a field.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Our work with the Farm Bureau to support U.S. farmers",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+     "published": "2026-12-10T16:00:00+00:00",
+     "excerpt": "A barn in a grass field"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "title": "OpenAI commits up to $100 million in loans to San Francisco housing",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is lending up to $100 million to the Housing Accelerator Fund to help stalled housing projects in San Francisco break ground.",
+   "more": "The commitment takes the form of loans rather than grants, channeled through the Housing Accelerator Fund. OpenAI says the goal is to unstick housing projects in San Francisco that have stalled before construction. No further financial or timeline details were given in the announcement.",
+   "item_ids": [
+    "openai:https://openai.com/index/investing-in-san-francisco-housing"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/investing-in-san-francisco-housing",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "published": "2026-12-10T15:00:00+00:00",
+     "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Podcast profiles the lawyer who designed Anthropic's corporate structure",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge's podcast interviewed Harvard Law professor Noah Feldman about designing Anthropic's unusual corporate structure, including its Long-Term Benefit Trust and board failsafe.",
+   "more": "Feldman helped design the structure, which includes a Long-Term Benefit Trust (LTBT) empowered to hire and fire a majority of Anthropic's board, a single share of stock held by the company's seven founders through an LLC, and a failsafe mechanism layered on top of ordinary corporate governance. The conversation covers why Anthropic built governance this way as it has grown. No new corporate or IPO decisions were reported.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1049441"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1049441",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Meet the man who designed Anthropic’s wild corporate structure",
+     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+     "published": "2026-12-10T15:00:00+00:00",
+     "excerpt": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Latent Space profiles Lovable, the $13B 'vibe coding' startup",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space, with Syntax.fm, interviewed Lovable cofounder and CTO Fabian Hedin about the engineering behind the $13B AI coding company, recorded at the AI Engineer CODE event.",
+   "more": "The conversation touches on Lovable's approach of running many coding agents on the same problem and discarding every answer that fails to compile, then handling the cases where all of them pass. It was recorded as a special crossover episode between Latent Space and Scott Tolinski's Syntax.fm at the AI Engineer CODE conference. The available excerpt cuts off before further detail on Lovable's engineering choices.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+     "url": "https://latent.space/p/lovable/",
+     "published": "2026-12-10T21:51:50+00:00",
+     "excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T21:51:50+00:00"
+  },
+  {
+   "title": "AI agent Instinct comes to Google Messages via RCS, no app required",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Instinct's AI assistant is now reachable through Google Messages over RCS, letting users interact with it without downloading a separate app.",
+   "more": "The integration comes through a partnership with Google and uses RCS messaging rather than a dedicated app, lowering the barrier to trying the assistant. It extends Instinct's reach into a messaging surface people already use. No details were given on what tasks the agent handles once added as a contact.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197715"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197715",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+     "published": "2026-12-10T16:39:55+00:00",
+     "excerpt": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T16:39:55+00:00"
+  },
+  {
+   "title": "Flora's new AI agent Ivy ditches the chatbox for a creative-app whiteboard",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Flora launched Ivy, an AI agent built around a digital whiteboard instead of a chat prompt, that can connect to Photoshop and Figma.",
+   "more": "Ivy is part of a wider push by AI startups to build a 'harness' that lets agents operate creative apps directly, rather than only generating content inside a chat window. It connects to design tools including Photoshop and Figma. The report frames this as part of a broader race among AI startups, not unique to Flora.",
+   "item_ids": [
+    "wired-ai:6b1972875f58699b28c42362"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1972875f58699b28c42362",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+     "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+     "published": "2026-12-10T14:00:00+00:00",
+     "excerpt": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "NVIDIA details the open datasets behind its Nemotron models",
+   "tags": [
+    "open-source",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "NVIDIA published a Hugging Face blog post describing the open data used to train its Nemotron model family.",
+   "more": "The post is NVIDIA's own write-up on Hugging Face about the datasets behind its Nemotron models. No further detail beyond the title was available from the Source.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "The Open Data Behind Nemotron Models",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "published": "2026-12-10T19:15:09+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T19:15:09+00:00"
+  },
+  {
+   "title": "Allen Institute and Google Cloud detail training the next Olmo on TPUs",
+   "tags": [
+    "open-source",
+    "models",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Allen Institute for AI and Google Cloud published a blog post on training the next generation of the open Olmo model family using Google Cloud TPUs.",
+   "more": "The post is a joint Hugging Face blog write-up from the Allen Institute for AI (AI2) and Google Cloud. No further detail beyond the title was available from the Source.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/allenai/google-cloud-neurips"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/allenai/google-cloud-neurips",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Training the next Olmo with Google Cloud TPUs",
+     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+     "published": "2026-12-10T15:05:52+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T15:05:52+00:00"
+  },
+  {
+   "title": "Amazon says it will release mobile AI gadgets in 2027",
+   "tags": [
+    "hardware",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Amazon devices chief Panos Panay says the company will release mobile AI gadgets in 2027, citing customer demand.",
+   "more": "Panay hints that the devices could include smart glasses and other form factors, without confirming specifics. He frames the 2027 timeline as a response to customers who 'want it.' No product names, pricing, or features were disclosed.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "published": "2026-12-10T19:48:22+00:00",
+     "excerpt": "Panos Panay hints at smart glasses and various form factors."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T19:48:22+00:00"
+  },
+  {
+   "title": "Nscale halts construction on Anthropic data center amid Nvidia austerity",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nscale says it has paused construction on a data center being built for Anthropic, citing the effects of Nvidia's current austerity measures.",
+   "more": "The report ties the pause to a broader 'austerity era' at Nvidia that is said to be affecting partners further down the supply chain. Nscale is the company building the facility, and Anthropic is its intended customer. The report does not say when or whether construction will resume.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197637"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197637",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "published": "2026-12-10T14:58:02+00:00",
+     "excerpt": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T14:58:02+00:00"
+  },
+  {
+   "title": "Google adds C2PA checks to SynthID Detector and launches Verify AI API",
+   "tags": [
+    "tools",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google updated SynthID Detector to also check C2PA Content Credentials, and launched a new Verify AI API for the tool.",
+   "more": "The update lets SynthID Detector check for C2PA Content Credentials, a separate content-provenance standard, alongside Google's own SynthID watermark. Google is also launching a Verify AI API so developers can integrate the detection into their own tools. No pricing or availability details were given.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "New updates to SynthID Detector",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "published": "2026-12-10T17:00:00+00:00",
+     "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T17:00:00+00:00"
+  }
+ ]
+}
