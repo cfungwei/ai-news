@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-11",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "4K4World renders 4K 3D Gaussian scenes in about 2 seconds",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents 4K4World, a feed-forward 3D Gaussian Splatting framework that reconstructs a 4K-resolution novel-view scene from fewer than 10 forward-facing 4K images in about 2 seconds, addressing the memory and compute cost of scaling splatting to high resolution.",
+   "more": "Feed-forward 3D Gaussian Splatting enables fast novel-view synthesis, but scaling it to high resolutions like 2K or 4K has remained costly in memory and computation, the authors note. 4K4World reconstructs a 3D Gaussian scene for 4K novel-view rendering from fewer than 10 forward-facing 4K images in roughly 2 seconds. It first fuses multi-view observations into a sparse, non-uniform frustum voxel grid that reduces cross-view redundancy, allocating finer cells near the camera and coarser cells farther away. The excerpt cuts off before detailing the rest of the pipeline or any benchmark comparisons.",
+   "item_ids": [
+    "hf-papers:2612.01299"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.01299",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+     "url": "https://huggingface.co/papers/2612.01299",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Feed-forward 3D Gaussian Splatting enables fast novel view synthesis, but scaling to a high resolution, like 4K or 2K, remains costly in memory and computation. We present 4K4World, a framework that reconstructs a 3D Gaussian scene for 4K novel-view rendering from fewer than 10 forward-facing 4K images in approximately 2 seconds. We first fuse multi-view observations in a sparse, non-uniform frustum voxel grid, reducing cross-view redundancy while allocating finer cells nearby and coarser cells "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Researchers present DiFF3R for distractor-free 3D scene reconstruction",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents DiFF3R, a feed-forward 3D reconstruction method that fills in scene content hidden by transient objects instead of just filtering them out, addressing a gap in existing distractor-removal approaches.",
+   "more": "Distractor-free 3D reconstruction tries to recover static scenes from casually captured photos, where moving people or objects occlude parts of the background. Prior methods either treat distractors as outliers during per-scene optimization, which needs dense image captures, or flag them as low-confidence regions in feed-forward 3D foundation models. Either way, they only remove the distractor without recovering what it was blocking, leaving holes in the final reconstruction. DiFF3R instead uses cross-view feature completion to fill those occluded regions using information from other viewpoints. The available excerpt is cut off before describing benchmark results or release details.",
+   "item_ids": [
+    "hf-papers:2612.15485"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.15485",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+     "url": "https://huggingface.co/papers/2612.15485",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "RefMem refreshes transformer memory for cheaper long-context training",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes Refreshable Memory (RefMem), a transformer memory scheme that re-assesses each key-value pair against the latest query instead of letting memory grow linearly with context or evicting tokens blindly, aiming to cut training and inference costs at long context.",
+   "more": "Transformer memory today is passively retained: key-value pairs accumulate linearly with context length, dominating peak memory and latency in both training and inference, the authors write. They contrast this with human and chip memory, which persists only when actively refreshed. Existing long-context methods either re-assess the entire memory at every step, which does not scale, or evict tokens without regard to whether they will be needed later. RefMem instead re-assesses every key-value pair against the latest query, per layer and per attention head, each time it is accessed. The excerpt is cut off before describing the resulting memory size or measured speedups.",
+   "item_ids": [
+    "hf-papers:2612.10052"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.10052",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+     "url": "https://huggingface.co/papers/2612.10052",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which does not scale, or evict tokens regardless of future information. We propose Refreshable Memory (RefMem): every key-value pair is re-assessed against the latest query, per layer and head, each time it "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "New multi-LoRA training method skips cross-GPU synchronization",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper argues multi-LoRA fine-tuning systems can skip cross-GPU synchronization entirely, since the shared backbone stays frozen and tenant adapters are independent, letting each GPU run batches on its own instead of stalling on pipeline bubbles or layer barriers.",
+   "more": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over one shared model, but the authors say existing multi-GPU systems stall on online workloads. Pipeline parallelism leaves bubbles from the heavy vocabulary projection on its final stage and from varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. The authors observe that because the shared backbone stays frozen and tenant adapters are independent, each GPU can in principle run its batches without synchronizing with peers. The excerpt cuts off before naming the proposed system or giving measured throughput gains.",
+   "item_ids": [
+    "hf-papers:2612.15016"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.15016",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+     "url": "https://huggingface.co/papers/2612.15016",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We presen"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "Wired: Nvidia scandal is derailing US-China chip control debate",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired analysis argues that the controversy around Nvidia is crowding out substantive debate over why the US restricts advanced AI chip exports to China, even as Washington remains focused on chip-smuggling outrage.",
+   "more": "Washington is currently outraged that advanced AI chips are being smuggled into China, Wired reports. But the piece argues that far less public debate is happening about why keeping those chips out of China matters in the first place. The analysis frames the attention paid to the Nvidia controversy as crowding out the more substantive policy questions behind US chip export controls. The excerpt does not specify what those underlying questions are or what prompted the piece now.",
+   "item_ids": [
+    "wired-ai:6b19f250149c1049d70dbfaa"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b19f250149c1049d70dbfaa",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+     "published": "2026-12-11T00:00:13+00:00",
+     "excerpt": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:13+00:00"
+  },
+  {
+   "title": "Jensen Huang's classified testimony angers House Intel Committee",
+   "tags": [
+    "policy",
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia CEO Jensen Huang's closed-door classified testimony to Congress angered members of the House Intelligence Committee. Republican Pat Fallon said the testimony left him feeling sick, though the specific content of the testimony remains undisclosed.",
+   "more": "Nvidia CEO Jensen Huang gave classified, closed-door testimony to the House Intelligence Committee, according to Wired. Republican Representative Pat Fallon said afterward, \"There are days in this job where you get sick to your stomach,\" signaling strong dissatisfaction among committee members. The report does not disclose the specific content of the testimony or the exact matter that prompted it. It arrives amid wider scrutiny in Washington of advanced AI chips being smuggled into China.",
+   "item_ids": [
+    "wired-ai:6b1ada2149ca2e53a8fe5e17"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1ada2149ca2e53a8fe5e17",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+     "published": "2026-12-10T23:21:20+00:00",
+     "excerpt": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T23:21:20+00:00"
+  },
+  {
+   "title": "Anthropic publishes updates to its risk report",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic posted an update to its risk report on its news page. The announcement's own text does not describe what changed, so the specific updates are not yet known from this alone.",
+   "more": "Anthropic published a news post titled \"Risk report updates\" on its site. Beyond the title and link, no further detail about what changed in the report, or why, was included with the announcement as published.",
+   "item_ids": [
+    "anthropic:https://www.anthropic.com/news/risk-report-updates"
+   ],
+   "items": [
+    {
+     "id": "anthropic:https://www.anthropic.com/news/risk-report-updates",
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Risk report updates",
+     "url": "https://www.anthropic.com/news/risk-report-updates",
+     "published": null,
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": ""
+  },
+  {
+   "title": "New Action Decision Models improve computer-use agent accuracy",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce Action Decision Models (ADMs) that learn which actions actually advance a computer-use task, rather than just choosing plausible ones. Across three web benchmarks, ADM-based decisions raise mean task success by over 5%.",
+   "more": "Picking a plausible action does not guarantee progress toward completing a computer-use task, the authors argue. ADMs learn action preferences that can be reused both for test-time scaling and for improving the underlying actor policy. A teacher model uses privileged lookahead to compare short continuations of competing actions, while a student model learns the same preferences from only the current observation and interaction history. Tested across three web benchmarks, ADM-based decisions improved mean task success by more than 5%. The excerpt cuts off before describing the compute budget used to achieve that gain.",
+   "item_ids": [
+    "hf-papers:2612.11711"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11711",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Action Decision Models for Computer Use",
+     "url": "https://huggingface.co/papers/2612.11711",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over 5% with local b"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "sqlite-utils 4.3 adds CLI commands for database migrations",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison released sqlite-utils 4.3, adding CLI commands to create and update migration files that record schema changes like table creation and column additions for later replay on other database copies.",
+   "more": "Simon Willison released sqlite-utils version 4.3, extending the database-migrations feature he added to the tool in version 4 back in July. The new release lets users create and modify tables from the command line while recording those changes into a migrations.py file, which can then be applied to other copies of the same database. An example shown uses \"sqlite-utils create-table\" and \"sqlite-utils add-column\" with a \"--record\"/\"-R\" flag to capture the change instead of applying it immediately. Willison also published an Advent-calendar video (Day 10) walking through how to use the CLI tool to create and modify tables this way.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "simonw:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "sqlite-utils 4.3",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+     "published": "2026-12-10T23:17:18+00:00",
+     "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change t"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+     "published": "2026-12-10T23:29:13+00:00",
+     "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-mig"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T23:29:13+00:00"
+  },
+  {
+   "title": "Nvidia stock erases all gains from Jensen Huang's November rally",
+   "tags": [
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia's stock has given back nearly all the gains triggered by CEO Jensen Huang's high-profile Nov. 23 moment, erasing what TechCrunch called the \"Huang bump\" less than three weeks later.",
+   "more": "Jensen Huang received what TechCrunch described as a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that accompanied that moment. The excerpt does not specify what caused the November 23 rally or what is driving the subsequent pullback.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197894"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197894",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia’s stock gives back its Huang bump entirely",
+     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+     "published": "2026-12-11T00:55:42+00:00",
+     "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:55:42+00:00"
+  },
+  {
+   "title": "SpatialRT claims 200x speedup for embodied-AI simulation",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents SpatialRT, a pure-CUDA rendering engine for embodied-AI simulators that the authors say delivers over 200x acceleration for photorealistic training, addressing a bottleneck where cameras had collapsed single-GPU simulation to about 1,000 worlds.",
+   "more": "Training generalist embodied agents needs massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight within one simulated physical world, the authors note. Existing simulators tie physics to heavy graphics pipelines, so turning on photorealistic cameras collapses single-GPU concurrency to roughly 1,000 worlds and stalls training on headless compute clusters. SpatialRT is a standalone, pure-CUDA rendering engine built to decouple rendering from that physics bottleneck. The paper's title claims over 200x acceleration versus existing approaches, though the excerpt is cut off before describing exactly how rendering and physics are decoupled.",
+   "item_ids": [
+    "hf-papers:2612.14607"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.14607",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+     "url": "https://huggingface.co/papers/2612.14607",
+     "published": "2026-12-10T00:00:00+00:00",
+     "excerpt": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T00:00:00+00:00"
+  }
+ ]
+}
