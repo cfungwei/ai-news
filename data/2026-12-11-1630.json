@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-11",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Researchers define and study 'latent knowledge' in large foundation models",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper defines 'latent knowledge' as information a foundation model learns but doesn't reliably express or use, as when rephrasing a question disrupts recall. It traces how this knowledge forms and relates to other kinds of model knowledge.",
+   "more": "The paper's examples include rephrased questions that disrupt a model's factual recall, and visual questions a model can answer correctly without actually using the image provided. The researchers define latent knowledge as information and regularities a model has learned but whose expression or use is limited under certain tasks or access conditions. They trace how this knowledge forms and how it is organized inside a model, relating it to existing concepts of parametric and implicit knowledge. The excerpt cuts off before detailing their proposed methods or findings for addressing the gap.",
+   "item_ids": [
+    "hf-papers:2612.17246"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.17246",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+     "url": "https://huggingface.co/papers/2612.17246",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to d"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Object Anchor proposes persistent anchors for consistent AI video rendering",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new method called Object Anchor gives each object in generative video rendering a persistent spatial anchor, aiming to keep appearances consistent across views and time as scenes are revisited.",
+   "more": "Generative rendering turns coarse 3D renders into photorealistic video by combining 3D graphics' spatial and motion control with video generation's realism. The paper argues that geometric conditioning alone controls where objects appear but doesn't establish correspondence across views and time, causing object appearances to drift under motion or when a scene is revisited. Object Anchor's fix is to give each object a persistent spatial anchor that provides a shared reference point. The excerpt does not detail how the anchors are implemented or evaluated.",
+   "item_ids": [
+    "hf-papers:2612.14777"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.14777",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+     "url": "https://huggingface.co/papers/2612.14777",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for r"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Survey proposes 'executable programs' as a unifying concept for 3D coding",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A survey paper argues 3D content should be represented as executable programs rather than meshes or Gaussian splats, and proposes a unified formulation for the scattered '3D coding' field.",
+   "more": "The authors note that modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. '3D coding' instead represents spatial and dynamic content as executable programs, turning software into geometry, appearance, and behavior. The paper says the field is growing quickly but remains scattered across communities, with no shared formulation or evaluation standard. It positions itself as placing 3D coding under one unified framework, though the excerpt cuts off before detailing that framework's components.",
+   "item_ids": [
+    "hf-papers:2612.17181"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.17181",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+     "url": "https://huggingface.co/papers/2612.17181",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulatio"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Planopolis generates realistic 3D city scenes from simple layouts",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Planopolis is a framework that builds detailed 3D urban meshes directly from semantic and height maps, aiming to preserve a layout's structure while adding realistic detail and appearance.",
+   "more": "The paper says generating realistic 3D urban scenes from top-down layouts has been hard because existing approaches struggle to add detailed geometry while still faithfully preserving the input layout. It also notes that realistic appearance generation benefits from semantic guidance that isn't usually available for newly generated geometry. Planopolis builds on a pretrained 3D generative model to generate detailed semantic urban meshes directly from semantic and height maps. The excerpt cuts off before describing the full pipeline or evaluation.",
+   "item_ids": [
+    "hf-papers:2612.16851"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.16851",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+     "url": "https://huggingface.co/papers/2612.16851",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propo"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Qwen-SVG uses executable code as a shared representation across modalities",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Qwen-SVG proposes representing vision, language, and audio with executable code as a common format, aiming to bridge the semantic gap between pixels, waveforms, and text.",
+   "more": "The paper notes language has explicit semantics at the level of words and phrases, while images, video, and audio capture appearance, motion, and sound without that structure. Multimodal models typically compress visual and acoustic signals into latent representations and align them with language, but Qwen-SVG instead proposes executable code as a shared representation across modalities. The excerpt breaks off while listing the elements of this code representation, before detailing the model's architecture or results.",
+   "item_ids": [
+    "hf-papers:2612.15631"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.15631",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+     "url": "https://huggingface.co/papers/2612.15631",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its eleme"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "JoyAI-Retail-VL is a multimodal model family built for e-commerce",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "JoyAI-Retail-VL is a family of multimodal models for e-commerce tasks like visual search and shopping assistance, built to balance general capability with the latency and cost limits of real retail deployments.",
+   "more": "The paper frames multimodal large language models as core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. It argues real-world e-commerce needs both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms. Because strict latency and cost constraints make hundred-billion-parameter models impractical at that scale, JoyAI-Retail-VL is designed to balance domain expertise against those smaller-size needs. The excerpt cuts off before giving specific model sizes or benchmark results.",
+   "item_ids": [
+    "hf-papers:2612.16321"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.16321",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+     "url": "https://huggingface.co/papers/2612.16321",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing doma"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Quantized Qwen4-35B-A3B variant trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GGUF-quantized version of Qwen4-35B-A3B from strata-engine is trending on Hugging Face, with over 1.3 million downloads and 854 likes.",
+   "more": "The model, strata-engine/Qwen4-35B-A3B-Strata, is tagged as a GGUF-quantized, mixture-of-experts (moe) variant of Qwen/Qwen4-35B-A3B, also tagged 'mtp'. It is released under the Apache 2.0 license. The listing shows 854 likes and over 1.3 million downloads, driving its trending status, though the excerpt gives no further details on benchmarks or use cases.",
+   "item_ids": [
+    "hf-trending:strata-engine/Qwen4-35B-A3B-Strata"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:strata-engine/Qwen4-35B-A3B-Strata",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: strata-engine/Qwen4-35B-A3B-Strata",
+     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+     "published": "2026-12-04T05:44:10+00:00",
+     "excerpt": "text-generation, 854 likes, 1325352 downloads. Tags: gguf, strata, qwen, qwen4, moe, quantization, mtp, text-generation, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-04T05:44:10+00:00"
+  },
+  {
+   "title": "Trail of Bits finds unpatched critical flaws in orjson JSON library",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Trail of Bits found critical, unpatched vulnerabilities in the orjson Python/C JSON library and could not get the maintainer to release a fix, per Simon Willison's post.",
+   "more": "Simon Willison reports that Trail of Bits discovered critical vulnerabilities in orjson, a Python/C JSON parsing library, but was unable to get the maintainer to release a patched version. He warns that anyone using orjson to handle JSON from untrusted sources, a common use case for the library, should act now. His suggested options are removing orjson entirely or switching to a new fork called meteorjson. He also advises checking whether any other software or libraries in use depend on orjson.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Unpatched critical vulnerabilities in orjson",
+     "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+     "published": "2026-12-11T08:30:19+00:00",
+     "excerpt": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T08:30:19+00:00"
+  },
+  {
+   "title": "AI agent Instinct launches standalone app before WhatsApp ban",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI agent Instinct has launched its own app ahead of being removed from WhatsApp, following other AI agent startups like Twin in moving off the messaging platform.",
+   "more": "According to the report, Instinct is not the only AI agent being pushed off WhatsApp; startups such as Twin face the same removal. In response, Instinct has rolled out its own standalone app rather than relying on WhatsApp as its interface. The excerpt does not specify why WhatsApp is removing these agents or give further detail on Instinct's new app.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197921"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197921",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "published": "2026-12-11T07:41:20+00:00",
+     "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T07:41:20+00:00"
+  },
+  {
+   "title": "PyRUA-Coder 1.0 targets real-time, open-world robot-use agents",
+   "tags": [
+    "robotics",
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "PyRUA-Coder 1.0 is a robot-use agent that aims to balance real-time execution with open-world generalization by representing actions as executable code rather than text.",
+   "more": "The paper frames robot-use agents as needing to reconcile two competing goals: fast, real-time execution and generalization to open-world settings. It argues the need for explicit reasoning is tied to how actions are represented, and that conventional end-effector actions encode only isolated motions. By contrast, the authors use executable code to represent actions, which they say inherently captures spatial relationships, temporal dependencies, and compositional logic. The excerpt is cut off before describing the system's evaluation or results.",
+   "item_ids": [
+    "hf-papers:2612.17172"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.17172",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+     "url": "https://huggingface.co/papers/2612.17172",
+     "published": "2026-12-11T00:00:00+00:00",
+     "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the ex"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Hacker News discussion: 'Is your son an open source AI hacker?'",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission titled 'Is your son an open source AI hacker?' has drawn 312 points and 57 comments; the feed does not capture what the linked article says.",
+   "more": "The item is a Hacker News discussion rather than a lab or company announcement, linking to a page titled 'Is your son an open source AI hacker?' It has gathered 312 points and 57 comments on Hacker News as of this Edition. The fetched excerpt only includes the discussion's point and comment counts, not the linked article's actual content, so this entry cannot say what the piece argues or reports.",
+   "item_ids": [
+    "hn:50848787"
+   ],
+   "items": [
+    {
+     "id": "hn:50848787",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Is your son an open source AI hacker?",
+     "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+     "published": "2026-12-11T05:00:21+00:00",
+     "excerpt": "312 points, 57 comments. Discussion: https://news.ycombinator.com/item?id=50848787"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T05:00:21+00:00"
+  }
+ ]
+}
