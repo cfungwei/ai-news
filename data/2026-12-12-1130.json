@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-12",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Ideogram's Ideogram-4.6-dev-Comfy trends on Hugging Face",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ideogram AI's Ideogram-4.6-dev-Comfy image-to-image model is trending on Hugging Face, with over 600 likes and 116,000 downloads, packaged for use in ComfyUI.",
+   "more": "The model is distributed as a single diffusion-file checkpoint built for ComfyUI workflows, tagged for both image-to-image and image-editing use cases alongside text-to-image generation. It has accumulated 623 likes and over 116,000 downloads on Hugging Face, putting it among the platform's trending releases. The listing uses a license tagged 'other,' and no further technical details are available from the trending listing itself.",
+   "item_ids": [
+    "hf-trending:ideogram-ai/Ideogram-4.6-dev-Comfy"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "published": "2026-12-07T17:02:52+00:00",
+     "excerpt": "image-to-image, 623 likes, 116145 downloads. Tags: diffusion-single-file, comfyui, ideogram, image-to-image, image-editing, text-to-image, license:other, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T17:02:52+00:00"
+  },
+  {
+   "title": "Datasette adds GraphQL support and an AI query-building agent",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison details the datasette-graphql plugin's new GraphQL endpoint for Datasette and its integration with Datasette Agent, which offers AI assistance for building GraphQL queries.",
+   "more": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, letting users run GraphQL queries against data stored in SQLite. Its latest release integrates Datasette Agent, which provides AI assistance for constructing those GraphQL queries. Willison's post includes a video demonstration of the plugin and agent in action. The demo reportedly includes a moment involving GPT-6.3 Astra, though the post does not elaborate further on that model within the excerpt.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+     "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+     "published": "2026-12-11T23:52:35+00:00",
+     "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creativ"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T23:52:35+00:00"
+  },
+  {
+   "title": "Google's SynthID Detector adds C2PA content credential checks",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's SynthID Detector can now flag content carrying C2PA metadata, broadening its ability to identify AI-generated or AI-edited media and show how it was made.",
+   "more": "SynthID is Google's watermarking approach for indicating when an image, video, or other upload was created or edited with AI. The SynthID Detector tool previously relied on SynthID watermarks, but now also checks for C2PA content credentials, a separate provenance standard. According to The Verge, support for C2PA among companies currently remains limited to only a few. The update is meant to help the detector catch more instances of AI-generated or AI-edited media beyond what SynthID watermarks alone would catch.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055315"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055315",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "published": "2026-12-11T23:13:05+00:00",
+     "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T23:13:05+00:00"
+  },
+  {
+   "title": "Latent Space covers the TRACE Act's rules for open-weight downloads",
+   "tags": [
+    "policy",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space roundup covers the TRACE Act, which sets different rules for who uploads AI model weights versus who downloads them.",
+   "more": "The TRACE Act, as described in Latent Space's December 10 roundup, distinguishes between the obligations of the party that uploads open model weights and the party that downloads them. The piece appears as part of Latent Space's regular AI news roundup rather than a standalone announcement. No further specifics on the law's provisions, status, or jurisdiction were included in the available excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+     "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+     "published": "2026-12-12T01:57:00+00:00",
+     "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T01:57:00+00:00"
+  },
+  {
+   "title": "Zoox co-founder's Hyprlabs unveils shape-shifting delivery robot",
+   "tags": [
+    "robotics",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Hyprlabs, founded by Zoox co-founder Tim Kentley-Klay, is building a shape-shifting delivery robot under a business model meant to eliminate delivery fees for customers.",
+   "more": "Hyprlabs was co-founded by Tim Kentley-Klay, who previously co-founded self-driving vehicle company Zoox. The startup's newest project is a delivery robot described as 'shape-shifting,' according to TechCrunch. Hyprlabs says its business model is built around eliminating delivery fees for customers, suggesting a different revenue approach than typical delivery services. Further details on the robot's design or launch timeline were not included in the available coverage.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198032"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198032",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+     "published": "2026-12-12T00:11:21+00:00",
+     "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T00:11:21+00:00"
+  }
+ ]
+}
