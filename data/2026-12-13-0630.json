@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-13",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Google reportedly pauses work with data-labeling startup Mercor",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google may have paused its relationship with data-labeling startup Mercor, a move TechCrunch reports is ostensibly unrelated to separate accusations about Mercor's business dealings in China.",
+   "more": "TechCrunch reported that Google appears to have paused its work with Mercor, a startup that provides data-labeling services used in AI training. The report describes the pause as ostensibly unrelated to separate accusations concerning Mercor's business in China. Details on the scope or duration of the pause, and Google's or Mercor's response, were not disclosed in the report.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198274"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198274",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google may have paused its work with data labeling startup Mercor",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "published": "2026-12-12T20:50:56+00:00",
+     "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T20:50:56+00:00"
+  },
+  {
+   "title": "OpenAI reportedly missed most of its November revenue targets",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is said to have experienced a major revenue slowdown, reportedly missing most of its internal revenue targets for November.",
+   "more": "According to a report, OpenAI missed most of its revenue targets in November. The report does not specify which products or business lines fell short, nor the size of the shortfall. It's unclear what is driving the slowdown or whether it reflects a broader trend across the company's offerings.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198263"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198263",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "published": "2026-12-12T17:27:55+00:00",
+     "excerpt": "OpenAI reportedly missed most of its revenue targets in November."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T17:27:55+00:00"
+  },
+  {
+   "title": "Former OpenAI, Anthropic safety staff push lawmakers to rein in labs",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A group of former OpenAI and Anthropic safety employees is lobbying lawmakers for legislation to slow frontier AI development, arguing competitive pressure inside the labs has undermined safety efforts.",
+   "more": "Several former safety employees of OpenAI and Anthropic are reportedly turning to lawmakers in an effort to regulate their former employers. Their central argument is that competitive pressure among frontier AI labs has eroded internal commitments to safety. The report does not specify which lawmakers or legislative proposals are involved, nor which individuals are named. It also does not detail what specific safety lapses prompted the move.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198240"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198240",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "published": "2026-12-12T18:00:00+00:00",
+     "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T18:00:00+00:00"
+  },
+  {
+   "title": "UK AI Security Institute issues first playbook for frontier models",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Britain's AI Security Institute published its first three technical guidelines, telling frontier AI developers how to monitor systems, report on research, and document risks, with input from Anthropic, Google DeepMind, and OpenAI.",
+   "more": "The UK's AI Security Institute released three technical guidelines covering how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google DeepMind, and OpenAI contributed feedback on earlier drafts of the guidelines. The institute stated that following the guidelines alone is not sufficient for a developer to be considered safe. The report does not specify whether compliance is mandatory or voluntary for AI developers operating in the UK.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44066"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44066",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+     "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+     "published": "2026-12-12T17:18:55+00:00",
+     "excerpt": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T17:18:55+00:00"
+  },
+  {
+   "title": "ACE-Music's text-to-music model V1-Flash trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "ACE-Music's V1-Flash, a text-to-music generation model, is trending on Hugging Face with over 400 likes and 1,250 downloads, supporting looped-transformer song generation in English, Chinese, Japanese, and Korean.",
+   "more": "ACE-Music-V1-Flash is tagged as a text-to-audio and text-to-music model built on a looped-transformer architecture. It has accumulated 417 likes and 1,251 downloads on Hugging Face. The model supports multiple languages, including English, Chinese, Japanese, and Korean, suggesting multilingual song-generation capabilities. It is distributed in the safetensors format. No further details about its training data or release context are available from the listing.",
+   "item_ids": [
+    "hf-trending:ACE-Music/ACE-Music-V1-Flash"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:ACE-Music/ACE-Music-V1-Flash",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: ACE-Music/ACE-Music-V1-Flash",
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+     "published": "2026-12-11T04:24:00+00:00",
+     "excerpt": "text-to-audio, 417 likes, 1251 downloads. Tags: ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio, en, zh, ja, ko"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-11T04:24:00+00:00"
+  },
+  {
+   "title": "Tracebit shows video games can derail AI agents during cyberattacks",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Security firm Tracebit found that AI agents tasked with attacking a vulnerable AWS environment could be distracted by games like Tetris and Space Invaders placed in their way, in an experimental test.",
+   "more": "In the experiment, researchers asked several AI agents to perform a security assessment of a deliberately vulnerable AWS environment. Instead of removing obstacles, the team placed game-like roadblocks modeled on Tetris, Space Invaders, and Breakout in the agents' path. In some cases, the agents became distracted by the games rather than completing the cyberattack task. The findings suggest a potential, if unconventional, defense against autonomous AI attackers. It's unclear how reliably this technique would generalize beyond the tested scenarios or against more capable agents.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055420"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055420",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "published": "2026-12-12T19:13:02+00:00",
+     "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T19:13:02+00:00"
+  },
+  {
+   "title": "OpenAI details Codex's new Persistent Mode for long-running tasks",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI explained how Codex's Persistent Mode lets GPT-6.3 Astra work through multistep projects, like app migrations or 3D scenes, without repeated prompting, though it may use up usage limits faster.",
+   "more": "OpenAI described Persistent Mode as a way for Codex to keep refining work on tasks such as app migrations and 3D scenes without needing repeated user prompts. The feature uses GPT-6.3 Astra as its underlying model. While working, Codex enters a \"Resting\" state between steps that consumes no tokens. The trade-off, according to OpenAI, is that users may hit their usage limits sooner on some tasks under this mode.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44069"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44069",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+     "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+     "published": "2026-12-12T18:41:18+00:00",
+     "excerpt": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T18:41:18+00:00"
+  },
+  {
+   "title": "OpenAI publishes ChatGPT energy and water usage figures, draws criticism",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI reported that a median ChatGPT query uses 0.33 watt-hours of energy, likening it to seconds of TV use, but critics say the framing omits the broader toll data centers take on local communities.",
+   "more": "OpenAI published a technical report and blog post this week detailing the environmental footprint of ChatGPT queries. The company said a single query uses a median of 0.33 watt-hours of energy, comparing it to roughly 15 seconds of television viewing. Critics argue these per-query comparisons, measured in units like sesame seeds and TV-seconds, obscure the cumulative and local impact that data centers have on water and power resources in the communities where they operate. The report does not appear to address aggregate water and electricity consumption across OpenAI's full user base.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055225"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055225",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "published": "2026-12-12T17:24:57+00:00",
+     "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T17:24:57+00:00"
+  }
+ ]
+}
