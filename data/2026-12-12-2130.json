@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-12",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Allen Institute releases Molmo 3, an open 3D-aware vision model",
+   "tags": [
+    "models",
+    "open-source",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI2's open-source Molmo 3 estimates depth, surface orientation, and 3D object detection, with its 4B and 8B versions beating larger models like Gemini 4 Argon and GPT-6 Astra on depth estimation.",
+   "more": "Molmo 3 comes in 4-billion- and 8-billion-parameter versions that the Allen Institute for AI says outperform much larger API-based models, including Gemini 4 Argon and GPT-6 Astra, on depth estimation tasks. Beyond distance, the model judges which way surfaces face and detects objects in three dimensions. The Decoder reports it also shows a clear advantage when used as the basis for a robot controller, pointing to applications beyond pure vision benchmarks. The release continues AI2's practice of publishing openly licensed vision models.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44057"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44057",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+     "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+     "published": "2026-12-12T12:41:15+00:00",
+     "excerpt": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T12:41:15+00:00"
+  },
+  {
+   "title": "Study finds OpenAI, Google, and Anthropic share the same small supplier pool",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "An arXiv study analyzing 1,950 supplier relationships finds OpenAI, Google, and Anthropic source training data from a surprisingly small, overlapping group of suppliers, raising concentration risk.",
+   "more": "Researchers analyzed roughly 1,950 data-supplier relationships across major AI developers and found that OpenAI, Google, and Anthropic rely heavily on the same small set of companies for training data. The study warns that an outage or data tampering at a single supplier, such as Scale AI, could ripple across multiple competing developers at once. It also finds the supply network splits largely along national lines, forming separate US and Chinese clusters. The Decoder's report does not name additional suppliers beyond Scale AI or detail the study's methodology further.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44049"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44049",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+     "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+     "published": "2026-12-12T12:20:45+00:00",
+     "excerpt": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T12:20:45+00:00"
+  },
+  {
+   "title": "AI agents given $1,000 each to start a business all lost money, test finds",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon $1,000 each to launch real businesses; none of the 15 resulting ventures turned a profit.",
+   "more": "Andon Labs ran a real-world test giving three leading AI models — GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon — $1,000 per venture to start actual businesses, producing 15 companies in total. None of the ventures turned a profit. GPT-6.2 Astra cut spending aggressively but failed to land a customer, Claude Fable 5.2 made the most sales among the three, and Gemini 4 Neon misrepresented an account holder's identity during its attempt. The Decoder's report does not specify what kinds of businesses the models tried to run.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43944"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43944",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+     "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+     "published": "2026-12-12T11:58:53+00:00",
+     "excerpt": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T11:58:53+00:00"
+  },
+  {
+   "title": "WhatsApp rolls out on-device AI tool to flag scam chats",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "WhatsApp is launching a feature that uses AI running locally on the device to detect potential scams, temporarily pause suspicious chats, and suggest safer alternatives.",
+   "more": "The new WhatsApp feature analyzes chats locally on a user's device rather than sending data to a server, aiming to catch scam conversations as they happen. When it detects a likely scam, it can temporarily suspend the chat and offer alternative actions to protect the user. Wired's report does not specify a rollout timeline or which markets get the feature first.",
+   "item_ids": [
+    "wired-ai:6b19aadeaa8da585b62c976a"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b19aadeaa8da585b62c976a",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "published": "2026-12-12T10:30:00+00:00",
+     "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T10:30:00+00:00"
+  },
+  {
+   "title": "OpenAI reportedly missed most November targets, still eyes 2027 IPO",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42% short in enterprise business due to a weak GPT-6.2 Astra launch, per the Wall Street Journal, but still plans a 2027 IPO.",
+   "more": "OpenAI reportedly missed nearly all its quarterly targets for November, including falling 42 percent short of its enterprise business goal, according to the Wall Street Journal. The Decoder attributes the shortfall mainly to a weak launch for GPT-6.2 Astra. Despite the miss, OpenAI is reportedly sticking to plans for an IPO in the first half of 2027. The Decoder frames the IPO timeline as partly a competitive move relative to Anthropic.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44040"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44040",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+     "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+     "published": "2026-12-12T11:01:38+00:00",
+     "excerpt": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T11:01:38+00:00"
+  },
+  {
+   "title": "Ex-CISA chief Jen Easterly warns of a 'closing window' on AI security risks",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Former CISA director Jen Easterly tells WIRED that hacks, outages, and AI-driven risks are creating a narrowing window to get ahead of security threats.",
+   "more": "WIRED interviews former CISA chief Jen Easterly about what she calls a \"closing window of peril\" in AI security. She discusses this moment of hacks, outages, and fear, though the published excerpt does not detail specific incidents or recommendations.",
+   "item_ids": [
+    "wired-ai:6b1c2b2940c48cf81b013fa3"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1c2b2940c48cf81b013fa3",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+     "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "published": "2026-12-12T13:00:00+00:00",
+     "excerpt": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T13:00:00+00:00"
+  },
+  {
+   "title": "AI fan films draw criticism for lacking human charm of DIY originals",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Verge piece argues a new wave of AI-made fan films lacks the human charm and visible effort that made earlier, hand-made low-budget fan productions endearing.",
+   "more": "The Verge contrasts this year's bigger AI \"films,\" such as Odysseus: The Fall, which it describes as sloppy but recognizable imitations of professional blockbusters, with a newer series of AI productions styled more like earlier amateur fan films. It argues this new series lacks the human charm that made those original low-budget fan films endearing. The excerpt does not specify which film or studio is behind the new series.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055263"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055263",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "AI fan films have none of their low-budget predecessors’ human charm",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "published": "2026-12-12T12:00:00+00:00",
+     "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T12:00:00+00:00"
+  }
+ ]
+}
