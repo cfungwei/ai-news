@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-13",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Analysis argues AI isn't permanently stuck on messy, open-ended tasks",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Benjamin Todd argues AI is still improving on hard-to-evaluate tasks like philosophical and legal reasoning, just with slower visible gains. He cites METR data showing AI's task-length capability doubling every two to five months.",
+   "more": "In a wide-ranging analysis published on The Decoder, Benjamin Todd pushes back on critics who argue AI hits a permanent wall on messy, open-ended tasks such as philosophical reasoning and legal analysis. He points to METR data showing the length of tasks AI systems can handle doubles roughly every two to five months. Todd suggests this trend could accelerate if AI systems begin improving their own learning algorithms. The piece frames gains on hard-to-evaluate tasks as real but slower to become visible than gains on benchmarkable tasks.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44087"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44087",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+     "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+     "published": "2026-12-13T13:22:12+00:00",
+     "excerpt": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T13:22:12+00:00"
+  },
+  {
+   "title": "OpenAI releases 12 math manuscripts, including a disputed Riemann proof",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI published 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. A math professor called it unlike recognizable human mathematics, though another mathematician says it passed Lean verification.",
+   "more": "OpenAI released 12 new mathematics manuscripts, among them a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha described the proof as reading like \"a psychedelic dream conjured up by a superhuman AI,\" saying it bears little resemblance to recognizable human mathematics. MIT mathematician Andrew Sutherland reported that the proposed proofs passed tests in the Lean formal-verification system. The excerpt does not say whether the broader mathematics community has independently confirmed the proof's validity.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44082"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44082",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+     "published": "2026-12-13T11:22:52+00:00",
+     "excerpt": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T11:22:52+00:00"
+  },
+  {
+   "title": "Stanford researchers apply management theory to AI agent team design",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Stanford researchers used decades of human management research to design AI agent teams, lifting math problem-solving accuracy from 35% to 78%. The approach nearly tripled the cost of running the agents.",
+   "more": "Stanford researchers are applying principles from decades of human management research to the design of AI agent teams. In early tests, an agent system built around these organizational principles solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working independently. The improved performance came at a cost: the management-inspired team cost nearly three times as much to run as a four-agent team working without that structure. The excerpt does not specify which management principles were applied or further details of the test setup.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=43821"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=43821",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "How decades of human management research could guide the design of AI agent teams",
+     "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+     "published": "2026-12-13T10:41:16+00:00",
+     "excerpt": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T10:41:16+00:00"
+  },
+  {
+   "title": "Google's Nano Banana 3 brings precise AI photo editing, Wired reports",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired tested Google's new Nano Banana 3 image model, which lets users adjust lighting, separate layers, and edit text with precision. The review warns this realism makes it easier to pass synthetic edits off as genuine photos.",
+   "more": "Wired's hands-on review of Google's Nano Banana 3 image model highlights new editing capabilities, including lighting adjustments, layer separation, and precise text editing. The piece argues these tools mark a new era of AI-assisted photo editing. It also raises concerns that the model's precision makes it easier to create convincing synthetic image edits. The excerpt does not specify a release date, pricing, or technical details for Nano Banana 3.",
+   "item_ids": [
+    "wired-ai:6b1b75b9f7afdbffc0efb20d"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1b75b9f7afdbffc0efb20d",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "published": "2026-12-13T11:30:00+00:00",
+     "excerpt": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T11:30:00+00:00"
+  }
+ ]
+}
