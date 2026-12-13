@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-14",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Study: AI now generates the volume of the public internet every 15 days",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion highlights an estimate that AI systems now generate text equivalent to the entire public internet roughly every 15 days.",
+   "more": "The Hacker News discussion links to a report estimating the volume of text that AI systems are now producing. It concludes that this output already matches the size of the entire public internet roughly every 15 days. The submission drew significant attention, with 247 points and 202 comments on Hacker News at last check.",
+   "item_ids": [
+    "hn:50879862"
+   ],
+   "items": [
+    {
+     "id": "hn:50879862",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "published": "2026-12-13T19:06:06+00:00",
+     "excerpt": "247 points, 202 comments. Discussion: https://news.ycombinator.com/item?id=50879862"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T19:06:06+00:00"
+  },
+  {
+   "title": "Researchers find video games like Tetris can disrupt AI-driven cyberattacks",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers identified an unusual tool, video games such as Tetris, that could help combat AI-powered cyberattacks, TechCrunch reports.",
+   "more": "TechCrunch reports that researchers found video games such as Tetris can act as a defense against AI-powered cyberattacks. The piece frames this as part of a broader, growing threat from AI-driven attacks. No further detail on the mechanism or the researchers involved was given in the available excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198282"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198282",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "published": "2026-12-13T15:00:00+00:00",
+     "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T15:00:00+00:00"
+  },
+  {
+   "title": "Nvidia's Nanolize uses AI agents to shrink codebases by up to 59%",
+   "tags": [
+    "agents",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia Research's Nanolize uses AI agents to rebuild open-source projects with 45-59% less code on average while preserving full functionality.",
+   "more": "Nanolize, from Nvidia Research, uses AI agents to rewrite existing open-source codebases, cutting code volume by an average of 45 to 59 percent. The system keeps functionality intact despite the heavy trimming. A firewall separates the agent writing the new code from the agent designing the tests, intended to stop the coding agent from gaming its own evaluations. The resulting code has been published on GitHub, making the method's output open to inspection.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44097"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44097",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+     "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+     "published": "2026-12-13T15:08:42+00:00",
+     "excerpt": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T15:08:42+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra learns to operate a robotic microfilm scanner in 20 minutes",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra used Computer Use to operate a microfilm scanner unaided, learning the task in 20 minutes.",
+   "more": "Historian Mark Humphries tested GPT-6.3 Astra's Computer Use feature by having it learn to run a robotic microfilm scanner with no prior setup. The model handled adjusting focus and zoom and naming output files on its own. It processed pages at roughly 3.7 seconds each, at an estimated cost of about 50 cents per reel. The result points to AI agents increasingly taking on hands-on, physical tasks in archival work.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44085"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44085",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+     "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+     "published": "2026-12-13T14:35:39+00:00",
+     "excerpt": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T14:35:39+00:00"
+  },
+  {
+   "title": "Anthropic survey of 490,000 Claude users finds AI safety is top request",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic surveyed roughly 490,000 Claude and Claude Code users across 180 countries about AI's impact on their lives; AI safety was the most common request, and many reported worrying about losing the ability to think for themselves.",
+   "more": "The survey covered Claude and Claude Code users in 180 countries, with Anthropic logging 490,074 responses in total. About 215,000 respondents raised concerns about AI dependence without being prompted to. Of those, 62 percent said they had already noticed themselves or others relying on AI too heavily. Separately, AI safety was reported as the single most requested feature or change among surveyed users. The results suggest both practical safety concerns and worries about cognitive dependence are top of mind for Anthropic's user base.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198302",
+    "decoder:https://the-decoder.com/?p=44113"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198302",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Claude users’ biggest request is AI safety",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "published": "2026-12-13T19:33:17+00:00",
+     "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44113",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+     "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+     "published": "2026-12-13T19:15:52+00:00",
+     "excerpt": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "title": "TechCrunch digs into the AI-generated 'Viking slop' trend and its far-right ties",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI-generated videos using Viking imagery are spreading online, echoing visual themes associated with far-right political movements, TechCrunch reports.",
+   "more": "The TechCrunch piece notes that AI-generated videos drawing on Viking iconography have been circulating widely online. It ties the visual style to imagery that has lingered around far-right political movements. No further specifics on the videos' origin or spread were included in the available excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197984"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197984",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "There’s more to the AI viking slop that’s circulating the internet",
+     "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+     "published": "2026-12-13T16:00:00+00:00",
+     "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison tests GPT-6.3 Astra's video and 3D modeling abilities",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison tested GPT-6.3 Astra's 2D/3D animation and video generation abilities just 48 hours after OpenAI's general release of the model.",
+   "more": "Simon Willison reported on GPT-6.3 Astra's capabilities just two days after OpenAI's general release of the model, focusing on its talent for 2D and 3D animation and modeling. He cites an experiment by Matthew Berman using the prompt \"Make the most AI-slop video you possibly can,\" and says he tried the same prompt himself. Willison ran his own test using the ChatGPT iOS app, according to the available excerpt.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "published": "2026-12-13T22:16:51+00:00",
+     "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T22:16:51+00:00"
+  },
+  {
+   "title": "TechCrunch previews a 2027 Apple product wave including smart glasses",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch previewed Apple's rumored 2027 product lineup, marking the iPhone's 20th anniversary, including a new smart glasses device and an expanded iPhone range.",
+   "more": "TechCrunch frames the rumored lineup as coinciding with the iPhone's 20th anniversary in 2027. Details beyond the mention of smart glasses and an expanded iPhone range were not given in the available coverage.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198310"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198310",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+     "published": "2026-12-13T21:51:05+00:00",
+     "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T21:51:05+00:00"
+  }
+ ]
+}
