@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-13",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes Lean checks",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A formal proof of the Extended Riemann Hypothesis attributed to OpenAI reportedly passed checks in the Lean theorem prover, according to a widely discussed Hacker News submission.",
+   "more": "The claim drew significant attention on Hacker News, gathering over 200 points and more than 120 comments. Details about the proof's authorship, methodology, and independent verification beyond the Lean check were not available in the coverage seen here.",
+   "item_ids": [
+    "hn:50870672"
+   ],
+   "items": [
+    {
+     "id": "hn:50870672",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "published": "2026-12-12T22:48:46+00:00",
+     "excerpt": "212 points, 127 comments. Discussion: https://news.ycombinator.com/item?id=50870672"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T22:48:46+00:00"
+  },
+  {
+   "title": "Simon Willison releases datasette-auth-atproto plugin for Bluesky sign-in",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison released datasette-auth-atproto 0.1, a Datasette plugin that lets users sign in with a Bluesky handle or other AT Protocol identity, without first setting up a separate OAuth provider.",
+   "more": "The plugin, released as part of Willison's advent calendar of Datasette features, lets a user authenticate with a Bluesky handle or any other AT Protocol identifier instead of a conventional username. Unlike the existing datasette-auth-github plugin, it does not require registering an OAuth application with a third-party provider first; installing it is enough to start using it. An accompanying video walks through the plugin and gives a broader introduction to how permissions work in Datasette. The sign-in flow uses a URL-like identifier, such as a person's own domain-based Bluesky handle, in place of a traditional account name.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "simonw:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "published": "2026-12-12T23:54:53+00:00",
+     "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documen"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette-auth-atproto 0.1",
+     "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "published": "2026-12-12T23:35:39+00:00",
+     "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that t"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T23:54:53+00:00"
+  }
+ ]
+}
