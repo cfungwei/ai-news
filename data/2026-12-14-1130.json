@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-14",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "StreamJIT decouples answer prep from alerts for proactive video AI",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes StreamJIT, which separates answer preparation from notification delivery in proactive video-monitoring systems to cut response latency once a watched event occurs.",
+   "more": "The paper targets proactive streaming video interaction, where a system must continuously monitor a request and respond promptly when a target event happens. It argues existing methods leave answer generation on the post-trigger critical path, adding delay right when a fast response matters most. It also notes that measuring event coverage alone doesn't show whether notification timing and frequency actually satisfy the monitoring request. StreamJIT's fix is to decouple preparing the answer from delivering the notification, enabling lower-latency responses. The excerpt does not give benchmark numbers or comparisons to prior systems.",
+   "item_ids": [
+    "hf-papers:2612.15490"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.15490",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+     "url": "https://huggingface.co/papers/2612.15490",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency respons"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "WaveRL applies reinforcement learning to make audio language models more expressive",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "WaveRL is a proposed reinforcement-learning method for transferring specialized text-to-speech expressiveness into large audio language models, which currently lag dedicated TTS systems on acoustic quality.",
+   "more": "The paper frames the problem as large audio language models needing to produce not just semantically correct responses but natural, appropriate, and expressive speech, an area where they still trail specialized TTS models. It positions transferring TTS capability into LALMs as an important direction, and names on-policy distillation, which leverages teacher feedback, as a promising route for that transfer. WaveRL is presented as a reinforcement-learning take on this distillation approach. The excerpt is cut short before describing WaveRL's specific mechanism or results.",
+   "item_ids": [
+    "hf-papers:2612.18324"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18324",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+     "url": "https://huggingface.co/papers/2612.18324",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "Vibrics framework builds per-request rubrics to diagnose video generation pipelines",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Vibrics is a new evaluation framework that constructs and freezes request-specific rubrics before scoring candidates, aiming to diagnose failures in video-generation pipelines rather than just judge final output quality.",
+   "more": "The authors argue existing evaluators for video generation pipelines focus largely on final outputs, overlooking fine-grained requirements and giving little insight into where a pipeline actually fails. Vibrics instead constructs rubrics specific to each request, built from the original request and reference media, and freezes them before examining candidate outputs for scoring. This is meant to assess both final video quality and how well user requirements are preserved and realized across the pipeline's stages. The excerpt does not detail which pipelines or models Vibrics was tested against.",
+   "item_ids": [
+    "hf-papers:2612.12662"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.12662",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+     "url": "https://huggingface.co/papers/2612.12662",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubrics from original requests and reference media and freezes them before examining candidates for scori"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "New discrete diffusion method preserves semantic priors to improve image quality",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers propose a discrete diffusion approach for visual generation that better exploits semantic priors from pretrained visual encoders, aiming to close the quality gap with continuous diffusion models.",
+   "more": "The paper notes discrete diffusion for visual generation is attractive because it's compatible with language models and supports efficient parallel sampling, but its image quality still lags continuous diffusion models. It points out that continuous diffusion has recently improved by leveraging semantic priors from pretrained visual encoders, while that potential remains underexploited in discrete diffusion. The proposed method, described as preserving an 'intact' semantic representation, aims to bring that benefit to discrete diffusion. The excerpt does not include benchmark comparisons or sample results.",
+   "item_ids": [
+    "hf-papers:2612.03282"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.03282",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+     "url": "https://huggingface.co/papers/2612.03282",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffusion have leveraged semantic priors from pretrained visual encoders to improve generation quality, yet their potential remains underexploited in discrete diffusion. In this paper, we propose Intact Se"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "VistaSpec traces speculative decoding slowdown in long multimodal agent sessions",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper finds that speculative decoding speedups erode over long multimodal-agent interactions, tracing the cause to drafter caches mishandling rotary position gaps and shifting image features.",
+   "more": "Speculative decoding with lightweight feature-level drafters is used to accelerate vision-language generation, but the paper finds that applying existing drafters directly to long-horizon multimodal agents causes a steady erosion of that speedup as interaction turns accumulate. Through controlled experiments, the authors trace the degradation to unpruned drafter caches, which develop rotary position gaps and are affected by shifts in past-image target hidden features over time. VistaSpec is proposed based on these findings, though the excerpt does not describe its fix in detail or give measured speedup improvements.",
+   "item_ids": [
+    "hf-papers:2612.14598"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.14598",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+     "url": "https://huggingface.co/papers/2612.14598",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "AnyTool-Agent trains tool-use agents for new APIs with grounded policy optimization",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "AnyTool-Agent addresses two problems in adapting tool-using agents to unfamiliar API ecosystems: scarce demonstrations for training, and GRPO's blind spots when scoring agent tool calls.",
+   "more": "The paper identifies two challenges in getting agents to use new, unfamiliar APIs: there are few demonstrations involving those APIs, which limits an initial policy's ability to generate successful trajectories, and standard GRPO training assigns zero advantage whenever every rollout in a group fails. It also notes GRPO applies one uniform advantage across a whole trajectory, ignoring the difference between necessary, redundant, and erroneous API calls within it. AnyTool-Agent is proposed as an execution-grounded policy optimization method meant to address both issues. The excerpt does not give evaluation results or named API ecosystems used for testing.",
+   "item_ids": [
+    "hf-papers:2612.12533"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.12533",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+     "url": "https://huggingface.co/papers/2612.12533",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent,"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison adds a video command to shot-scraper for recording agent demos",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "As part of his Datasette Advent series, Simon Willison added a 'shot-scraper video' command that scripts and records videos of web interactions using a YAML action format.",
+   "more": "Willison added the video command to shot-scraper, his existing CLI tool for taking screenshots and interacting with web pages from the terminal. The command uses a YAML format to describe a sequence of actions to take against a website while recording the session as a video. He designed the format to be easy for agents to write, after the agent first reads the tool's own --help output to learn the syntax. The post is Day 13 of his Datasette Advent series.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "published": "2026-12-13T23:45:15+00:00",
+     "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-13T23:45:15+00:00"
+  }
+ ]
+}
