@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-14",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Lento 1.0 targets real-time robot-control agents with a minimal interface",
+   "tags": [
+    "robotics",
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Lento 1.0 is a real-time 'robot-use agent' framework connecting vision-language models to robot hardware through a minimal-complete interface, aiming to let compact open models match slower proprietary VLM-based controllers.",
+   "more": "The paper frames the action-and-feedback layer between a vision-language model and robot hardware as the key bottleneck for real-time control. Robot-use agents built on large proprietary VLMs generalize well but are too slow for real-time use because of remote API calls, verbose chain-of-thought code, and growing visual histories. Compact open-weight VLMs run much faster but lag on manipulation tasks, and training them directly on unconstrained code obscures what actually drives generalist control. Lento 1.0 studies this interface layer directly, calling it a minimal-complete interface, though the excerpt does not specify its benchmark results.",
+   "item_ids": [
+    "hf-papers:2612.18627"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18627",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+     "url": "https://huggingface.co/papers/2612.18627",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, terme"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "OpenSauce lets coding agents turn one robot's experience into shared skills",
+   "tags": [
+    "robotics",
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new framework called OpenSauce has coding agents distill a robot developer's debugging experience into explicit task skills that another agent can adapt to a different robot, camera, or scene without new data or retraining.",
+   "more": "Robot developers build up valuable experience while implementing and debugging tasks, but transferring that experience to a new embodiment, camera, or scene normally requires new data and retrained weights. OpenSauce instead has coding agents distill this experience into explicit, shareable task skills. Another agent can then adapt those skills to a different robot setup without collecting new data or retraining the underlying model. The paper presents this as a framework paired with a sharing mechanism, though the excerpt does not detail which robots or tasks were used to validate it.",
+   "item_ids": [
+    "hf-papers:2612.17072"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.17072",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+     "url": "https://huggingface.co/papers/2612.17072",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharin"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "CollaParte benchmark tests robot policies against partners with different timing",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce CollaParte, a benchmark built from bimanual demonstrations where one robot arm must keep pace with an uncontrolled partner, another robot or a person, whose timing differs from training data.",
+   "more": "The paper asks whether a policy learned purely from demonstrations can keep pace with a partner whose timing diverges from what it saw in training. CollaParte is built from bimanual demonstrations in which the two arms no longer share a single policy: the learned policy controls only the left arm, while the right arm, representing the uncontrolled partner, moves on its own. This setup lets the authors measure how policies trained on fixed-timing data perform when partner timing shifts. The excerpt does not give specific benchmark results or which base policies were tested.",
+   "item_ids": [
+    "hf-papers:2612.17541"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.17541",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+     "url": "https://huggingface.co/papers/2612.17541",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partne"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "Echo-RoboWorld generates action-labeled robot video data from a world model",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Echo-RoboWorld adapts an action-conditioned video world model to head-camera views, pairing each generated clip with the commanded actions and source provenance to create training data for bimanual robots.",
+   "more": "The paper notes that a realistic robot video alone doesn't reveal which actions were commanded or whether a task actually succeeded. Echo-RoboWorld addresses this by adapting an action-conditioned video world model to head-camera views and projecting synchronized end-effector targets into each view to guide both arms. Each resulting H-pack pairs a full generated clip with its original commanded actions and source provenance, but deliberately without a task-success label. The authors evaluate the approach on shared WorldArena scenes, though the excerpt cuts off before giving results.",
+   "item_ids": [
+    "hf-papers:2612.18985"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18985",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+     "url": "https://huggingface.co/papers/2612.18985",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes,"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "LingSante-3.1-flash brings open-weight MoE reasoning to medical AI",
+   "tags": [
+    "models",
+    "research",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total and 25B activated parameters built for medical reasoning. It targets healthcare workflows where models must interpret evolving evidence and act on it.",
+   "more": "LingSante-3.1-flash is a mixture-of-experts model with 560 billion total parameters and 25 billion activated per token, aimed at strengthening medical reasoning and professional judgment while keeping general capabilities. It targets healthcare workflows in which a model must interpret evolving evidence, decide what to query, and act in its environment to produce results. The authors describe a multi-stage training pipeline that progressively moves from knowledge acquisition onward, though the excerpt cuts off before detailing the later stages. The weights are released openly. It's not yet clear from the excerpt how the model performs on standard medical benchmarks compared to closed alternatives.",
+   "item_ids": [
+    "hf-papers:2612.16318"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.16318",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+     "url": "https://huggingface.co/papers/2612.16318",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisiti"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "title": "Qwen4-based Swift-Qwen4-35B-A3B trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "ukisai's Swift-Qwen4-35B-A3B, an image-text-to-text MoE model built on Qwen4 with reasoning and agentic tuning, is trending on Hugging Face with over 440 likes and 2,000+ downloads.",
+   "more": "Swift-Qwen4-35B-A3B is tagged as a Qwen4 mixture-of-experts model for image-text-to-text tasks, released as safetensors weights through Transformers. Its tags point to a reasoning and efficient-thinking post-training focus, aimed at token-efficient and agentic use, with a terminal-bench tag suggesting it has been evaluated on coding or terminal tasks. As of this listing it had 442 likes and 2,184 downloads. The excerpt gives no further detail, such as benchmark scores, beyond what the model's name and tags state.",
+   "item_ids": [
+    "hf-trending:ukisai/Swift-Qwen4-35B-A3B"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:ukisai/Swift-Qwen4-35B-A3B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: ukisai/Swift-Qwen4-35B-A3B",
+     "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+     "published": "2026-12-07T18:55:29+00:00",
+     "excerpt": "image-text-to-text, 442 likes, 2184 downloads. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, qwen4, moe, reasoning, efficient-thinking, token-efficient, post-training, agentic, terminal-bench"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-07T18:55:29+00:00"
+  },
+  {
+   "title": "SuperArt decomposes articulated objects into consistent superquadric parts",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "SuperArt is a new framework that jointly recovers a shared superquadric decomposition and motion across different articulation states of an object, improving on feed-forward methods that process each state independently.",
+   "more": "Superquadric decomposition gives compact, interpretable 3D representations of objects, and prior work has used per-instance optimization to model the geometry and motion of articulated objects this way. Current feed-forward methods instead process point clouds from each articulation state independently, which makes it hard to get consistent decompositions or recover motion reliably. SuperArt jointly recovers a shared superquadric representation across states to address this inconsistency. The excerpt does not specify which object categories or datasets were used to evaluate it.",
+   "item_ids": [
+    "hf-papers:2612.10413"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.10413",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+     "url": "https://huggingface.co/papers/2612.10413",
+     "published": "2026-12-14T00:00:00+00:00",
+     "excerpt": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared super"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T00:00:00+00:00"
+  }
+ ]
+}
