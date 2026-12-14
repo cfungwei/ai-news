@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-15",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Meta's secret 'Project Vellum' bought millions of books to scan for AI",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Internal documents from copyright lawsuits reveal Meta's 'Project Vellum,' an operation to buy millions of physical books, especially STEM textbooks, and scan them with industrial scanners to train AI while avoiding piracy claims.",
+   "more": "According to a Politico report based on internal documents from copyright lawsuits against Meta, the company ran an operation called Project Vellum that purchased millions of physical book copies to train its AI models. The plan was designed to sidestep book-piracy concerns by using legitimately bought copies rather than pirated text. Meta ran the books through industrial scanners, a process that could destroy the physical copies, and was particularly interested in STEM textbooks. The Decoder reports the project briefly made Meta buy up a large share of the world's scanner supply, turning scanners into a hardware bottleneck alongside GPUs and memory. It's unclear how many books were scanned in total or whether the program is still running.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055677",
+    "decoder:https://the-decoder.com/?p=44125"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055677",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "published": "2026-12-14T15:27:04+00:00",
+     "excerpt": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44125",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+     "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+     "published": "2026-12-14T14:25:40+00:00",
+     "excerpt": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-14T15:27:04+00:00"
+  },
+  {
+   "title": "Perplexity raises at $35 billion valuation with Nvidia's backing",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Perplexity raised new funding at a $35 billion valuation, with Nvidia among the investors, as the company's pivot toward enterprise AI gains traction.",
+   "more": "Perplexity closed a new funding round valuing the company at $35 billion, with Nvidia participating as an investor. TechCrunch frames the raise as validation of Perplexity's shift toward enterprise AI customers rather than only consumer search. The report doesn't specify the round's size or other participating investors.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198430"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198430",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "published": "2026-12-14T20:41:52+00:00",
+     "excerpt": "Perplexity's pivot to enterprise AI is working."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T20:41:52+00:00"
+  },
+  {
+   "title": "MIT Technology Review examines the rise of an 'AI clone economy'",
+   "tags": [
+    "industry",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review profiles the rise of an 'AI clone economy,' opening with a semi-retired doctor's unsettling phone call involving an AI version of someone he knew.",
+   "more": "The piece, part of MIT Technology Review's newsletter The Algorithm, opens with the story of Brian Michel, a semi-retired nephrologist in New Jersey, describing an unsettling phone call he had in October. The article uses that anecdote to examine a broader 'AI clone economy' emerging around AI-generated versions of real people. Further specifics on how these clones are built or monetized weren't included in the available excerpt.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1152838"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1152838",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "The AI clone economy",
+     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "published": "2026-12-14T18:07:49+00:00",
+     "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T18:07:49+00:00"
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI 'many times a day'",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Apple CEO John Ternus said he personally uses AI 'many times a day' beyond Siri, pushing back on criticism that Apple has been slow and passive on AI.",
+   "more": "Speaking on the OMR podcast, Apple CEO John Ternus said he uses AI tools multiple times a day, not just Siri. He argued Apple isn't \"passive\" on AI, saying the company doesn't want to \"ship technology for technology's sake.\" Apple's slower AI rollout has been one of the biggest challenges facing Ternus since he took over as CEO from Tim Cook earlier this year.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055800"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055800",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "published": "2026-12-14T17:37:01+00:00",
+     "excerpt": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T17:37:01+00:00"
+  },
+  {
+   "title": "Stack Overflow's CEO says the site isn't dying despite AI coding",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Stack Overflow CEO Prashanth Chandrasekar pushed back on claims that the site is dying as AI coding agents write an increasing share of code.",
+   "more": "On The Verge's podcast, Stack Overflow CEO Prashanth Chandrasekar discussed, for the third time on the show, what the site is and who it serves as AI reshapes software development. The conversation centered on how AI coding agents are now writing a large amount of code, changing how and whether developers turn to Stack Overflow. Chandrasekar maintained that the site isn't dying despite that shift.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1049447"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1049447",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Stack Overflow’s boss insists it isn’t dying",
+     "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+     "published": "2026-12-14T15:00:00+00:00",
+     "excerpt": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T15:00:00+00:00"
+  },
+  {
+   "title": "South Korea launches free government-backed AI service to rival ChatGPT",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "South Korea launched a free, government-backed AI service positioned as a domestic alternative to ChatGPT and other foreign AI offerings.",
+   "more": "South Korea's government has launched a free AI service intended to give citizens a domestic alternative to foreign offerings such as ChatGPT. The move fits a broader pattern of governments backing national AI services rather than relying solely on US or Chinese providers. Details on the underlying model, capacity or rollout timeline weren't included in the available coverage.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44126"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44126",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+     "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+     "published": "2026-12-14T14:31:53+00:00",
+     "excerpt": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T14:31:53+00:00"
+  },
+  {
+   "title": "Google launches free Gemini Agent, challenging Meta's Muse",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is rolling out Gemini Agent, a free agentic assistant that lives in one ongoing chat, connects to Google apps, and checks in proactively, alongside a worldwide expansion of Gemini 4 Live to 70+ languages.",
+   "more": "Gemini Agent moves Gemini from a one-off chatbot toward an assistant that holds a single continuous conversation across mobile, web, macOS and Windows, carrying questions, plans and background tasks between sessions. It connects to Google's own apps and can check in each morning without being prompted, which Wired described as marking an end to the traditional chatbot interaction model. The agent is free and is launching first in the US, Canada, Australia and South Korea, while the separate Gemini 4 Live voice feature rolls out worldwide in more than 70 languages. Google had already offered a similar capability, Gemini Spark, but gated it behind the paid AI Ultra plan, so this free release is widely framed as a response to Meta's Muse and Instinct agents. The launch drew over 300 points and more than 170 comments on Hacker News.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055733",
+    "techcrunch-ai:https://techcrunch.com/?p=3198333",
+    "ars-ai:https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "wired-ai:6b2001264618bbb54e303802",
+    "decoder:https://the-decoder.com/?p=44161",
+    "hn:50893169"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055733",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "published": "2026-12-14T17:00:00+00:00",
+     "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198333",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "published": "2026-12-14T17:00:00+00:00",
+     "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "published": "2026-12-14T17:00:04+00:00",
+     "excerpt": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+    },
+    {
+     "id": "wired-ai:6b2001264618bbb54e303802",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Google Takes on Meta’s Muse With Gemini Agent",
+     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "published": "2026-12-14T17:01:57+00:00",
+     "excerpt": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44161",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+     "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+     "published": "2026-12-14T18:52:49+00:00",
+     "excerpt": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:50893169",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/",
+     "published": "2026-12-14T17:12:31+00:00",
+     "excerpt": "322 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50893169"
+    }
+   ],
+   "coverage": 6,
+   "newest": "2026-12-14T18:52:49+00:00"
+  },
+  {
+   "title": "OpenAI launches Skydive, a faster ChatGPT computer-use mode for Mac",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI released Skydive, an upgrade to ChatGPT's macOS app that lets it see and operate a Mac in real time from typed or voice instructions, using a new GPT-6.1 Terra model to watch a live video feed instead of single screenshots.",
+   "more": "Skydive replaces ChatGPT's screenshot-by-screenshot computer control with a continuous live video feed of the screen, which OpenAI says lets it act faster. The feature is built on a new model OpenAI calls GPT-6.1 Terra and lets users give typed or voice instructions, then guide the agent while it works. It can click through apps on the Mac to complete tasks, with OpenAI saying it operates in a fraction of the time it would take a human. Coverage from The Verge, TechCrunch and The Decoder all describe the rollout as an upgrade to ChatGPT's existing desktop computer-use feature rather than a standalone product. It's unclear when or whether Skydive will come to platforms beyond macOS.",
+   "item_ids": [
+    "openai:https://openai.com/index/meet-skydive",
+    "verge-ai:https://www.theverge.com/?p=1055846",
+    "techcrunch-ai:https://techcrunch.com/?p=3198446",
+    "decoder:https://the-decoder.com/?p=44172"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/meet-skydive",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "published": "2026-12-14T18:00:00+00:00",
+     "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055846",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "published": "2026-12-14T19:00:00+00:00",
+     "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198446",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "published": "2026-12-14T19:38:11+00:00",
+     "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44172",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "published": "2026-12-14T20:08:32+00:00",
+     "excerpt": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-12-14T20:08:32+00:00"
+  },
+  {
+   "title": "OpenAI folds ChatGPT's 'Work' agent mode into regular chat",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is discontinuing ChatGPT's separate 'Work' agent mode, folding its agentic features directly into regular chat conversations and sharing a token allowance with Codex.",
+   "more": "OpenAI has scrapped Work as a standalone mode, moving its more sophisticated agent features into ordinary ChatGPT conversations instead. For complex tasks, ChatGPT will now automatically switch to a higher reasoning level or suggest doing so, rather than requiring users to pick a separate mode. ChatGPT and Codex will share a single token allowance going forward. Text-only chats in \"Instant\" mode remain unlimited, but using higher reasoning levels draws down the shared allowance.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44168"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44168",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+     "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+     "published": "2026-12-14T19:48:19+00:00",
+     "excerpt": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decode"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T19:48:19+00:00"
+  },
+  {
+   "title": "Apple delays Siri Recap and Live Rewind features",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Apple is postponing the public release of Siri Recap and Live Rewind, always-listening features planned for the Apple Watch Series 12 and Ultra 4, saying it needs more time to refine them and address feedback.",
+   "more": "Siri Recap and Live Rewind were designed to turn the Apple Watch Series 12 and Ultra 4 into always-listening devices as part of Apple's Audio Intelligence push. An Apple spokesperson said the company is delaying their public release \"while we continue to refine them and address feedback from customers and the broader community.\" The features won't ship with Apple's latest software update, though the company says it is still rolling out other new Siri AI tools. Apple hasn't given a new timeline for when Recap and Live Rewind might launch.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055729",
+    "techcrunch-ai:https://techcrunch.com/?p=3198439"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055729",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "published": "2026-12-14T18:16:12+00:00",
+     "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198439",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "published": "2026-12-14T19:32:28+00:00",
+     "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-14T19:32:28+00:00"
+  },
+  {
+   "title": "OpenAI and NORAD add AI-powered holiday activities to Tracks Santa",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI partnered with NORAD on new AI-powered holiday activities for 'NORAD Tracks Santa,' including dressing up an elf, designing a toy, and personalizing a classic holiday story.",
+   "more": "OpenAI and NORAD added three AI-generated holiday activities to this year's 'NORAD Tracks Santa' site, housed in a 'Holiday Workshop.' Users can dress up a virtual elf, design their own toy, or put a personal spin on a classic holiday story. The activities appear aimed at families and children following NORAD's annual Santa-tracking tradition.",
+   "item_ids": [
+    "openai:https://openai.com/index/norad-tracks-santa-2026"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/norad-tracks-santa-2026",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "published": "2026-12-14T20:00:00+00:00",
+     "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T20:00:00+00:00"
+  },
+  {
+   "title": "Apple's iOS 27.3 update expands Siri's AI features",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Apple released iOS 27.3, expanding Siri's AI capabilities alongside updates to Safari, Health and Apple TV, continuing the Siri AI overhaul it began with iOS 27 in September.",
+   "more": "iOS 27.3 is the latest update since Apple's broader Siri AI overhaul launched with iOS 27 in September. The update expands Siri's AI features while also bringing changes to the Safari, Health and Apple TV apps on iPhone. Bloomberg has reported that Apple is planning even bigger multitasking-focused updates for later iOS 27 releases.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1055610"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1055610",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "published": "2026-12-14T18:32:19+00:00",
+     "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T18:32:19+00:00"
+  },
+  {
+   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry, 8K textures",
+   "tags": [
+    "models",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "ByteDance released Seed3D 3.0, a model that generates 3D objects with 4K geometry and 8K textures across five levels of precision.",
+   "more": "Seed3D 3.0 generates 3D objects at up to 4K geometry resolution and 8K texture resolution. Users can pick from five precision levels, covering use cases from early design sketches to parts meant for 3D printing. The system can also break a complex object into individually editable parts. It additionally produces simulation-ready models intended for robot testing.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44151"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44151",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+     "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+     "published": "2026-12-14T18:11:14+00:00",
+     "excerpt": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T18:11:14+00:00"
+  },
+  {
+   "title": "DeepSeek updates V4.1-Flash with parallel tool calls for faster agents",
+   "tags": [
+    "models",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "DeepSeek updated V4.1-Flash with parallel tool calls to speed up agents, posting a large benchmark jump that still trails leading proprietary models.",
+   "more": "DeepSeek's update to V4.1-Flash adds parallel tool calls, which the company says should help agents complete tasks much faster. The update produced a large jump in benchmark scores, though The Decoder notes the model still trails leading proprietary models by a substantial margin, and that gap may even be widening slightly. DeepSeek's prices remain well below those of its Western competitors in some cases.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44136"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44136",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+     "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+     "published": "2026-12-14T16:07:19+00:00",
+     "excerpt": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T16:07:19+00:00"
+  },
+  {
+   "title": "OpenAI essay floats insurance to price AI loss-of-control risk",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "In an OpenAI-published essay, policy researcher Dean Ball argues insurers could help price the risk of AI labs losing control of frontier agents, using independent risk assessments.",
+   "more": "The essay, written by Dean Ball and published by OpenAI, explores how insurance markets could help address the risk of frontier AI labs losing control of their most advanced agents. Ball argues independent assessments could let insurers price that risk, similar to how insurance already prices other catastrophic risks. The piece frames insurance as a potential market-based tool for AI safety governance rather than a replacement for regulation. It isn't clear from the post whether OpenAI itself is pursuing such insurance arrangements.",
+   "item_ids": [
+    "openai:https://openai.com/index/is-insurance-the-answer"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/is-insurance-the-answer",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Is insurance the answer?",
+     "url": "https://openai.com/index/is-insurance-the-answer",
+     "published": "2026-12-14T18:00:00+00:00",
+     "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T18:00:00+00:00"
+  },
+  {
+   "title": "Cryptographer warns blocking AI from crypto research could backfire",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Cryptographer Paul Grubbs warns that OpenAI and Anthropic blocking cryptography-related AI features under NSA pressure could hurt legitimate research and cybersecurity.",
+   "more": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic began blocking cryptography-related features in their models, reportedly under pressure from the NSA. Cryptographer Paul Grubbs argues these filters also affect legitimate cryptography research, not just malicious use. He warns the restrictions give government agencies a disproportionate knowledge advantage over independent researchers. Grubbs frames the moment as the start of a new \"crypto war\" between AI labs, researchers and intelligence agencies.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44132"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44132",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+     "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+     "published": "2026-12-14T15:19:57+00:00",
+     "excerpt": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T15:19:57+00:00"
+  },
+  {
+   "title": "IBM Research turns LLM requests into self-verifying programs",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "IBM Research published a blog post on 'Programmatic Inference,' a technique for compiling LLM requests into self-verifying programs rather than running them as plain prompts.",
+   "more": "IBM Research describes an approach called Programmatic Inference that compiles a user's request into a self-verifying program instead of handling it as a single prompt, though details about how the technique works weren't included in the brief summary published to Hugging Face's blog.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/ibm-research/programmatic-inference"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "published": "2026-12-14T21:49:44+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T21:49:44+00:00"
+  },
+  {
+   "title": "Hacker News asks how readers cope with AI anxiety",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News 'Ask HN' thread asking how people cope with AI anxiety drew nearly 500 points and over 600 comments.",
+   "more": "The discussion, titled \"Ask HN: How do you deal with AI anxiety?\", drew 479 points and 606 comments on Hacker News, one of the site's more heavily discussed threads of the day.",
+   "item_ids": [
+    "hn:50890747"
+   ],
+   "items": [
+    {
+     "id": "hn:50890747",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Ask HN: How do you deal with AI anxiety?",
+     "url": "https://news.ycombinator.com/item?id=50890747",
+     "published": "2026-12-14T14:50:12+00:00",
+     "excerpt": "479 points, 606 comments. Discussion: https://news.ycombinator.com/item?id=50890747"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T14:50:12+00:00"
+  }
+ ]
+}
