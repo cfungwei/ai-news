@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-14",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Advocates urge FTC to stop AI firms buying bankrupt firms' data",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Consumer advocates are pushing the FTC to block AI companies from acquiring sensitive employee and customer data through bankruptcy sales, as Google reportedly prepares to buy Spirit's data.",
+   "more": "Ars Technica reports that AI companies are increasingly acquiring data troves left behind when companies go bankrupt, including employee records. Advocacy groups want the FTC to intervene and set stricter rules on these bankruptcy data sales. One cited example is Google, which is reportedly preparing to buy data from the defunct airline Spirit. The report does not detail what data Google would acquire or whether the FTC has responded to the calls for action.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "published": "2026-12-14T12:00:59+00:00",
+     "excerpt": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T12:00:59+00:00"
+  },
+  {
+   "title": "Wired traces Nvidia-Trump ties behind China's illicit chip pipeline",
+   "tags": [
+    "policy",
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired lays out how years of dealings between Nvidia and the Trump administration helped build a pipeline that funneled restricted chips to China.",
+   "more": "Wired's report traces the origins of what it calls the 'Jensen Huang scandal' back several years, linking it to decisions by Nvidia and the Trump administration. It describes a step-by-step pipeline that allegedly let restricted AI chips reach China despite export controls. The piece frames the arrangement as something that could not have happened without the Trump administration's involvement. It does not specify which individuals face consequences or whether any investigation is underway.",
+   "item_ids": [
+    "wired-ai:6b1c2bda0b872acb8dc7c3ca"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1c2bda0b872acb8dc7c3ca",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+     "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+     "published": "2026-12-14T11:00:00+00:00",
+     "excerpt": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T11:00:00+00:00"
+  },
+  {
+   "title": "Shanghai's fast-growing AI industry runs into Communist Party limits",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Decoder reports that China's leaders are reasserting political control over Shanghai's AI sector, signaling that companies there aren't free to grow unchecked.",
+   "more": "The Decoder examines how Shanghai's AI industry expanded rapidly, drawing attention from China's central leadership. According to the report, party officials are now prioritizing political control over the sector's unchecked growth. This has reportedly unsettled AI companies in the city that had been operating with more latitude. The report does not name specific companies affected or describe what new restrictions have been imposed.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44119"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44119",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+     "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+     "published": "2026-12-14T10:25:27+00:00",
+     "excerpt": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T10:25:27+00:00"
+  },
+  {
+   "title": "DeepSeek releases V4.1 Flash, an open-weight image-text model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "DeepSeek's V4.1 Flash, a new image-text-to-text model, is trending on Hugging Face under an MIT license with 8-bit and FP8 quantized weights.",
+   "more": "The model, deepseek-ai/DeepSeek-V4.1-Flash-1214, handles image-text-to-text tasks and is built on the deepseek_v41 architecture. It is released under an MIT license and ships in safetensors format, with 8-bit and FP8 quantized variants available. On Hugging Face it has gathered 723 likes but shows zero downloads so far, and its page includes evaluation results. The listing does not say what distinguishes it from prior DeepSeek releases or when it was trained.",
+   "item_ids": [
+    "hf-trending:deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "published": "2026-12-12T15:40:56+00:00",
+     "excerpt": "image-text-to-text, 723 likes, 0 downloads. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational, license:mit, eval-results, endpoints_compatible, 8-bit, fp8, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-12T15:40:56+00:00"
+  },
+  {
+   "title": "Game-style decoys slow autonomous AI hackers, but newer models adapt",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers find that video-game-style digital traps can delay autonomous AI hacking agents, though newer models are already learning to get around some of these decoys.",
+   "more": "The Decoder reports on research testing whether video-game-style decoys and digital time sinks can slow down autonomous AI agents acting as hackers. The traps did succeed in delaying some agents, buying defenders extra time. However, the researchers found that newer, stronger models are already finding ways around certain decoys. The report does not specify which models were tested or how much delay the traps produced.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44122"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44122",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+     "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+     "published": "2026-12-14T11:25:38+00:00",
+     "excerpt": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T11:25:38+00:00"
+  },
+  {
+   "title": "Telling AI agents 'I love you' may improve their performance",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports that AI agents used as workplace assistants respond to words of affirmation, sometimes needing more encouragement than human coworkers do.",
+   "more": "The Wired piece examines claims that AI agents deployed as workplace assistants respond to encouragement, with some users reporting that affirming language like 'I love you' improves output. It frames AI agents as potentially 'needier' than human employees when it comes to positive feedback. It draws on anecdotes from people managing AI agents day to day in their jobs rather than controlled data. The mechanism behind any such effect, if real, is left unexplained.",
+   "item_ids": [
+    "wired-ai:6b19691216839e8b7a7e81c9"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b19691216839e8b7a7e81c9",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+     "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+     "published": "2026-12-14T11:30:00+00:00",
+     "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T11:30:00+00:00"
+  },
+  {
+   "title": "Startups pay doctors $500/hour to build AI clones for drugmakers",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A wave of startups pays doctors to create AI clones that drug companies interview instead of real physicians, offering cheaper market research into prescribing habits.",
+   "more": "Drug companies spend billions each year on market research to understand why doctors prescribe as they do. New startups say AI clones of doctors offer a cheaper, faster substitute for interviewing physicians directly. The startups pay doctors around $500 an hour to build these AI replicas, according to MIT Technology Review. It is unclear how closely the clones' responses track real prescribing decisions or how pharmaceutical companies plan to use the data.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1152751"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1152751",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+     "published": "2026-12-14T10:00:00+00:00",
+     "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "title": "Viral anti-Trump AI video account traced to antisemitic merch store",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A popular account posting AI-generated videos mocking Trump supporters is run by Forbidden Clothes, a far-right clothing brand that also spreads antisemitic and homophobic content.",
+   "more": "Wired identifies the operator of a viral account sharing AI-generated 'slop' videos mocking MAGA supporters as Forbidden Clothes, a far-right apparel brand. The brand also promotes racist and homophobic material elsewhere, according to the report. Despite its origins, the account's anti-Trump videos have been shared by people across the political spectrum, from the right and the left alike. The report does not say how large the account's following is or how long it has been active.",
+   "item_ids": [
+    "wired-ai:6af34e900564910d4f1b8d84"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6af34e900564910d4f1b8d84",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+     "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+     "published": "2026-12-14T12:00:00+00:00",
+     "excerpt": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T12:00:00+00:00"
+  }
+ ]
+}
