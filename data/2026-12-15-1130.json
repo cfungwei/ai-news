@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-15",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Datasette adds 'extract columns' UI for refactoring tables",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison shared an unreleased alpha feature for Datasette, 'extract columns', which adds a UI for refactoring a denormalized table by pulling one or more columns into a separate foreign-key relationship table.",
+   "more": "The feature, covered in a linked pull request, builds a UI on top of the existing sqlite-utils 'extract' mechanism. Willison says he is evolving Datasette to add more features aimed at cleaning data, and that building UIs over sqlite-utils mechanisms is becoming a pattern across these new features. The feature is not yet in a public release, only in an alpha build.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "published": "2026-12-14T23:52:55+00:00",
+     "excerpt": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a tr"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T23:52:55+00:00"
+  },
+  {
+   "title": "Sarah Drasner: AI has changed the calculus for WebAssembly",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Developer Sarah Drasner argued that AI absorbs much of the toolchain and FFI friction that once kept teams away from WebAssembly, making WASM newly attractive for sandboxes and plugin systems, including ones for agent-generated code.",
+   "more": "Drasner said teams no longer need a Google-scale platform team to justify adopting WASM today. She pointed to plugin systems, edge compute, and multi-client shared logic as use cases now worth a fresh look. She specifically flagged sandboxes for agent-generated code as a reason the math on WASM has changed. Simon Willison featured the quote on his site under his recurring 'Quoting' series.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Sarah Drasner",
+     "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+     "published": "2026-12-14T23:01:10+00:00",
+     "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We U"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T23:01:10+00:00"
+  },
+  {
+   "title": "sqlite-utils 4.4 adds before_swap callback for table transforms",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "sqlite-utils 4.4 shipped with a before_swap= callback for table.transform() and table.extract(), letting developers inspect or modify a replacement table before it swaps in for the original.",
+   "more": "The callback was suggested by GPT-6.3 Astra to help resolve an edge case in the column-extraction feature Simon Willison is building for Datasette. The change is tracked as issue #1064 in the sqlite-utils repository. Willison published the release notes himself, tagging it as an 'annotated release note.'",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "sqlite-utils 4.4",
+     "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+     "published": "2026-12-14T22:41:58+00:00",
+     "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T22:41:58+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra draws praise for video and 3D generation",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed Hacker News post praised GPT-6.3 Astra as excelling at video creation and 3D modeling, drawing 227 points and more than 100 comments.",
+   "more": "The discussion, linked from Simon Willison's site, racked up 227 points and 101 comments on Hacker News. The excerpt available does not detail the specific capabilities demonstrated, beyond the claim that Astra performs strongly at video creation and 3D modeling.",
+   "item_ids": [
+    "hn:50899404"
+   ],
+   "items": [
+    {
+     "id": "hn:50899404",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "published": "2026-12-15T00:41:50+00:00",
+     "excerpt": "227 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=50899404"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:41:50+00:00"
+  },
+  {
+   "title": "New benchmark measures AI agents' progress on open physics problems",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenPhysics-Bench benchmarks autonomous AI agents on 50 physics research tasks, including 41 open problems, using programmatic verifiers to check whether agents make real progress beyond the published reference results.",
+   "more": "OpenPhysics-Bench, introduced via Hugging Face's Daily Papers, is a benchmark of 50 research tasks spanning seven subdomains of physics. Forty-one of those tasks are open research problems with no known optimal solution. Each task is tied to a research reference drawn from the literature or from verified results, and a programmatic verifier scores any further progress an agent makes beyond that reference. The paper says the benchmark has been validated, though the excerpt does not specify what methods or models were tested against it.",
+   "item_ids": [
+    "hf-papers:2612.18501"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18501",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+     "url": "https://huggingface.co/papers/2612.18501",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through do"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "Oracle says it's fully funded for AI buildout through 2030",
+   "tags": [
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Oracle pushed back on AI-bubble doubts, saying its AI infrastructure buildout is fully funded through 2030, even as its remaining performance obligations continue to outpace current revenue.",
+   "more": "TechCrunch reported that Oracle is pushing back against AI-bubble skepticism, stating the company is fully funded for its AI buildout through 2030. The report notes that Oracle's remaining performance obligations still illustrate a gap between its capital expenditures and its revenue.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198614"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198614",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "published": "2026-12-15T00:46:47+00:00",
+     "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:46:47+00:00"
+  }
+ ]
+}
