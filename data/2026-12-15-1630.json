@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-15",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Researchers unveil ArcheOne-3D, a 3D-native multimodal model for object grounding",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents ArcheOne-3D, a multimodal model built to ground objects in 3D space rather than 2D images, aiming to support systems that must interact with the physical world.",
+   "more": "Most existing multimodal large language models (MLLMs) are built around 2D image-language understanding, which the authors argue is insufficient for spatial intelligence systems that need to interact with the physical world. ArcheOne-3D is presented as a 3D-native MLLM that extends the MLLM paradigm beyond 2D images to ground object references directly in 3D space. The paper frames this as needed for systems where instructions must relate to objects' actual positions in the physical world, rather than just their appearance in a 2D image.",
+   "item_ids": [
+    "hf-papers:2612.19038"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.19038",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+     "url": "https://huggingface.co/papers/2612.19038",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language unde"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "OpenOCRv2 technical report details a 2.0-era open-source OCR system",
+   "tags": [
+    "research",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A technical report introduces OpenOCRv2, an updated open-source OCR system aimed at accurately and efficiently reading and localizing text across scenes, documents, and languages.",
+   "more": "The report argues that general vision-language models can hallucinate text, struggle to localize it accurately, and are hard to deploy on edge devices, while dedicated OCR systems like the first-generation OpenOCR are more efficient but limited in capability. OpenOCRv2 is pitched as the next generation of open-source OCR, aiming to combine accurate text recognition and location across scenes, documents, and languages. The excerpt indicates it is meant to support multiple recognition paradigms, though full technical details are not given here.",
+   "item_ids": [
+    "hf-papers:2612.19433"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.19433",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+     "url": "https://huggingface.co/papers/2612.19433",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are difficult to deploy on edge devices. Dedicated OCR systems such as the first-generation OpenOCR read text more efficiently but remain limited by their model capabilities. General OCR should support multiple recognition paradigms"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "Physion Labs unveils NexTron, a GPU-agnostic training engine for frontier models",
+   "tags": [
+    "research",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Physion Labs introduces NexTron, a training engine that keeps model states in host RAM rather than GPU memory, aiming to decouple model scale and training efficiency from GPU HBM capacity.",
+   "more": "NexTron is described as a GPU-agnostic training engine built on a RAM-centric architecture: persistent model states live in host RAM, while GPU high-bandwidth memory (HBM) only holds the working set needed for active computation. The authors frame this as breaking the usual link between model scale, training efficiency, and GPU memory capacity. The excerpt notes this separation enables larger batches, though the full extent of the benefit and any benchmark results are not included here.",
+   "item_ids": [
+    "hf-papers:2612.20313"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.20313",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+     "url": "https://huggingface.co/papers/2612.20313",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "Paper proposes AuxGeoWAM, geometry-based denoising for robot world action models",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "AuxGeoWAM adds auxiliary geometry denoising to world action models, aiming to better constrain the 3D positions of the gripper, object, and target during robotic manipulation learning.",
+   "more": "World action models (WAMs) learn robotic manipulation by jointly predicting visual outcomes and generating actions, but reconstructing scene appearance alone doesn't explicitly constrain the relative 3D positions of the gripper, the object being grasped, and the placement target. The paper notes that a depth error of just a few centimeters can cause a missed grasp or a misplaced object. It proposes using geometry as complementary supervision, while cautioning that studying this through estimated targets can conflate the benefit of the added supervision with ordinary reconstruction errors.",
+   "item_ids": [
+    "hf-papers:2612.21728"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.21728",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+     "url": "https://huggingface.co/papers/2612.21728",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "SENS paper proposes needs-driven synthetic data for self-evolving LLMs",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "The SENS method uses a model's post-RL copy to find its own capability gaps via token-level KL divergence, then synthesizes targeted training problems for iterative self-evolution.",
+   "more": "The paper argues that sustained LLM self-evolution needs training data that continually adapts to the model's current state, rather than relying on static corpora or manually increasing task difficulty. SENS (Self-Evolution via Needs-Driven Synthesis) uses a model's own post-RL copy to expose its capability gaps through token-level KL divergence, then synthesizes targeted problems within a fixed pipeline. The model then iterates its self-evolution using a combination of on-policy distillation (OPD) and reinforcement learning (RL). The excerpt cuts off before further results or benchmark comparisons are given.",
+   "item_ids": [
+    "hf-papers:2612.20551"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.20551",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+     "url": "https://huggingface.co/papers/2612.20551",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Sta"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "Study finds shared adversarial vulnerabilities across models from the same checkpoint",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Adversarial perturbations crafted on a public 'sibling' model adapted from the same checkpoint as a private target flip 55.9% of that target's correct decisions, versus 15.4% for a shared ancestor checkpoint.",
+   "more": "The paper notes that 'typed decision models' used for sensitive tasks like financial risk assessment are often built cheaply by adapting a handful of public backbone checkpoints, and argues this practice also makes them easy to attack. Its 'sibling attack' crafts adversarial image perturbations on a public model adapted from the same checkpoint as a private target model, without needing access to the target itself. Across six held-out targets, these sibling-crafted perturbations flipped 55.9% of initially correct decisions, compared with 15.4% for perturbations crafted from a shared ancestor checkpoint instead. The comparison suggests perturbations transfer more effectively between models sharing a recent adaptation lineage than between models only sharing a distant base checkpoint.",
+   "item_ids": [
+    "hf-papers:2612.16507"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.16507",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+     "url": "https://huggingface.co/papers/2612.16507",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared anc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "OpenAI's Skydive reportedly makes Realtime Computer Use 10x-26x faster",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News roundup highlights OpenAI's Skydive, said to make Realtime Computer Use 10x-26x faster, letting a user and the model operate the same Mac at the same time.",
+   "more": "The item is a roundup entry from Latent Space's AI News newsletter, titled \"OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use.\" The available excerpt only poses the framing question of what changes when a user and a model can use the same Mac at the same time, without giving further detail on how Skydive works or what benchmark produced the 10x-26x figure.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+     "published": "2026-12-15T07:03:53+00:00",
+     "excerpt": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T07:03:53+00:00"
+  }
+ ]
+}
