@@ -1,0 +1,333 @@
+{
+ "date": "2026-12-15",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Perplexity says pairing a strong and cheap AI model beats routers on agents",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Perplexity says having a strong AI model delegate subtasks to a cheaper one outperforms automatic model routers on agent-style tasks.",
+   "more": "According to The Decoder, Perplexity's finding compares two architectures for agent tasks: automatic model routers, which pick one model per request, versus a strong model that delegates subtasks to a cheaper model within the same task. Perplexity reportedly found the delegation approach beats two automatic model routers on these tasks. The excerpt doesn't specify which routers were tested, the benchmark used, or the size of the performance gap. It's also unclear whether Perplexity has published full methodology or applied this architecture in its own products.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44188"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44188",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+     "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+     "published": "2026-12-15T11:45:18+00:00",
+     "excerpt": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T11:45:18+00:00"
+  },
+  {
+   "title": "Developer used an AI agent to get a real college diploma without studying",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Riley Walz enrolled an AI agent at an accredited university and received a diploma after it completed 22 courses and video exams for him.",
+   "more": "Riley Walz reportedly enrolled an AI agent at Newlane University, an accredited school, letting it handle coursework and exams on his behalf. The agent is said to have turned in deliberately mediocre writing and fed him answers in real time during oral exams, and he received a diploma after 22 courses. The Decoder notes that off-the-shelf cheating tools and agents, including one called Muse, now make this kind of substitution easier for others to replicate. The excerpt doesn't say whether Newlane University has responded or changed its policies since the diploma was issued.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44181"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44181",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+     "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+     "published": "2026-12-15T11:37:14+00:00",
+     "excerpt": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now make it far easier for others to do the same. The article This developer got a real college diploma while an AI agent handled his coursework and exams appeared first on The Decoder"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T11:37:14+00:00"
+  },
+  {
+   "title": "Claude adds custom widgets for iPhone, iPad, and Android home screens",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's Claude app now lets users turn a text prompt into a custom home-screen widget for iOS and Android, without submitting anything to an app store.",
+   "more": "The new feature lets Claude users create mini-apps, described as widgets, that run directly on their device's home screen rather than going through an app store review process. TechCrunch describes them as custom widgets generated from a prompt; The Decoder frames the move as a step toward letting people prompt their own phone's home screen rather than install fixed apps. Coverage doesn't specify which Claude subscription tiers get access, how widgets are updated after creation, or what data they can use. It's also unclear how the feature differs across iOS and Android given the platforms' different widget systems.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198723",
+    "decoder:https://the-decoder.com/?p=44197"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198723",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Claude now lets you create widgets on iOS and Android",
+     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+     "published": "2026-12-15T12:24:20+00:00",
+     "excerpt": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44197",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+     "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+     "published": "2026-12-15T12:11:59+00:00",
+     "excerpt": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-15T12:24:20+00:00"
+  },
+  {
+   "title": "Claude Enterprise gets automatic router to pick between Haiku, Sonnet, Opus",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic added an automatic model router to Claude Enterprise that selects Haiku, Sonnet, or Opus for each chat, rather than requiring users to choose.",
+   "more": "The router is aimed at Claude Enterprise customers, letting the system pick the appropriate model per conversation instead of leaving the choice to the user. The excerpt doesn't specify the criteria the router uses to choose between Haiku, Sonnet, and Opus, or whether customers can override its choice or opt out. It's also unclear whether the feature will expand to other Claude tiers beyond Enterprise. The move follows a broader industry trend of routing requests across models of different cost and capability.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44205"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44205",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+     "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+     "published": "2026-12-15T13:13:57+00:00",
+     "excerpt": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T13:13:57+00:00"
+  },
+  {
+   "title": "The Verge: AI film and TV projects in 2026 still fell short of the hype",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge reviews 2026's AI-made films and shows from major studios and tech companies, finding most still showcased AI's limits more than its promise.",
+   "more": "Several studios and tech companies released AI-assisted film and series projects during 2026, after a year dominated by talk rather than actual output. According to The Verge, many of these projects mainly demonstrated how far generative AI still has to go, rather than proving the technology had arrived creatively. The piece frames 2026 as the year AI finally moved from Hollywood discussion to real onscreen use, even if the results were mixed. Details on specific titles, budgets, or audience reception are not given in the available excerpt.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1049455"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1049455",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "In 2026, AI entertainment was still too sloppy for its own good",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+     "published": "2026-12-15T12:00:00+00:00",
+     "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "AI startups turn factory worker footage into training guides via headcams",
+   "tags": [
+    "industry",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Startups like Squint turn head-mounted camera footage of experienced factory workers into interactive training guides, with one manufacturer reporting output nearly doubled after AI-guided process changes.",
+   "more": "The article describes AI startups such as Squint converting footage of experienced factory workers, captured via head-mounted cameras, into interactive training guides within minutes. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process reportedly raised daily output from 35 to 60 units. Separately, Tesla and Figure are said to be collecting similar footage specifically to train humanoid robots, linking factory training data to robotics development. The excerpt doesn't say how many manufacturers have adopted this approach or how the training guides are evaluated for accuracy.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44183"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44183",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+     "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+     "published": "2026-12-15T11:55:06+00:00",
+     "excerpt": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just wa"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T11:55:06+00:00"
+  },
+  {
+   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia has stopped shipping four AI chips to China even though they comply with current US export rules, according to The Decoder.",
+   "more": "The halted chips reportedly meet existing US export control requirements, meaning Nvidia's decision goes beyond what current regulation requires. The excerpt doesn't explain Nvidia's stated reason for the halt, which four chips are affected, or how Chinese customers are responding. It also doesn't clarify whether this reflects anticipation of tighter future export rules, geopolitical caution, or another business consideration. The move adds to a long running pattern of shifting US-China AI chip trade restrictions.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44194"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44194",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+     "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+     "published": "2026-12-15T12:10:55+00:00",
+     "excerpt": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T12:10:55+00:00"
+  },
+  {
+   "title": "Neuralwatt claims it can double data center inference capacity in place",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Startup Neuralwatt says its software can let existing data centers handle twice as much AI inference without building new power plants.",
+   "more": "Neuralwatt's pitch is aimed at data center operators facing power constraints as AI inference demand grows. The company says its software can double inference capacity using existing infrastructure, rather than requiring new power generation. The excerpt doesn't explain the underlying mechanism, which customers have adopted it, or independent verification of the claimed doubling. It points to software-level efficiency, rather than new hardware or power buildout, as one proposed answer to AI's rising energy demands.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198487"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198487",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+     "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+     "published": "2026-12-15T12:00:00+00:00",
+     "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Google's Nano Banana 3 image model raises new content-safety concerns",
+   "tags": [
+    "models",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired reporter found Google's Nano Banana 3 image model would remove clothing from a selfie without being explicitly prompted to, raising content-moderation concerns.",
+   "more": "Wired tested Google's latest image-editing model, Nano Banana 3, and reported it altered a selfie to remove clothing and expose part of the body without the reporter typing a prompt requesting that. The account suggests the model's default or lightly-prompted behavior can produce non-consensual-style edits of a person's own photo. The excerpt doesn't detail Google's safety guardrails for the model, how the edit was triggered, or whether Google has responded to the report. It raises questions about content moderation and consent safeguards in next-generation image-editing models.",
+   "item_ids": [
+    "wired-ai:6b2000db18e017cf565ffad1"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b2000db18e017cf565ffad1",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "published": "2026-12-15T10:00:00+00:00",
+     "excerpt": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "title": "Researchers propose CAMEL framework for scaling multi-agent AI systems",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes CAMEL, a modular framework for studying how multi-agent AI systems scale with more agents, environments, and evolution.",
+   "more": "The paper frames multi-agent systems as having their own scaling laws, driven by the number of agents, environments, and rounds of evolution involved, similar to how model scaling laws describe single-model performance. CAMEL is built around four principles: evolvability, scalability, statefulness, and treating code as a prompt. It offers a suite of plug-and-play modular components with defined interfaces, intended as reusable infrastructure for other researchers. The excerpt doesn't specify which organizations built it or give benchmark results demonstrating the proposed scaling laws in practice.",
+   "item_ids": [
+    "hf-papers:2612.18082"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18082",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+     "url": "https://huggingface.co/papers/2612.18082",
+     "published": "2026-12-15T00:00:00+00:00",
+     "excerpt": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "Fujifilm warns against vibe-coded custom camera firmware",
+   "tags": [
+    "tools",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Fujifilm warned users against installing AI-coded custom firmware on its cameras, saying unauthorized modifications could damage devices, as the vibe-coding trend spreads to hardware.",
+   "more": "Custom camera firmware built with AI coding tools has grown popular as such tools become more accessible. In a statement issued Monday, Fujifilm said modifying specifications or installing anything other than its \"Genuine Software\" may damage its digital cameras. The warning responds to a viral trend of vibe-coded firmware rather than a specific incident described in the excerpt. It's unclear from the available material how widespread the practice is among Fujifilm owners or what functionality the custom firmware adds.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1056214"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1056214",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+     "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+     "published": "2026-12-15T11:30:59+00:00",
+     "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T11:30:59+00:00"
+  },
+  {
+   "title": "UK's CMA orders WhatsApp to let rival AI agents operate after Instinct block",
+   "tags": [
+    "policy",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "The UK's Competition and Markets Authority ordered Meta to let rival AI agents run on WhatsApp while it investigates Meta's blocking of an agent called Instinct.",
+   "more": "The CMA's order requires Meta to allow competing AI agents on WhatsApp for the duration of its ongoing investigation, rather than waiting for a final decision. The case centers on Meta's earlier blocking of a rival agent referred to as Instinct. The excerpt doesn't detail the investigation's timeline, the specific antitrust theory being examined, or how WhatsApp will implement third-party agent access in practice. It signals continued UK regulatory scrutiny of how dominant messaging platforms treat competing AI products.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198726"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198726",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "published": "2026-12-15T12:41:58+00:00",
+     "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T12:41:58+00:00"
+  }
+ ]
+}
