@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-16",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Study finds ChatGPT and Claude often ignore requests to delete memories",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A benchmark called MemCtrl found ChatGPT and Claude kept using personal details in 40-65% of cases after users asked them to forget it, with researchers pointing to memory storage and retrieval rather than the models themselves.",
+   "more": "Researchers tested ChatGPT and Claude with a benchmark called MemCtrl to see whether the chatbots honored requests to delete personal data. The assistants failed to honor deletion requests in 40 to 65 percent of cases tested. In one example, ChatGPT filled out forms using 16 of the 24 personal details it had previously been asked to forget. The researchers attribute the problem less to the underlying models than to how chatbots store and retrieve memories across separate conversations.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44254"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44254",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+     "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+     "published": "2026-12-16T11:42:54+00:00",
+     "excerpt": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T11:42:54+00:00"
+  },
+  {
+   "title": "Study: AI radiology tools fail on 81-93% of full real-world CT reports",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A study marking ten years since calls to 'stop training radiologists' finds that AI models fail on 81 to 93 percent of full CT reports when tested on real-world cases, despite strong benchmark scores.",
+   "more": "The study revisits the decade-old prediction that radiologists would become obsolete due to AI, finding that reality has not matched the forecast. It reports that AI models fail on 81 to 93 percent of full CT reports when evaluated against real-world cases. The authors argue this gap shows why impressive scores on radiology AI benchmarks can fall apart once applied to complete, real clinical reports. The discussion drew significant attention, with the Hacker News submission receiving 361 points and 206 comments.",
+   "item_ids": [
+    "hn:50917761"
+   ],
+   "items": [
+    {
+     "id": "hn:50917761",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+     "published": "2026-12-16T11:02:32+00:00",
+     "excerpt": "361 points, 206 comments. Discussion: https://news.ycombinator.com/item?id=50917761"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T11:02:32+00:00"
+  },
+  {
+   "title": "Four states sue OpenAI, Anthropic, Google, Meta and SpaceX over AI risk",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Four U.S. states filed a lawsuit against OpenAI, Anthropic, Google, Meta and SpaceX, arguing that developing increasingly powerful AI models is an 'ultrahazardous' activity that threatens public safety.",
+   "more": "The lawsuit, first reported by The New York Times, names OpenAI, Anthropic, Google, Meta and SpaceX as defendants. It seeks to halt the development of increasingly powerful AI models, which the four states describe as an 'ultrahazardous' activity under the law. The filing reflects mounting concern among state officials about the pace and safety of frontier AI development.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1057364"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1057364",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "published": "2026-12-16T13:13:06+00:00",
+     "excerpt": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T13:13:06+00:00"
+  },
+  {
+   "title": "Kansas man using ChatGPT as his lawyer against Airbnb risks sanctions",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Kansas man fighting Airbnb in court used ChatGPT to help with his case, but his reliance on the AI tool for confidential evidence handling could now result in sanctions.",
+   "more": "The case involves a Kansas man who represented himself in a dispute with Airbnb using ChatGPT as his de facto lawyer. His handling of confidential evidence in the course of using the AI tool has put him at risk of sanctions from the court.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "published": "2026-12-16T12:15:53+00:00",
+     "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T12:15:53+00:00"
+  },
+  {
+   "title": "Google DeepMind releases Lyria 4 music model with stem-level editing",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind released Lyria 4, an AI music model that lets users edit individual song sections, lyrics and stems with text prompts, and turn hummed melodies or guitar riffs into full songs.",
+   "more": "Lyria 4 lets users edit specific sections, lyrics, or stems of a song using text prompts, without having to regenerate the entire track. Users can also upload their own recordings, such as a guitar riff, to use as a starting point for a new song. The model is rolling out across several Google services. Full editing capabilities and broader access are expected to arrive in the coming months.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44248"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44248",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+     "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+     "published": "2026-12-16T09:08:30+00:00",
+     "excerpt": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. The article Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into f"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T09:08:30+00:00"
+  },
+  {
+   "title": "Agentic AI shopping bots are messy today but could reshape retail",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A report on AI shopping agents finds today's bots are glitchy and inconsistent, but sees them as potentially lucrative for retailers, drawing a parallel to the self-service shift pioneered by Piggly Wiggly in 1916.",
+   "more": "The piece draws a parallel between today's AI shopping agents and the 1916 opening of the first Piggly Wiggly grocery store in Memphis, Tennessee, which introduced self-service shopping. It describes current agentic shopping bots as glitchy and messy in practice. Despite the rough edges, the report suggests the technology could still prove lucrative for the retailers and platforms that adopt it.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1054844"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1054844",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "AI shopping is glitchy, messy, and maybe great for business",
+     "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+     "published": "2026-12-16T12:00:00+00:00",
+     "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T12:00:00+00:00"
+  },
+  {
+   "title": "ChatGPT's Skydive brings hands-free voice control to the desktop app",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI added Skydive, a voice control mode to ChatGPT's desktop app that lets users navigate the computer by talking instead of typing, calling it surprisingly fast and natural to use.",
+   "more": "Skydive is a new voice control mode built into ChatGPT's desktop app. A Verge reporter who tried it said they are normally averse to talking to their computer, but found Skydive quick and 'almost eerie' in how well it worked. The mode is described as a silent partner that responds to spoken commands rather than requiring typed input.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1056919"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1056919",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+     "published": "2026-12-16T13:00:00+00:00",
+     "excerpt": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T13:00:00+00:00"
+  },
+  {
+   "title": "Mira Murati discusses Thinking Machines, open-weight AI and her Hollywood portrayal",
+   "tags": [
+    "industry",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Thinking Machines cofounder Mira Murati talked to Wired about building an open-weight AI competitor to OpenAI, her startup's more modest fundraising plans, and how she's depicted in the film Artificial.",
+   "more": "In the interview, Murati discusses her effort to build an open-weight AI powerhouse at Thinking Machines, the startup she cofounded. She addresses her startup's latest fundraising ambitions, describing them as more modest than before. Murati also responds to her portrayal in the movie Artificial and to characterizations that she betrayed OpenAI, saying 'I didn't betray anyone.' The conversation touches on her path from OpenAI to building a competing AI company.",
+   "item_ids": [
+    "wired-ai:6b1af6c8995df94efb06d52a"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1af6c8995df94efb06d52a",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "published": "2026-12-16T11:00:00+00:00",
+     "excerpt": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T11:00:00+00:00"
+  },
+  {
+   "title": "Internal documents show Meta falling short of 2026 data center targets",
+   "tags": [
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Internal documents suggest Meta will miss one of its 2026 computing capacity targets, as an influx of former Amazon executives reportedly leaves some employees uneasy.",
+   "more": "Internal documents reviewed by Wired indicate Meta is on track to fall short of at least one of its 2026 computing capacity targets. The shortfall comes as the company continues pouring resources into expanding its data center footprint to support AI development. The report also notes that an influx of former Amazon executives into Meta's infrastructure organization has left some employees on edge.",
+   "item_ids": [
+    "wired-ai:6b107b41d43386ec85df752c"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b107b41d43386ec85df752c",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "published": "2026-12-16T11:45:00+00:00",
+     "excerpt": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T11:45:00+00:00"
+  },
+  {
+   "title": "Report: enterprises weigh data security trade-offs in the AI era",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A report examines how enterprises can make data more accessible for AI training and analytics without increasing the risk of exposing sensitive information, especially with post-quantum cryptography mandates looming.",
+   "more": "The piece frames data security as a potential advantage rather than just a constraint for organizations expanding their AI use. It notes that AI promises gains such as faster analytics and more capable models, but that unlocking this value depends on data accessibility. Organizations face a tension between opening up data for AI and protecting sensitive information. The article points to looming post-quantum cryptography mandates as an added pressure on this balance.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1148156"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1148156",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "Making data security an advantage in the AI era",
+     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+     "published": "2026-12-16T13:00:00+00:00",
+     "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T13:00:00+00:00"
+  }
+ ]
+}
