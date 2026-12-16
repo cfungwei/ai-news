@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-16",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "360°-JEPA adapts visual encoders to panoramic images via latent prediction",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces 360°-JEPA, which adapts standard pretrained visual encoders to understand 360-degree panoramic images through self-supervised latent prediction, without labeled data.",
+   "more": "The method exploits the fact that on a sphere, camera rotation preserves each viewing direction's physical identity even as it deforms nonlinearly on the flat equirectangular grid used to represent panoramas. 360°-JEPA uses this exact ray correspondence to train encoders with a momentum-teacher setup that predicts latent representations rather than pixels. The goal is to let off-the-shelf visual encoders, not originally built for spherical geometry, master panoramic understanding with a simple training objective. The excerpt does not include benchmark results or comparisons to prior panoramic methods.",
+   "item_ids": [
+    "hf-papers:2612.22573"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.22573",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "360°-JEPA: Latent Prediction Is All You Need",
+     "url": "https://huggingface.co/papers/2612.22573",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher represe"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "Just-in-Time Worlds proposes an agentic world model that grows as users explore",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper proposes \"Just-in-Time Worlds,\" an agentic world model that generates new regions of a virtual world on demand as a user moves through it, rather than authoring the whole world in advance.",
+   "more": "The authors target a gap between video generation models, which render realistic detail but keep no persistent world state, and coding agents, which can maintain explicit state but can't practically model every surface and motion in real time. The proposed system is meant to build new regions before a user arrives, respond to interactions, and keep evolving areas outside the current view. The paper frames this as combining the strengths of generative video models with agentic, world-building systems. The excerpt does not detail the specific interface or evaluation used.",
+   "item_ids": [
+    "hf-papers:2612.22951"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.22951",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+     "url": "https://huggingface.co/papers/2612.22951",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "AV-DuplexBench benchmarks AI assistants on full-duplex audio-visual dialogue",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers release AV-DuplexBench, a benchmark for testing how AI assistants handle real-time, full-duplex audio-visual conversation, including when to change behavior and when to stay silent.",
+   "more": "The authors argue that existing benchmarks capture only partial interaction dynamics and lack a unified way to evaluate both behavioral change and preservation across assistant states. AV-DuplexBench is designed to measure how an assistant integrates incoming audio and visual streams to decide when to speak, listen, or hold its current state. It targets a known weak point in multimodal assistants meant for natural, humanlike interaction. The excerpt does not include specific model results or comparisons.",
+   "item_ids": [
+    "hf-papers:2612.11004"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11004",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+     "url": "https://huggingface.co/papers/2612.11004",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBenc"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "Sage Evolve open-sources a self-evolving post-training framework",
+   "tags": [
+    "research",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new open-source framework called Sage Evolve pairs model optimization with an independently evolving evaluation system, aiming to keep surfacing genuine capability gaps instead of relying on static benchmarks.",
+   "more": "The authors argue that sustaining self-evolving post-training depends less on training execution than on whether evaluation keeps surfacing real capability gaps, since static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. Sage Evolve uses a dual-loop architecture in which its evaluation component, Sage Atlas, evolves independently to continue steering training priorities. The excerpt does not specify which base models or benchmarks the framework has been tested on.",
+   "item_ids": [
+    "hf-papers:2612.24800"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.24800",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+     "url": "https://huggingface.co/papers/2612.24800",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of t"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "AI Science Navigator maps where AI could next advance scientific research",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new study introduces AI Science Navigator, a system for identifying research opportunities in scientific literature where AI progress has been limited so far.",
+   "more": "The authors note that AI has so far advanced science largely by solving predefined tasks, and set out to identify where it could make further progress instead. Across 24,349 question records spanning 24 fields, they found most existing research plans prioritized establishing conditions for learning and validation rather than directly applying AI. Among 5,261 records that met the study's \"AI readiness\" criteria and showed limited AI progress to date, 47.2% fell into a further category that the excerpt cuts off before describing.",
+   "item_ids": [
+    "hf-papers:2612.23625"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.23625",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Finding scientific opportunities for artificial intelligence",
+     "url": "https://huggingface.co/papers/2612.23625",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2%"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "Latent Space's AI News recaps GPT-6.3 reconstructing a shredded document",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News newsletter recaps a demonstration of GPT-6.3 reconstructing shredded documents, as part of its daily roundup of AI coverage from December 15, 2026.",
+   "more": "The post describes a demonstration involving four documents reconstructed in 20 minutes, with a follow-up question about what happens when some pieces are left out, suggesting a look at the model's robustness to incomplete input. The excerpt does not give further detail on the method, the documents used, or the results.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+     "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+     "published": "2026-12-16T05:10:37+00:00",
+     "excerpt": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T05:10:37+00:00"
+  },
+  {
+   "title": "InnovatorVL-v2 is a 9B multimodal model for scientific and industry use",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces InnovatorVL-v2, a dense 9-billion-parameter multimodal model built on Qwen3.5-9B-Base, trained to strengthen both general and scientific understanding for research and industrial applications.",
+   "more": "Its training pipeline centers on systematic curation of public multimodal corpora, combining data selection, instruction synthesis, mixture optimization, and token-level credit assignment. The authors use recursive self-improvement to guide data scoring and search for retention ranges during continued pretraining. The excerpt's description of the supervised fine-tuning stage is cut off before further detail. It is unclear from the excerpt whether the model's weights will be released publicly.",
+   "item_ids": [
+    "hf-papers:2612.21257"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.21257",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+     "url": "https://huggingface.co/papers/2612.21257",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, fai"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "Datasette 1.0a49 adds column extraction and an API explorer",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison released Datasette 1.0a49, adding a column-extraction feature for splitting data into foreign-key-linked tables, plus a new interactive API explorer and improved permission-check debugging.",
+   "more": "The release's headline feature, column extraction, lets users select one or more columns in a table and extract them into a separate table referenced by a foreign key. It also ships a new API explorer that can be tried directly from the release notes. Datasette now tracks the 200 most recent permission checks it performs, giving users with the right permissions a way to trace and debug access-control decisions. Datasette is an open-source tool for exploring and publishing data.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/16/datasette/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/16/datasette/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette 1.0a49",
+     "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+     "published": "2026-12-16T05:30:37+00:00",
+     "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the pe"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T05:30:37+00:00"
+  },
+  {
+   "title": "Meta launches Muse AI app in India after forcing Instinct off WhatsApp",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta is bringing its Muse AI app to India, available only on iOS at launch, following its earlier move to remove the Instinct app from WhatsApp.",
+   "more": "The India launch extends Muse to a major new market, though the iOS-only restriction means Android users there won't have access at launch. The excerpt does not specify what Muse does, why Meta removed Instinct from WhatsApp, or whether an Android release in India is planned.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3198325"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3198325",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "published": "2026-12-16T03:42:00+00:00",
+     "excerpt": "Muse app will be available only on iOS in India at launch"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T03:42:00+00:00"
+  },
+  {
+   "title": "TouchAtlas and TouchCompass bring tactile feedback into robot manipulation",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce TouchAtlas, a 32,081-trajectory vision-tactile-language-action dataset, and TouchCompass, a hierarchical model that closes the tactile feedback loop for contact-rich robotic manipulation.",
+   "more": "TouchAtlas spans 105 tasks and 26 contact behaviors, capturing diverse strategies and shared contact behaviors under different task constraints, with outcomes including success, recovery, partial success, and failure. TouchCompass is built to use tactile feedback at both the execution and prediction level within a world-action model. The work targets manipulation tasks where touch, not just vision, is critical to acting correctly on contact. The excerpt does not give benchmark comparisons against vision-only baselines.",
+   "item_ids": [
+    "hf-papers:2612.13532"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.13532",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+     "url": "https://huggingface.co/papers/2612.13532",
+     "published": "2026-12-16T00:00:00+00:00",
+     "excerpt": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction level"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T00:00:00+00:00"
+  }
+ ]
+}
