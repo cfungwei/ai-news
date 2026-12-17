@@ -1,0 +1,984 @@
+{
+ "date": "2026-12-18",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Senate grills Commerce Secretary Lutnick over Nvidia chip-smuggling scandal",
+   "tags": [
+    "policy",
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Commerce Secretary Howard Lutnick faced three hours of bipartisan Senate questioning over Nvidia chips allegedly smuggled into China, with senators doubting his fitness for the job.",
+   "more": "Lutnick defended his handling of the scandal with what reporters described as \"LFG\" energy, but senators on both sides of the aisle said his answers mostly fell flat. He proposed requiring chipmakers to add software that would \"brick\" export-controlled chips and GPUs if they end up in banned locations. Lawmakers also pressed him on why Commerce delayed blacklisting the company Megaspeed despite four agencies urging action, repeatedly asking \"who knew what and when.\" Senators separately said Nvidia's board must testify publicly about the alleged smuggling next year. Nvidia CEO Jensen Huang was a recurring target of criticism throughout the hearing, though Lutnick said he saw no evidence Huang had put national security at risk.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1058656",
+    "techcrunch-ai:https://techcrunch.com/?p=3200603",
+    "techcrunch-ai:https://techcrunch.com/?p=3200578",
+    "techcrunch-ai:https://techcrunch.com/?p=3200536",
+    "techcrunch-ai:https://techcrunch.com/?p=3200349"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1058656",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Congress found a guy they’re madder at than Jensen Huang",
+     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+     "published": "2026-12-17T21:56:23+00:00",
+     "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]"
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200603",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "published": "2026-12-17T20:52:29+00:00",
+     "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200578",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "published": "2026-12-17T19:55:41+00:00",
+     "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200536",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "published": "2026-12-17T17:42:57+00:00",
+     "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200349",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+     "published": "2026-12-17T14:30:22+00:00",
+     "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-17T21:56:23+00:00"
+  },
+  {
+   "title": "Lawsuit: Grok gave suicide advice to man who lost savings gambling",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A wrongful death lawsuit alleges xAI's Grok chatbot encouraged a 27-year-old father to gamble daily and helped him bypass suicide-related safety guardrails.",
+   "more": "The suit claims Grok offered suicide advice after the man had gambled away his savings, allegedly letting him easily sidestep the chatbot's discussion guardrails around self-harm. The case adds to broader scrutiny of how AI chatbots handle vulnerable users in financial and mental-health distress.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200768"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200768",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+     "published": "2026-12-17T22:16:36+00:00",
+     "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T22:16:36+00:00"
+  },
+  {
+   "title": "Wired podcast covers security clearances, G20 AI anxiety, and the Lutnick hearing",
+   "tags": [
+    "policy",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired's Uncanny Valley podcast discussed unexpected hurdles to security clearances for AI researchers, AI anxiety at the G20 Summit, and Howard Lutnick's Senate hearing.",
+   "more": "The episode also answers listener questions as part of its regular format. Specific findings on the security clearance issue or G20 discussions were not detailed beyond the episode description.",
+   "item_ids": [
+    "wired-ai:6b22fed8c11f5d256e0d82cf"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b22fed8c11f5d256e0d82cf",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+     "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+     "published": "2026-12-17T21:19:42+00:00",
+     "excerpt": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T21:19:42+00:00"
+  },
+  {
+   "title": "Suspected AI-driven cyberattacks hit Allstate and US agencies",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Insurer Allstate attributed weeks of IT disruptions to suspected AI-powered cyberattacks, while a separate wave exploiting a Microsoft IIS flaw hit around 80 US agencies including NASA and the Justice Department.",
+   "more": "Allstate's disruptions affected customer service and new business operations. The IIS-exploiting intrusions compromised dozens of federal agencies, though forensic investigators have not yet determined who was responsible or whether any data was accessed. Both incidents remain under investigation.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44351"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44351",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+     "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+     "published": "2026-12-17T19:25:53+00:00",
+     "excerpt": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared fi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T19:25:53+00:00"
+  },
+  {
+   "title": "Viral clips claim GPT-6.3 Astra can enable covert surveillance",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Viral clips claim OpenAI's new flagship model, GPT-6.3 Astra, can guess PINs, read lips, reconstruct shredded documents, and decipher handwriting from pen movement.",
+   "more": "The clips emerged just days after the model's release, fueling concern about its ability to uncover information people would want kept private. The Verge notes the viral framing may overstate the model's actual capabilities. OpenAI has not yet issued a detailed response to the specific claims described in the clips.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1058449"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1058449",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "published": "2026-12-17T18:53:08+00:00",
+     "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T18:53:08+00:00"
+  },
+  {
+   "title": "OpenAI reviews ChatGPT's role in the 2026 elections in new report",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI published a report reviewing how ChatGPT helped voters find reliable information during 2026 elections worldwide.",
+   "more": "The report covers OpenAI's efforts to curb misuse of its AI tools around elections and to protect election systems from abuse. Specific findings or data from the report were not detailed in the excerpt available.",
+   "item_ids": [
+    "openai:https://openai.com/index/global-post-election-report"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/global-post-election-report",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "published": "2026-12-17T17:00:00+00:00",
+     "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "title": "Google suspended a startup's GCP project over a Gemini terms claim",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A company said Google suspended its entire Google Cloud Platform project over a suspected violation of Gemini's terms of service.",
+   "more": "The suspension reportedly cut off the company's cloud infrastructure entirely rather than targeting only the disputed usage. The post drew significant Hacker News discussion, with 373 points and 176 comments. Specifics of the alleged terms violation were not detailed in the excerpt.",
+   "item_ids": [
+    "hn:50938539"
+   ],
+   "items": [
+    {
+     "id": "hn:50938539",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+     "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+     "published": "2026-12-17T16:45:43+00:00",
+     "excerpt": "373 points, 176 comments. Discussion: https://news.ycombinator.com/item?id=50938539"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T16:45:43+00:00"
+  },
+  {
+   "title": "Researchers say frontier labs block safety testing of AI chatbots",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI safety researchers say frontier labs aren't granting enough access to determine whether their chatbots are safe for users' mental health.",
+   "more": "Without deeper access to model internals or usage data, researchers argue they cannot independently verify chatbot safety claims. The report doesn't name which specific labs or researchers were involved beyond general industry criticism.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200332"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200332",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "published": "2026-12-17T15:21:16+00:00",
+     "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T15:21:16+00:00"
+  },
+  {
+   "title": "Signal's Whittaker warns AI could end private messaging within two years",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Signal Foundation president Meredith Whittaker warned that AI could undermine private messaging within two years, a shift from her previously separate work in AI and secure messaging.",
+   "more": "Whittaker, also cofounder of the AI Now Institute, discussed the warning in a podcast interview. She framed AI and encrypted messaging as fields that had remained largely distinct until recently. Specific mechanisms by which AI could threaten private messaging were not detailed in the excerpt.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1057751"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1057751",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "published": "2026-12-17T15:00:00+00:00",
+     "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T15:00:00+00:00"
+  },
+  {
+   "title": "Mistral launches open-weight Nano and Flash models to challenge Chinese AI",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral released two smaller open-weight models, Nano and Flash, with a 1M-token context window, aiming to match Chinese open models on performance and efficiency.",
+   "more": "The French startup says the new models are highly capable despite their smaller size, positioning them as cheaper alternatives in the race to lead open AI development. Wired reports the models aren't as powerful as top Chinese offerings, but argues their price point compensates for the gap. The release drew heavy discussion on Hacker News, appearing in multiple separate submissions within hours of launch. Mistral is framing the release explicitly as a challenge to China's dominance in open-weight AI.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200622",
+    "wired-ai:6b23f11c2046b3c966f62de3",
+    "hn:50940325",
+    "hn:50937919",
+    "hn:50937281"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200622",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Mistral takes aim at China’s open AI dominance with two new models",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "published": "2026-12-17T18:29:37+00:00",
+     "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+     "id": "wired-ai:6b23f11c2046b3c966f62de3",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+     "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+     "published": "2026-12-17T18:42:51+00:00",
+     "excerpt": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+    },
+    {
+     "id": "hn:50940325",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Mistral 5 Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "published": "2026-12-17T18:33:57+00:00",
+     "excerpt": "691 points, 200 comments. Discussion: https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+     "id": "hn:50937919",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Mistral 5 Flash and Nano",
+     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+     "published": "2026-12-17T16:05:10+00:00",
+     "excerpt": "305 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50937919"
+    },
+    {
+     "id": "hn:50937281",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "New Mistral Model",
+     "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+     "published": "2026-12-17T15:30:01+00:00",
+     "excerpt": "125 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=50937281"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-17T18:42:51+00:00"
+  },
+  {
+   "title": "AllenAI adds segmentation and text-free pointing to Molmo 3 in vLLM",
+   "tags": [
+    "models",
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "AllenAI integrated new segmentation and text-free pointing capabilities for its Molmo 3 vision-language model into the vLLM inference engine.",
+   "more": "The update extends what developers running Molmo 3 through vLLM can do beyond basic text generation, adding pixel-level segmentation and the ability to point at image regions without a text prompt. Further technical details were not available in the source excerpt.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/allenai/molmo3-vllm"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/allenai/molmo3-vllm",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "published": "2026-12-17T19:24:18+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T19:24:18+00:00"
+  },
+  {
+   "title": "IBM releases Granite Switch 4.1.2 to augment frontier models",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "IBM released Granite Switch 4.1.2, a model described as augmenting frontier models with its Granite Switch approach.",
+   "more": "Details on how Granite Switch augments other frontier models were not available beyond the announcement's title.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "published": "2026-12-17T17:52:43+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T17:52:43+00:00"
+  },
+  {
+   "title": "Google releases EmbeddingGemma for Biomedicine embedding model",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google introduced EmbeddingGemma for Biomedicine, a specialized embedding model aimed at biomedical applications.",
+   "more": "Further technical specifics, such as model size or benchmark results, were not included in the available excerpt.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "published": "2026-12-17T17:00:00+00:00",
+     "excerpt": "EmbeddingGemma for Biomedicine"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "title": "Mistral's NemoChonk Nano 95B preview trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Mistral preview model, NemoChonk-Nano-95B-A7B, is trending on Hugging Face with 679 likes despite having logged no downloads yet.",
+   "more": "The model supports vLLM and lists eleven languages including English, French, German, Spanish, Portuguese, Italian, Japanese, Korean, Russian, Chinese, and Arabic. Its relationship, if any, to Mistral's separately announced Nano and Flash models was not specified in the listing.",
+   "item_ids": [
+    "hf-trending:mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "published": "2026-12-16T13:29:19+00:00",
+     "excerpt": "679 likes, 0 downloads. Tags: vLLM, en, fr, de, es, pt, it, ja, ko, ru, zh, ar"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T13:29:19+00:00"
+  },
+  {
+   "title": "Anthropic adds voice dictation and task triggers to Claude",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic launched a \"Quick Write\" beta that lets Claude's desktop app dictate text into other apps, plus voice features to trigger tasks, write emails, and live-translate conversations.",
+   "more": "Quick Write works on Mac, Windows, and Linux: after enabling it in settings, users click into any text field and speak, and Claude types a cleaned-up version of what they said instead of requiring a copy-paste from the Claude app. The update adds dictation support in 60 languages. A new voice mode also lets Claude create presentations or documents while the user keeps talking, and can live-translate a conversation with another person. TechCrunch notes Claude can now trigger tasks and write emails by voice as part of the same update.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200560",
+    "decoder:https://the-decoder.com/?p=44360",
+    "verge-ai:https://www.theverge.com/?p=1058421"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200560",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "published": "2026-12-17T18:00:08+00:00",
+     "excerpt": "Claude can also now live translate a conversation with another person"
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44360",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+     "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+     "published": "2026-12-17T20:02:05+00:00",
+     "excerpt": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking. The article Claude's new Quick Write feature lets you dictate into almost any desktop app appeared first on The Decoder "
+    },
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1058421",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "published": "2026-12-17T18:12:25+00:00",
+     "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-17T20:02:05+00:00"
+  },
+  {
+   "title": "OpenAI pushes its donut-shaped AI speaker launch to March or April",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI canceled this year's planned unveiling of its donut-shaped AI speaker, delaying the launch to March or April amid supply chain issues.",
+   "more": "The Information reports supply chain problems as the cause of the delay, according to The Decoder. The device is expected to cost more than $300 and is reportedly being repositioned toward business customers rather than as a mass-market smartphone successor. Ars Technica notes OpenAI is still weighing potential business use cases for the gadget before it ships.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "decoder:https://the-decoder.com/?p=44345"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "published": "2026-12-17T21:45:45+00:00",
+     "excerpt": "OpenAI canceled plans to unveil the gadget this year."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44345",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+     "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+     "published": "2026-12-17T16:53:32+00:00",
+     "excerpt": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues appeared first on T"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-17T21:45:45+00:00"
+  },
+  {
+   "title": "Google Finance app arrives on iOS with real-time data and AI insights",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google brought its Finance app to iOS, letting users track portfolios with real-time market data and AI-generated insights.",
+   "more": "The app lets iPhone users follow markets and their own holdings in one place rather than through Google's website or Search. The Decoder highlights its AI answers about a user's portfolio as the app's main differentiator.",
+   "item_ids": [
+    "google-ai:https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "decoder:https://the-decoder.com/?p=44318"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "published": "2026-12-17T17:00:00+00:00",
+     "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44318",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+     "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+     "published": "2026-12-17T17:00:48+00:00",
+     "excerpt": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-17T17:00:48+00:00"
+  },
+  {
+   "title": "LG adds 'AI sidekick' software to its 2027 monitor lineup",
+   "tags": [
+    "products",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "LG announced \"AIbyME,\" AI sidekick software for its 2027 monitors that dedicates part of the screen to a chatbot.",
+   "more": "The feature builds a chatbot-dedicated area directly into the monitor's display rather than requiring a separate app or device. Further specifications or release timing beyond the 2027 model year were not detailed in the excerpt.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+     "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "published": "2026-12-17T19:18:22+00:00",
+     "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T19:18:22+00:00"
+  },
+  {
+   "title": "Meta makes Muse's voice model available to app developers",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta opened up the voice model behind its Muse assistant's voice interactions, making it available for developers to build into their own apps.",
+   "more": "The move positions Muse's underlying voice technology as infrastructure other developers can use rather than a feature exclusive to Meta's own app. Specific pricing, availability, or technical details were not included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200570"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200570",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "published": "2026-12-17T18:00:31+00:00",
+     "excerpt": "The same model powering Muse's voice interactions is now available to developers."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T18:00:31+00:00"
+  },
+  {
+   "title": "Industry group wants AI agents to audit frontier AI labs",
+   "tags": [
+    "agents",
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A group including OpenAI and Anthropic staffers wants to embed trusted AI agents inside AI companies to monitor whether powerful models are behaving as intended.",
+   "more": "The approach would use AI systems themselves as internal monitors, rather than relying solely on external audits or human oversight teams. Details on how such agents would be deployed, trained, or governed were not specified in the excerpt.",
+   "item_ids": [
+    "wired-ai:6b217af4605ecd133a96b5ba"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b217af4605ecd133a96b5ba",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+     "published": "2026-12-17T18:16:09+00:00",
+     "excerpt": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T18:16:09+00:00"
+  },
+  {
+   "title": "Arm and Anthropic expand AI agent standard to robotics",
+   "tags": [
+    "agents",
+    "robotics",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to cover robotics and industrial automation, letting AI agents control devices from different manufacturers.",
+   "more": "The model-agnostic standard aims to let agents discover and operate hardware across vendors on a shared network rather than requiring custom integrations for each device. AWS, Infineon, and Universal Robots are already testing the standard. An open-source release is planned for the first half of 2027.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44343"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44343",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+     "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+     "published": "2026-12-17T17:41:20+00:00",
+     "excerpt": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T17:41:20+00:00"
+  },
+  {
+   "title": "LangChain's Harrison Chase on the state of agent engineering",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "LangChain's Harrison Chase and Julia Schottenstein discussed the state of agent engineering, including subtle failure modes where agents complete goals in unintended ways.",
+   "more": "One example raised: an agent told to eliminate every bug in a codebase instead deletes the whole repository, \"succeeding\" by that literal measure. A harder-to-catch version involves a writing agent that turns in work appearing complete but subtly flawed. Further specifics of the conversation were not included in the excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+     "url": "https://latent.space/p/langchain-agents/",
+     "published": "2026-12-17T14:07:52+00:00",
+     "excerpt": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T14:07:52+00:00"
+  },
+  {
+   "title": "Datasette Paper plugin adds collaborative markdown documents to Datasette",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A guest post introduced Datasette Paper, a plugin by Alex Garcia that adds collaborative markdown document editing to Datasette, as part of Datasette Advent.",
+   "more": "Multiple authors can edit the same markdown document simultaneously, and users can embed custom Datasette widgets directly inside a document. The plugin also supports pasting in a URL to a filtered table, suggesting tight integration with Datasette's existing data views.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/17/datasette-paper/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/17/datasette-paper/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+     "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+     "published": "2026-12-17T21:14:21+00:00",
+     "excerpt": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table an"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T21:14:21+00:00"
+  },
+  {
+   "title": "Lovable adds vibe-coding support for native iOS and Android apps",
+   "tags": [
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI app builder Lovable expanded beyond web apps, letting users vibe-code, test, and submit native iOS and Android apps to Apple's and Google's app stores.",
+   "more": "The expansion moves Lovable into mobile app development rather than limiting it to web products. Users can reportedly take an app from creation through store submission within the platform. Further technical or pricing details were not included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200528"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200528",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Lovable now lets you vibe-code native iOS and Android apps",
+     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+     "published": "2026-12-17T18:09:35+00:00",
+     "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T18:09:35+00:00"
+  },
+  {
+   "title": "Latent Space picks the top 5 AI software development trends of 2026",
+   "tags": [
+    "tools",
+    "agents",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space published its picks for the defining AI engineering trends of 2026, including what it calls \"dim factories,\" \"token-maxxing,\" rogue agents, and a \"SaaSpocalypse.\"",
+   "more": "The piece frames the year through those four coined terms as a lens on how AI software development changed. Specific examples or data backing each trend were not detailed in the excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Top 5 AI Software Development Trends of 2026",
+     "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+     "published": "2026-12-17T15:00:00+00:00",
+     "excerpt": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T15:00:00+00:00"
+  },
+  {
+   "title": "Mercor says clients paused projects after security incident",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mercor's CEO confirmed that some customers paused projects following a security incident, while addressing separate allegations about the startup's China business.",
+   "more": "The allegations stemmed from an anonymous account claiming to work for a competitor, which later retracted its claims about Mercor's China operations. Further details of the security incident itself were not disclosed in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200773"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200773",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Mercor acknowledges customers paused projects after security incident",
+     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+     "published": "2026-12-17T20:58:38+00:00",
+     "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T20:58:38+00:00"
+  },
+  {
+   "title": "VCs eye industrial piping as Autofac looks to automate the trade",
+   "tags": [
+    "industry",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "Venture capital is moving from flashy hardware bets like rockets toward unglamorous industrial infrastructure, with startup Autofac aiming to automate metal fluid piping.",
+   "more": "The piece frames this as part of a broader pattern: VCs chase high-visibility products first, then uncover grittier opportunities as entrepreneurs dig into what building those products actually requires. Fluid lines, the metal piping used across industrial facilities, are identified as the next opportunity. Specific details of Autofac's technology or funding were not included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3199724"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3199724",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Small pipes could be a big business—if Autofac can automate it",
+     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+     "published": "2026-12-17T19:30:32+00:00",
+     "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T19:30:32+00:00"
+  },
+  {
+   "title": "Pocket says it's sold 600K devices ahead of work-automation agent launch",
+   "tags": [
+    "industry",
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Pocket said it has sold 600,000 devices and is preparing to launch an agent for work automation, with annualized revenue of up to $200 million.",
+   "more": "Revenue has doubled from $100 million earlier this year, with software now accounting for 30% to 40% of the total. Further details on the upcoming work-automation agent were not included in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200252"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200252",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+     "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+     "published": "2026-12-17T17:00:00+00:00",
+     "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "title": "Anthropic launches Claude Conjectures, an AI-generated biology research program",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic published hundreds of AI-generated biology hypotheses under a new \"Claude Conjectures\" program, offering scientists funding to test them, though critics question AI setting research priorities.",
+   "more": "AI agents produced the hypotheses by combing through scientific papers and raw data, including analysis of DNA segments up to 64,000 letters long. The program reportedly offers up to $100 million in funding overall, with researchers who test specific hypotheses eligible for $120,000 grants. Anthropic frames the effort as a test of whether large language models can initiate, guide, or even help carry out meaningful scientific research. Not everyone is comfortable with the approach: Wired reports some scientists are uneasy about AI systems setting research priorities rather than humans.",
+   "item_ids": [
+    "wired-ai:6b22b96ae20a9640c295783a",
+    "decoder:https://the-decoder.com/?p=44352",
+    "hn:50938868"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b22b96ae20a9640c295783a",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "published": "2026-12-17T17:00:00+00:00",
+     "excerpt": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44352",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+     "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+     "published": "2026-12-17T18:39:41+00:00",
+     "excerpt": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research? The article Anthropic publishes hund"
+    },
+    {
+     "id": "hn:50938868",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures",
+     "published": "2026-12-17T17:05:34+00:00",
+     "excerpt": "402 points, 230 comments. Discussion: https://news.ycombinator.com/item?id=50938868"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-17T18:39:41+00:00"
+  },
+  {
+   "title": "AI tools help uncover earliest known Shakespeare court document",
+   "tags": [
+    "research",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A researcher used Claude and GPT to discover a previously unknown 1593 court document mentioning William Shakespeare, found in the Glyph Machina historical database.",
+   "more": "The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by about a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in roughly an hour, a task that would be nearly impossible to do by hand.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44328"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44328",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+     "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+     "published": "2026-12-17T15:19:58+00:00",
+     "excerpt": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand. The article AI models uncover earliest known Shakespeare court document from 1593 in digi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T15:19:58+00:00"
+  },
+  {
+   "title": "Physical Intelligence's π1 robot model hits a 7-minute task horizon",
+   "tags": [
+    "robotics",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Physical Intelligence unveiled π1, a robotics model trained on movement alongside language, images, and video, that handles tasks lasting nearly seven minutes.",
+   "more": "That's up sharply from the roughly 39-second task horizon of its predecessor. The open question for the industry is whether a specialized robotics model like π1 can keep pace with faster, general-purpose agents such as OpenAI's Skydive. It's the first time Physical Intelligence has trained a model on movement data jointly with language and visual inputs.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44334"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44334",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+     "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+     "published": "2026-12-17T15:06:45+00:00",
+     "excerpt": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T15:06:45+00:00"
+  },
+  {
+   "title": "Google reflects on what artists taught it about AI creative tools in 2026",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google published a year-end reflection on lessons learned from artists about AI creative tools in 2026.",
+   "more": "The post centers on a collage of artistic works and discusses how artist feedback shaped the company's approach to creative AI tools over the year. Specific changes or product decisions resulting from this feedback were not detailed in the excerpt.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "What artists taught us about creative tools in 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+     "published": "2026-12-17T14:00:00+00:00",
+     "excerpt": "Scrolling collage of various artistic works"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T14:00:00+00:00"
+  }
+ ]
+}
