@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-17",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Meta's Muse agent adds image and video generation across its apps",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta expanded its Muse AI agent so users can generate images and video, not just text, and share the results across Meta's apps, ahead of an expected rise in AI-generated holiday content.",
+   "more": "Meta's Muse agent, previously limited to other tasks, can now also generate video in addition to images. Users can share this AI-generated content across Meta's various social media apps. TechCrunch's report frames the update as part of a broader expected rise in AI-generated content (\"AI slop\") over the holidays. No further technical details, such as the underlying model or rollout scope, were given in the available excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200114"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200114",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "published": "2026-12-17T01:09:22+00:00",
+     "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T01:09:22+00:00"
+  },
+  {
+   "title": "Show HN: 80-year-old builds a \"wisdom playground\" app with AI",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "An 80-year-old posted a Show HN for Wisdom Table, a web app described as a \"wisdom playground\" built with AI assistance, drawing 154 points and 34 comments.",
+   "more": "The Show HN post links to wisdomtable.ai, described by its creator as a \"wisdom playground\" built using AI. It gathered 154 points and 34 comments on Hacker News. No further description of the app's functionality is given in the fetched excerpt.",
+   "item_ids": [
+    "hn:50927560"
+   ],
+   "items": [
+    {
+     "id": "hn:50927560",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+     "url": "https://wisdomtable.ai/",
+     "published": "2026-12-16T23:02:25+00:00",
+     "excerpt": "154 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=50927560"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T23:02:25+00:00"
+  },
+  {
+   "title": "SteelmanLabs's Dexter-1-0.8B GUI-agent model trends on Hugging Face",
+   "tags": [
+    "models",
+    "agents",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "SteelmanLabs released Dexter-1-0.8B, an Apache-licensed fine-tune of H Company's Holo-3.1-0.8B vision-language-action model built for computer-use, browser-use, and GUI agent tasks. It's trending on Hugging Face with 574 likes and almost 3,000 downloads.",
+   "more": "Dexter-1-0.8B is a fine-tune of H Company's Holo-3.1-0.8B, a vision-language-action (VLA) model, released by SteelmanLabs under an Apache 2.0 license. Its Hugging Face tags list computer use, browser use, GUI agents, VLA, action, and robotics, pointing to use in autonomous interface-control tasks rather than plain text generation. The model has drawn 574 likes and 2,962 downloads, placing it among Hugging Face's trending models. No model card details, benchmarks, or training data are given beyond these tags.",
+   "item_ids": [
+    "hf-trending:SteelmanLabs/Dexter-1-0.8B"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:SteelmanLabs/Dexter-1-0.8B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: SteelmanLabs/Dexter-1-0.8B",
+     "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+     "published": "2026-12-10T13:37:26+00:00",
+     "excerpt": "robotics, 574 likes, 2962 downloads. Tags: safetensors, computer use, browser use, gui agents, vla, action, robotics, en, base_model:Hcompany/Holo-3.1-0.8B, base_model:finetune:Hcompany/Holo-3.1-0.8B, license:apache-2.0, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T13:37:26+00:00"
+  },
+  {
+   "title": "Latent Space: Dyno Therapeutics on building 'a GPU for biology'",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space interviewed Dyno Therapeutics cofounders Adrian Veres and Sam Sinai on using AI models to save biologists experiments, framing the company's approach as building a computational tool for biology.",
+   "more": "In the episode, Dyno Therapeutics cofounder Sam Sinai argues the most valuable thing an AI model can do for a biologist is save them an experiment. Sinai and cofounder Adrian Veres were roommates before founding the company together. The fetched excerpt cuts off while describing what the company has spent years building, so further specifics on Dyno's technology aren't available here.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+     "url": "https://latent.space/p/dyno/",
+     "published": "2026-12-17T02:22:56+00:00",
+     "excerpt": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T02:22:56+00:00"
+  },
+  {
+   "title": "Datasette Enrichments 0.7a0 adds Datasette Agent integration",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Datasette Enrichments plugin's 0.7a0 release moves its UI into a modal dialog matching Datasette's new design and adds integration with Datasette Agent, which can suggest and configure row enrichments.",
+   "more": "Datasette Enrichments lets users apply row-by-row transformations to a Datasette table, such as geocoding or regular-expression extraction. The 0.7a0 release, covered in the Datasette Advent Day 16 post, moves the enrichments interface into a modal dialog, mirroring how insert/update and alter-table actions already work in Datasette core. It also adds integration with Datasette Agent, so an agent can now suggest and configure which enrichments to run against a table. The release is tagged as part of Simon Willison's Datasette Advent series.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "datasette-enrichments 0.7a0",
+     "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "published": "2026-12-16T22:37:40+00:00",
+     "excerpt": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You can "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T22:37:40+00:00"
+  },
+  {
+   "title": "Ex-researchers allege OpenAI, Anthropic loosened AI safety under pressure",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Former OpenAI and Anthropic researchers gave sworn statements alleging commercial pressure, employee financial incentives, and competition weakened each company's ability to police its own AI safety practices.",
+   "more": "Former researchers at both OpenAI and Anthropic gave sworn statements alleging that commercial pressure, financial incentives for employees, and competitive pressure have undermined each company's ability to police its own AI safety practices. TechCrunch's report does not specify the researchers' names, the forum for the sworn statements, or which specific safety practices were affected beyond this general allegation.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200117"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200117",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "published": "2026-12-17T00:21:58+00:00",
+     "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:21:58+00:00"
+  },
+  {
+   "title": "HN thread vents frustration over unsolicited Claude-generated output",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News thread titled \"I don't want your goddamn Claude output\" drew 1,097 points and 493 comments, reflecting pushback against receiving unsolicited AI-generated content.",
+   "more": "The Hacker News submission links only to its own discussion page, with no separate article content given in the fetched excerpt. It reached 1,097 points and 493 comments, indicating strong engagement with the topic of unwanted AI-generated output. Beyond the title, no further detail of the discussion is available from the excerpt.",
+   "item_ids": [
+    "hn:50927814"
+   ],
+   "items": [
+    {
+     "id": "hn:50927814",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "I don't want your goddamn Claude output",
+     "url": "https://news.ycombinator.com/item?id=50927814",
+     "published": "2026-12-16T23:28:40+00:00",
+     "excerpt": "1097 points, 493 comments. Discussion: https://news.ycombinator.com/item?id=50927814"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T23:28:40+00:00"
+  }
+ ]
+}
