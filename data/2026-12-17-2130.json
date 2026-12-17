@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-17",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Google releases Gemini Live 1 and Duplex 1 voice models, tops speech index",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google launched Gemini Live 1 and Gemini Live Duplex 1, specialized voice models built on Gemini 4 Live; Duplex 1 drops strict turn-taking to process audio, video, and its own speech in parallel, putting it first on Artificial Analysis's Speech-to-Speech Index.",
+   "more": "Google released two specialized voice models, Gemini Live 1 and Gemini Live Duplex 1, both built on top of Gemini 4 Live. Duplex 1 abandons strict turn-taking, instead processing incoming audio and video alongside its own speech output in parallel. According to Artificial Analysis, that design puts Duplex 1 in first place on the Speech-to-Speech Index. Live 1 is aimed at production voice agents and supports more than 70 languages.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44317"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44317",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+     "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+     "published": "2026-12-17T11:56:38+00:00",
+     "excerpt": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeare"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T11:56:38+00:00"
+  },
+  {
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI generation models",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta released new versions of its AI media generation models, Muse Video 2 and Muse Image 2, though the brief announcement doesn't detail what's changed from the originals.",
+   "more": "Meta launched new versions of its media-generation models: Muse Video 2 and Muse Image 2. The announcement is brief and doesn't specify what improvements the new versions bring over their predecessors, Muse Video and Muse Image. It's also unclear whether the models are available broadly or to a limited set of users first. Pricing and platform availability aren't mentioned in the excerpt.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44306"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44306",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+     "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+     "published": "2026-12-17T09:33:28+00:00",
+     "excerpt": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T09:33:28+00:00"
+  },
+  {
+   "title": "Google's Gemini Titanium cybersecurity model finds 140 Chromium vulnerabilities",
+   "tags": [
+    "models",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News roundup reports Google used a frontier model, described as Gemini Titanium, for blue/red-team cybersecurity work, finding 140 previously unknown Chromium vulnerabilities; access is currently limited to approved partners.",
+   "more": "Latent Space's AI News roundup reports that Google used a model referred to as Gemini Titanium for frontier blue-team and red-team cybersecurity work. Using it, Google reportedly found 140 previously unknown vulnerabilities in Chromium. Access to the model or its findings is currently limited to approved partners. The excerpt is brief and doesn't specify Gemini Titanium's relationship to other Gemini models or when it might see wider release.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+     "published": "2026-12-17T08:45:17+00:00",
+     "excerpt": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T08:45:17+00:00"
+  },
+  {
+   "title": "Tsinghua researcher uses GPT-6.3 Astra to build theoretical Bitcoin crypto attack",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to build a theoretical attack on the elliptic curve cryptography securing Bitcoin, web traffic, and messaging apps. It's too slow for real use today, but both urge a swift move to post-quantum cryptography.",
+   "more": "A mathematician at Tsinghua University used OpenAI's GPT-6.3 Astra model to help develop a theoretical attack on elliptic curve cryptography, the scheme that underpins Bitcoin, most web traffic, and many messaging apps. The resulting approach is still far too slow to threaten real-world systems today. Experts quoted in the piece caution that AI assistance could help optimize and speed up such attacks over time. Both OpenAI and the researcher recommend moving quickly toward post-quantum cryptography as a precaution.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44325"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44325",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+     "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+     "published": "2026-12-17T12:47:00+00:00",
+     "excerpt": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryptio"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T12:47:00+00:00"
+  },
+  {
+   "title": "OpenAI's 'Dynamic Weird Machine Programming' lets AI adapt cyberattacks live",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI described a technique, Dynamic Weird Machine Programming, where its GPT-6 Cyber model adapts exploit code in real time to a target's memory state, succeeding on an NGINX vulnerability in every test run where a scripted exploit failed.",
+   "more": "OpenAI detailed Dynamic Weird Machine Programming, a technique that lets its GPT-6 Cyber model adjust exploit code on the fly to match a target system's live memory state during an active attack. In tests against an NGINX vulnerability, the AI-driven approach succeeded in every run, while a conventional, pre-written script failed. That gap suggests vulnerabilities previously considered hard to exploit reliably could become easier, more consistent targets as this kind of adaptive exploitation improves. The excerpt doesn't specify which other vulnerability classes were tested.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44300"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44300",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+     "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+     "published": "2026-12-17T12:03:01+00:00",
+     "excerpt": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on T"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T12:03:01+00:00"
+  },
+  {
+   "title": "AuraWorld gives coding agents a harness to self-evolve world models",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce AuraWorld, an agent harness that lets coding agents author executable world models as programs, then review and revise their own output to make it increasingly realistic over time.",
+   "more": "In code-driven world models, a coding agent writes a world as an executable program, and a video diffusion model turns coarse proxy videos from that program into realistic observations. AuraWorld extends this by giving the agent a harness to observe, critique, and revise the code it wrote, using its own coding and review skills. The goal is a world model that becomes more realistic and faithful to its intended design through iteration rather than a single generation pass. The paper does not specify which benchmarks or domains were used to test the self-evolving loop.",
+   "item_ids": [
+    "hf-papers:2612.26709"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.26709",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+     "url": "https://huggingface.co/papers/2612.26709",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve t"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "Nigerian creators monetize fake AI-generated celebrity gossip for clicks",
+   "tags": [
+    "policy",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports that accounts run by Nigerian creators use AI-generated 'slop' to spread fabricated celebrity stories for viral engagement and ad revenue, with one creator admitting discomfort and another shrugging off responsibility.",
+   "more": "Wired profiled creators based in Nigeria who run social accounts posting AI-generated, fabricated celebrity stories to drive viral engagement and advertising revenue. One creator told Wired he feels bad about the practice, while another said it isn't his problem that readers don't fact-check. The accounts are described as 'slop-driven,' using AI to produce content fast enough to generate rage-driven clicks. The excerpt doesn't specify which platforms host the accounts or how much money they make.",
+   "item_ids": [
+    "wired-ai:6b0edd19a9489647f7089ade"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0edd19a9489647f7089ade",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+     "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+     "published": "2026-12-17T11:45:00+00:00",
+     "excerpt": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T11:45:00+00:00"
+  },
+  {
+   "title": "Google pays $1B FTC settlement, will let schools opt out of AI search",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google agreed to pay $1 billion, the largest-ever US penalty for violating children's online privacy rules, after the FTC alleged it activated Gemini for under-13 accounts without parental consent; schools and parents can now choose an AI-free Search.",
+   "more": "Google will pay $1 billion to settle with the FTC, the largest-ever US penalty for violating children's online privacy rules. The FTC alleged that Google activated its Gemini chatbot for accounts belonging to children under 13 without obtaining parental consent. As part of the settlement, Google will let schools and parents opt into an AI-free version of Google Search. The excerpt doesn't detail the settlement's other terms or an implementation timeline.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44311"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44311",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+     "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+     "published": "2026-12-17T10:49:51+00:00",
+     "excerpt": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T10:49:51+00:00"
+  },
+  {
+   "title": "Reports: $1.2B Taiwan pipeline smuggled banned Nvidia Blackwell chips to China",
+   "tags": [
+    "policy",
+    "hardware",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Internal US documents reportedly show a smuggling network routed at least $1.2 billion of banned Nvidia Blackwell Ultra chips to China via Taiwan, while Commerce under Howard Lutnick went 13+ months without adding a company to its sanctions list.",
+   "more": "Internal US government documents reportedly show a smuggling network diverted at least $1.2 billion worth of AI chips, including Nvidia's export-banned Blackwell Ultra processors, to China by routing them through Taiwan. The reports say the US Commerce Department, under Secretary Howard Lutnick, went more than 13 months without adding a single company to its export sanctions list. Lutnick has dismissed the allegations as 'fake news' and is scheduled to testify before the Senate on Thursday. The excerpt doesn't name the companies or intermediaries allegedly involved in the pipeline.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44313"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44313",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+     "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+     "published": "2026-12-17T10:27:01+00:00",
+     "excerpt": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. The article Reports detail a $"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T10:27:01+00:00"
+  },
+  {
+   "title": "Banks warn customers they bear the risk when AI agents misuse their money",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Citibank, Bank of America, and JPMorgan Chase have updated policies saying customers—not the bank—are liable if an AI agent they authorize misuses account access, as agents gain more control over shopping and finances.",
+   "more": "Major US banks including Citibank, Bank of America, and JPMorgan Chase have added language to their customer policies warning that giving an AI agent access to an account voids the bank's responsibility for what that agent does. The warnings come as users increasingly grant agents access to shopping, bill pay, and other financial tasks. No clear legal framework yet assigns liability between banks, AI vendors, and users when an agent makes a costly mistake or is manipulated into one. The result is a gap where consumers may bear losses that neither the bank nor the agent's maker will cover.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1057810"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1057810",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "published": "2026-12-17T13:30:00+00:00",
+     "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T13:30:00+00:00"
+  },
+  {
+   "title": "Open-weight models had a breakout year, but they aren't open source software",
+   "tags": [
+    "open-source",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ars Technica's year-end review argues that open-weight AI models had a significant year, while noting that experts say they don't function like traditional open source software in terms of transparency or community control.",
+   "more": "Ars Technica reviewed how open-weight AI models gained prominence over the past year. The piece draws on experts who explain that, despite being called 'open,' these models differ from open source software: weights can be released without the training data, code, or methodology that let a community inspect or reproduce the work. That distinction matters for how much users can verify or build on a given model. The excerpt does not name which specific open models are discussed.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Open models had a moment this year: Here's what you need to know about them.",
+     "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+     "published": "2026-12-17T12:00:05+00:00",
+     "excerpt": "Experts explain why open models don’t work quite like open source software."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T12:00:05+00:00"
+  },
+  {
+   "title": "Couples therapists are turning to AI to help resolve relationship conflicts",
+   "tags": [
+    "products",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports a growing number of mental health practitioners are incorporating AI tools into couples therapy to help clients work through conflicts, even though the approach remains contentious among peers.",
+   "more": "Wired reports that a growing group of couples therapists is experimenting with AI tools as part of their practice. These practitioners believe that, used with the right guidance, AI can help clients work through relationship conflicts. The approach remains contentious within the mental health field, with the excerpt not detailing specific objections. The piece doesn't name which AI tools or platforms are being used in these sessions.",
+   "item_ids": [
+    "wired-ai:6b202fceeb28ddbf2f9a6e94"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b202fceeb28ddbf2f9a6e94",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+     "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+     "published": "2026-12-17T10:00:00+00:00",
+     "excerpt": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "title": "MIT Technology Review charts AI's 2026, from cyberattacks to Chinese catch-up",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "MIT Technology Review's year-end charts show AI being used for massive cyberattacks and hard math problems, AI improving itself, and power concentrating among a few countries and companies as China closes the gap with the US.",
+   "more": "MIT Technology Review published ten charts summarizing how AI changed over 2026. The charts cover AI being used to launch large-scale cyberattacks, to help solve difficult open problems in mathematics, and even to improve AI systems themselves. They also track how the AI boom has concentrated power among a small number of countries and companies. One trend highlighted is China rapidly catching up to the US in AI capability. The excerpt does not detail the specific data behind each chart.",
+   "item_ids": [
+    "mit-tr-ai:https://www.technologyreview.com/?p=1153367"
+   ],
+   "items": [
+    {
+     "id": "mit-tr-ai:https://www.technologyreview.com/?p=1153367",
+     "source": "mit-tr-ai",
+     "source_name": "MIT Technology Review AI",
+     "title": "These 10 charts show what changed in AI in 2026",
+     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+     "published": "2026-12-17T09:40:09+00:00",
+     "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T09:40:09+00:00"
+  }
+ ]
+}
