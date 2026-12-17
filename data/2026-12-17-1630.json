@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-17",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "New benchmark measures 'attention misalignment' in AI assistant replies",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce the User Attention Prediction task and a 40,375-turn benchmark testing whether AI models can anticipate what a user actually cares about in a reply, rather than burying it in extra content.",
+   "more": "The paper argues that AI assistants often produce on-topic responses padded with content outside the user's immediate focus, forcing users to sift through replies for what matters. This 'attention misalignment' creates communication friction and extra collaborative cost in multi-turn conversations. To study it, the authors built a large real-world benchmark that tests models against the explicit focus a user reveals in their follow-up reply. The excerpt does not specify which models were evaluated or how they performed.",
+   "item_ids": [
+    "hf-papers:2612.11568"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.11568",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+     "url": "https://huggingface.co/papers/2612.11568",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "Pull-Push vector quantization aims to fix misaligned VQ training signal",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes 'Pull-Push' vector quantization, arguing that the auxiliary losses current VQ tokenizers rely on are poorly aligned with the reconstruction loss they're meant to serve.",
+   "more": "Autoregressive image generators represent images as sequences of discrete tokens from a vector-quantized tokenizer, but because nearest-code assignment passes no gradient to the codebook, training needs separate codebook and commitment losses to pull codes and encoder features together. The authors find that the gradient from these auxiliary losses is poorly aligned with the actual reconstruction gradient, since it minimizes distance in encoder space rather than reconstruction error. The excerpt ends before describing the Pull-Push method's mechanism or results in detail.",
+   "item_ids": [
+    "hf-papers:2612.21769"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.21769",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+     "url": "https://huggingface.co/papers/2612.21769",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "Embodied-SafeWorld benchmark targets human-centric safety in embodied AI",
+   "tags": [
+    "research",
+    "robotics",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, Embodied-SafeWorld, evaluates embodied AI systems for human-centric safety, arguing existing safety tests focus too narrowly on robot motion and physical constraints.",
+   "more": "The paper contends that current safety evaluations for embodied AI emphasize machine-centric safety, such as robotic motion and physical limits, while overlooking the fact that physical compliance alone doesn't guarantee a robot is harmless in the real world. It argues safety also depends on the specific task and environment, not just the robot's own constraints. To address this, the authors propose extending evaluation toward human-centric safety, though the excerpt does not detail the benchmark's scenarios or scoring.",
+   "item_ids": [
+    "hf-papers:2612.21936"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.21936",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+     "url": "https://huggingface.co/papers/2612.21936",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric s"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "Study finds retaining video history can hurt streaming video understanding",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers find that for streaming video understanding, a simple baseline using only recent frames can match complex memory systems, and that retaining history creates a conflict with present-frame accuracy.",
+   "more": "Streaming video understanding requires multimodal large language models to answer queries over an unbounded video stream under a fixed memory budget, and most existing methods rely on compressing and retrieving historical information. The paper revisits this approach and finds that a simple baseline using only recent frames can match these more complex memory systems, calling into question how much historical memory actually helps. The authors say they uncover an intrinsic conflict between past and present: retaining visual history improves long-term understanding but appears to come at a cost elsewhere. The excerpt cuts off before describing their proposed fix, called complementary on-policy self-distillation.",
+   "item_ids": [
+    "hf-papers:2612.26075"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.26075",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+     "url": "https://huggingface.co/papers/2612.26075",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-te"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "PixVerse debuts Omni video model generating 90-second clips at 2K",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "PixVerse introduces PixVerse-Omni, which it describes as the first video model to natively generate 90-second clips at 2K resolution from text, images or multimodal references using one backbone.",
+   "more": "The model, called PixVerse Omni-One, handles both generation and editing without routing tasks to separate specialist models, and runs on what the paper calls the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, the system uses a technique the authors call Flow-Adaptive Sparse Attention to manage scale. The excerpt cuts off before detailing benchmark results or release plans.",
+   "item_ids": [
+    "hf-papers:2612.25958"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.25958",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+     "url": "https://huggingface.co/papers/2612.25958",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls w"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "BOXBOX benchmark tests whether agent harnesses can self-improve mid-run",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper and benchmark called PerfRace examines whether AI agent harnesses can optimize themselves during long, open-ended runs rather than only from offline training on reference answers.",
+   "more": "Automated harness optimization improves agents by learning from past trajectories and task feedback, but existing offline methods rely on reference answers to tune harnesses that are then reused on held-out tasks. The authors note that many real-world tasks are open-ended, and long runs surface new difficulties that an offline-optimized harness may not handle. PerfRace is introduced as a benchmark for long-running performance optimization of software projects, used to investigate recursive, self-improving harnesses under the name BOXBOX. The excerpt does not report how well this recursive approach performs against offline-tuned baselines.",
+   "item_ids": [
+    "hf-papers:2611.09218"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2611.09218",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+     "url": "https://huggingface.co/papers/2611.09218",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRace, a benchmark for long-running performance optimization of software projects, and investigate wheth"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "title": "Higgsfield co-founder details fast growth of AI video startup",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch profiles AI video startup Higgsfield, with its co-founder explaining what has driven the company's rapid growth and its plan to stay ahead of competitors.",
+   "more": "The piece is a profile of Higgsfield, framed around comments from its co-founder on the factors fueling the AI video startup's growth. The excerpt is limited to this framing and does not include specific figures on revenue, users, or funding, nor detail on the competitive moves it describes.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3199837"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3199837",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "How Higgsfield built a fast-growing business around AI video",
+     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "published": "2026-12-17T04:53:24+00:00",
+     "excerpt": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T04:53:24+00:00"
+  },
+  {
+   "title": "Blog post accusing Alpöge and Anthropic of 'anti-scientific' conduct draws HN debate",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A blog post titled \"Condemn Alpöge and Anthropic's anti-scientific behavior\" drew significant discussion on Hacker News, with 258 points and 227 comments.",
+   "more": "The item is a Hacker News submission of an opinion post criticizing a person named Alpöge and Anthropic over conduct the author calls anti-scientific. The excerpt available gives only the HN discussion metrics, 258 points and 227 comments, and does not state the specific claims or evidence behind the accusation.",
+   "item_ids": [
+    "hn:50930674"
+   ],
+   "items": [
+    {
+     "id": "hn:50930674",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+     "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+     "published": "2026-12-17T04:20:49+00:00",
+     "excerpt": "258 points, 227 comments. Discussion: https://news.ycombinator.com/item?id=50930674"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T04:20:49+00:00"
+  },
+  {
+   "title": "Cosmos-Latent-Policy turns video world model states into robot control",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new framework, Cosmos-Latent-Policy, trains robot control policies from the latent states of a video world model instead of generating full videos, aiming to cut training cost and inference lag.",
+   "more": "World-action models typically pair future-frame forecasting with robotic control, but relying on large video generators makes them costly to train and slow at inference because of iterative video synthesis. The authors' key insight is that the latent states conditioning a video world model's generator already carry the motion priors needed from a prompt, so a policy can use those states directly without generating video. Cosmos-Latent-Policy is presented as an efficient two-stage framework built on this idea, training a lightweight policy on top of the latent states; the excerpt does not give performance comparisons against full video-generation approaches.",
+   "item_ids": [
+    "hf-papers:2612.23913"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.23913",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+     "url": "https://huggingface.co/papers/2612.23913",
+     "published": "2026-12-17T00:00:00+00:00",
+     "excerpt": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightwe"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T00:00:00+00:00"
+  }
+ ]
+}
