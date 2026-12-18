@@ -4775,7 +4775,7 @@
    "up": 0
   }
  },
- "last_digest": "2026-12-18T08:32:40.072131+00:00",
+ "last_digest": "2026-12-18T13:32:53.431612+00:00",
  "seen": {
   "anthropic": [
    "anthropic:https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -5591,7 +5591,13 @@
    "decoder:https://the-decoder.com/?p=44318",
    "decoder:https://the-decoder.com/?p=44345",
    "decoder:https://the-decoder.com/?p=44328",
-   "decoder:https://the-decoder.com/?p=44334"
+   "decoder:https://the-decoder.com/?p=44334",
+   "decoder:https://the-decoder.com/?p=44389",
+   "decoder:https://the-decoder.com/?p=44377",
+   "decoder:https://the-decoder.com/?p=44384",
+   "decoder:https://the-decoder.com/?p=44374",
+   "decoder:https://the-decoder.com/?p=44368",
+   "decoder:https://the-decoder.com/?p=44365"
   ],
   "deepmind": [
    "deepmind:https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
@@ -6383,7 +6389,10 @@
    "hf-papers:2612.29132",
    "hf-papers:2612.22854",
    "hf-papers:2612.29037",
-   "hf-papers:2612.21694"
+   "hf-papers:2612.21694",
+   "hf-papers:2612.23279",
+   "hf-papers:2612.29160",
+   "hf-papers:2612.29408"
   ],
   "hf-trending": [
    "hf-trending:convaiinnovations/laya",
@@ -6509,7 +6518,8 @@
    "hf-trending:ukisai/Swift-Qwen4-35B-A3B",
    "hf-trending:deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "hf-trending:SteelmanLabs/Dexter-1-0.8B",
-   "hf-trending:mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   "hf-trending:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "hf-trending:mistralai/NemoChonk-Flash-422B-A24B-Preview"
   ],
   "hn": [
    "hn:49855018",
@@ -6866,7 +6876,8 @@
    "hn:50938868",
    "hn:50938539",
    "hn:50937919",
-   "hn:50937281"
+   "hn:50937281",
+   "hn:50948647"
   ],
   "import-ai": [
    "import-ai:https://importai.substack.com/p/import-ai-475-swarm-scaling-google",
@@ -8800,7 +8811,8 @@
    "verge-ai:https://www.theverge.com/?p=1058449",
    "verge-ai:https://www.theverge.com/?p=1058421",
    "verge-ai:https://www.theverge.com/?p=1057751",
-   "verge-ai:https://www.theverge.com/?p=1058774"
+   "verge-ai:https://www.theverge.com/?p=1058774",
+   "verge-ai:https://www.theverge.com/?p=1059029"
   ],
   "wired-ai": [
    "wired-ai:6abbb69b2122500d82924ae7",
@@ -9033,30 +9045,33 @@
    "wired-ai:6b22fed8c11f5d256e0d82cf",
    "wired-ai:6b23f11c2046b3c966f62de3",
    "wired-ai:6b217af4605ecd133a96b5ba",
-   "wired-ai:6b22b96ae20a9640c295783a"
+   "wired-ai:6b22b96ae20a9640c295783a",
+   "wired-ai:6b2030428a6c569821c441ef",
+   "wired-ai:6b0dfa4adfab7708b43a466b",
+   "wired-ai:6b206c17af16525736942632"
   ]
  },
  "source_ok": {
-  "anthropic": "2026-12-18T08:32:40.072131+00:00",
-  "ars-ai": "2026-12-18T08:32:40.072131+00:00",
-  "decoder": "2026-12-18T08:32:40.072131+00:00",
-  "deepmind": "2026-12-18T08:32:40.072131+00:00",
-  "google-ai": "2026-12-18T08:32:40.072131+00:00",
-  "hf-blog": "2026-12-18T08:32:40.072131+00:00",
-  "hf-papers": "2026-12-18T08:32:40.072131+00:00",
-  "hf-trending": "2026-12-18T08:32:40.072131+00:00",
-  "hn": "2026-12-18T08:32:40.072131+00:00",
-  "import-ai": "2026-12-18T08:32:40.072131+00:00",
-  "latent-space": "2026-12-18T08:32:40.072131+00:00",
+  "anthropic": "2026-12-18T13:32:53.431612+00:00",
+  "ars-ai": "2026-12-18T13:32:53.431612+00:00",
+  "decoder": "2026-12-18T13:32:53.431612+00:00",
+  "deepmind": "2026-12-18T13:32:53.431612+00:00",
+  "google-ai": "2026-12-18T13:32:53.431612+00:00",
+  "hf-blog": "2026-12-18T13:32:53.431612+00:00",
+  "hf-papers": "2026-12-18T13:32:53.431612+00:00",
+  "hf-trending": "2026-12-18T13:32:53.431612+00:00",
+  "hn": "2026-12-18T13:32:53.431612+00:00",
+  "import-ai": "2026-12-18T13:32:53.431612+00:00",
+  "latent-space": "2026-12-18T13:32:53.431612+00:00",
   "localllama": "2026-11-17T16:38:55.241696+00:00",
-  "meta-ai": "2026-12-18T08:32:40.072131+00:00",
-  "mistral": "2026-12-18T08:32:40.072131+00:00",
-  "mit-tr-ai": "2026-12-18T08:32:40.072131+00:00",
-  "openai": "2026-12-18T08:32:40.072131+00:00",
-  "simonw": "2026-12-18T08:32:40.072131+00:00",
-  "techcrunch-ai": "2026-12-18T08:32:40.072131+00:00",
-  "verge-ai": "2026-12-18T08:32:40.072131+00:00",
-  "wired-ai": "2026-12-18T08:32:40.072131+00:00"
+  "meta-ai": "2026-12-18T13:32:53.431612+00:00",
+  "mistral": "2026-12-18T13:32:53.431612+00:00",
+  "mit-tr-ai": "2026-12-18T13:32:53.431612+00:00",
+  "openai": "2026-12-18T13:32:53.431612+00:00",
+  "simonw": "2026-12-18T13:32:53.431612+00:00",
+  "techcrunch-ai": "2026-12-18T13:32:53.431612+00:00",
+  "verge-ai": "2026-12-18T13:32:53.431612+00:00",
+  "wired-ai": "2026-12-18T13:32:53.431612+00:00"
  },
  "telegram_offset": 115081541,
  "telegram_sent": "2026-12-18-1630",

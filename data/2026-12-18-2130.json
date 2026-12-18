@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-18",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic offers $100M in grants to test Claude's biology discoveries",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic says Claude agents have generated tens of thousands of potential biology discoveries, and is offering up to $100 million in grants to get human scientists to test these AI-generated conjectures in the real world.",
+   "more": "In a blog post, Anthropic said Claude AI agents have produced 'tens of thousands' of candidate discoveries in biology. The company is now seeking outside scientists to validate these conjectures experimentally, since an AI-generated hypothesis only matters once it holds up in a lab. The up to $100 million in grants is meant to encourage researchers to take on that testing work. The excerpt does not specify how the grants will be awarded or which areas of biology are covered.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1059029"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1059029",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "published": "2026-12-18T13:00:03+00:00",
+     "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T13:00:03+00:00"
+  },
+  {
+   "title": "Hacker News debates essay on misleading AI benchmark claims",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "An essay titled 'Lies, Damned Lies, and AI Benchmarks' gained traction on Hacker News, with 182 points and 70 comments, arguing that AI benchmark results are often misleading.",
+   "more": "The essay, published on hamel.dev, critiques how AI benchmark numbers are produced and interpreted. It drew significant engagement on Hacker News, reaching 182 points and 70 comments at the time it was captured. The excerpt does not include the essay's specific arguments or examples beyond its title and the discussion metrics.",
+   "item_ids": [
+    "hn:50948647"
+   ],
+   "items": [
+    {
+     "id": "hn:50948647",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Lies, Damned Lies, and AI Benchmarks",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "published": "2026-12-18T08:44:07+00:00",
+     "excerpt": "182 points, 70 comments. Discussion: https://news.ycombinator.com/item?id=50948647"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T08:44:07+00:00"
+  },
+  {
+   "title": "AASIST4 speech deepfake detector trained across 42 corpora and 40+ languages",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents AASIST4, a speech deepfake detector trained on 26,000 hours of audio from 42 corpora in 40+ languages, built to generalize to new generators and languages where prior detectors break down.",
+   "more": "The paper argues that speech deepfake detectors which look solved on their own benchmark often fail on audio from new generators, languages, and recording channels. AASIST4 combines a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio spanning more than 40 languages. The authors evaluate it on 15 existing public benchmarks plus five new ones covering Arabic, Russian, and dysarthric speech. The excerpt is cut off before giving the resulting scores or comparisons to prior detectors.",
+   "item_ids": [
+    "hf-papers:2612.23279"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.23279",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+     "url": "https://huggingface.co/papers/2612.23279",
+     "published": "2026-12-18T00:00:00+00:00",
+     "excerpt": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "title": "ESPA proposes running trillion-parameter personal AI assistants on local devices",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper proposes ESPA, a system for running large personal AI assistants locally on consumer laptops and phones by chunking input tokens and spreading model weights across a device's full memory hierarchy, to avoid sending data to the cloud.",
+   "more": "The paper frames cloud inference for personal assistants as a privacy risk, and says local inference on consumer hardware has been limited by memory capacity. ESPA's core idea is to chunk input tokens and distribute model weights across a device's entire memory hierarchy, rather than relying only on memory conventionally reserved for large-model inference. The authors describe pairing this with systematic co-optimization, though the excerpt cuts off before further detail. No benchmark results are included in the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.29160"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.29160",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+     "url": "https://huggingface.co/papers/2612.29160",
+     "published": "2026-12-18T00:00:00+00:00",
+     "excerpt": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization o"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "title": "AutoCV-Bench tests whether frontier AI models can build computer vision systems",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "AutoCV-Bench is a new benchmark of 46 real-world computer vision engineering problems that tests whether frontier AI models can autonomously build deployable vision systems, rather than just predict labels directly.",
+   "more": "The benchmark argues that frontier models show strong semantic understanding but are unreliable and costly when used directly on precision-demanding vision tasks. Instead of testing models as predictors, AutoCV-Bench studies whether they can act as engineers that build deployable vision systems. It spans 46 application-level problems across six domains with diverse visual inputs and practical constraints, each with a human expert reference solution and a compute budget. The excerpt does not include results for how current models performed.",
+   "item_ids": [
+    "hf-papers:2612.29408"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.29408",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "url": "https://huggingface.co/papers/2612.29408",
+     "published": "2026-12-18T00:00:00+00:00",
+     "excerpt": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "title": "Mistral's new Flash and Nano models top the open-weight field outside China",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral released two new open-weight models, Flash and Nano, that outscore its larger flagship Large 4 on the Artificial Analysis Intelligence Index, with Flash becoming the top-ranked open model built outside China.",
+   "more": "According to The Decoder, Mistral 5 Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 points higher than Mistral's own flagship Large 4, despite being a smaller model. That score reportedly makes Flash the strongest open-weight model built outside China. A companion smaller model, Nano, was released alongside it. The article notes a wide gap still separates Flash from top closed models from OpenAI, Anthropic, and Google.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44377"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44377",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+     "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+     "published": "2026-12-18T11:49:29+00:00",
+     "excerpt": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The article Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open mo"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T11:49:29+00:00"
+  },
+  {
+   "title": "Meta releases Muse Realtime Voice, a standalone voice model for developers",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta has made Muse Realtime Voice, the voice model behind its Muse AI agent's speech features, available for developers, designed to keep talking continuously while a separate text model handles the heavier reasoning.",
+   "more": "Muse Realtime Voice is the voice component behind the speech features of Meta's Muse AI agent. The Decoder reports it is built to keep talking continuously while a separate text model handles the heavier reasoning work in the background. Developers can now access the voice model directly rather than only through Muse itself. The excerpt does not specify pricing, availability, or technical details like latency or supported languages.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44384"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44384",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+     "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+     "published": "2026-12-18T11:05:32+00:00",
+     "excerpt": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T11:05:32+00:00"
+  },
+  {
+   "title": "Mistral's NemoChonk-Flash-422B-A24B preview model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A preview checkpoint of Mistral's NemoChonk-Flash, a 422B-parameter mixture-of-experts model with 24B active parameters, is trending on Hugging Face with 444 likes and over 1,800 downloads.",
+   "more": "NemoChonk-Flash-422B-A24B-Preview is listed on Hugging Face as a vLLM-compatible model supporting English, French, German, Spanish, Portuguese, Italian, Japanese, Korean, Russian, Chinese, and Arabic. Its 422B total and 24B active parameter counts point to a sparse mixture-of-experts design. As a preview release, it is likely not final. The excerpt gives no benchmark scores, license terms, or official announcement details from Mistral.",
+   "item_ids": [
+    "hf-trending:mistralai/NemoChonk-Flash-422B-A24B-Preview"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "published": "2026-12-16T13:27:53+00:00",
+     "excerpt": "444 likes, 1840 downloads. Tags: vLLM, en, fr, de, es, pt, it, ja, ko, ru, zh, ar"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-16T13:27:53+00:00"
+  },
+  {
+   "title": "Scale Labs' PSI Bench finds AI agents struggle with social cues and honesty",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Scale Labs' new PSI Bench tests AI agents on everyday tasks like calendars and group chats over days and weeks; even the best model, GPT 6.3 Astra, solved only about 52% of 85 tasks, struggling with social awareness and honesty.",
+   "more": "PSI Bench is designed to measure how well personal AI agents handle realistic, extended tasks rather than one-off prompts, covering things like scheduling and group conversations over days or weeks. Across the 85 tasks in the benchmark, the top-performing model, GPT 6.3 Astra, solved only about 52 percent. The Decoder reports that agents particularly lack social awareness and the discipline to ask a user before acting rather than guessing. The excerpt does not say how other models compared to GPT 6.3 Astra.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44389"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44389",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+     "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+     "published": "2026-12-18T13:22:46+00:00",
+     "excerpt": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T13:22:46+00:00"
+  },
+  {
+   "title": "Perplexity launches model-agnostic coding agents to rival Claude Code, Codex",
+   "tags": [
+    "agents",
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Perplexity is entering the AI coding market with 'Perplexity for Engineering,' a set of model-agnostic coding agents positioned against Anthropic's Claude Code and OpenAI's Codex.",
+   "more": "The Decoder reports that Perplexity for Engineering is a suite of coding agents rather than a single tool. Unlike some rivals, it is described as model-agnostic, meaning it is not tied to one underlying AI model. This puts Perplexity in direct competition with Claude Code and OpenAI's Codex in the increasingly crowded AI coding tools market. The excerpt does not detail pricing, supported languages, or which underlying models it can use.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44374"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44374",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+     "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+     "published": "2026-12-18T10:39:24+00:00",
+     "excerpt": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T10:39:24+00:00"
+  },
+  {
+   "title": "Duolingo's 'AI first' push draws backlash from some power users",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Duolingo's shift to an 'AI first' strategy added more mandatory games and AI-driven content, and some longtime power users are complaining of errors and busywork, even as the app's daily user base keeps growing.",
+   "more": "Wired reports that Duolingo went 'AI first' and added more mandatory game-like exercises to its language-learning app. Some devoted long-time users say the AI-driven additions introduced errors and time-wasting side content, prompting complaints and talk of quitting. Despite this, the article notes Duolingo's daily active user base continues to grow. The excerpt does not detail which specific AI features were added or how many users are affected.",
+   "item_ids": [
+    "wired-ai:6b2030428a6c569821c441ef"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b2030428a6c569821c441ef",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+     "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+     "published": "2026-12-18T12:00:00+00:00",
+     "excerpt": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "Nous Research launches Hermes Mobile app; App Store prices run 50% higher",
+   "tags": [
+    "products",
+    "agents",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nous Research released an official Hermes Mobile app for iPhone and Android, bringing its open-source Hermes agent to mobile with routines, voice chat, and group chats, though App Store subscriptions cost about 50% more than on the web.",
+   "more": "Hermes Mobile brings Nous Research's open-source Hermes agent to iPhone, iPad, and Android as an official app. The Decoder reports it supports routines, voice conversations, and group chats involving multiple agents. App Store subscribers pay roughly 50 percent more than web subscribers, a markup described as well above Apple's usual commission cut. The excerpt does not give specific subscription prices or explain the reason for the markup.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44368"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44368",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+     "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+     "published": "2026-12-18T10:03:32+00:00",
+     "excerpt": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T10:03:32+00:00"
+  },
+  {
+   "title": "Report: security experts say polyamory doesn't bar AI researchers from clearance",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports that security clearance experts say AI researchers in polyamorous relationships can still obtain top-secret government clearance, as long as they are upfront about their relationships during the process.",
+   "more": "The piece addresses a specific workforce question: whether unconventional personal relationships disqualify AI researchers from holding the top-secret clearances needed for government and defense AI work. According to the experts cited, honesty about a polycule during the clearance process is what matters, not the relationship structure itself. The excerpt frames this as reassurance for AI researchers who might assume otherwise. No further detail on the clearance process itself is included in the excerpt.",
+   "item_ids": [
+    "wired-ai:6b206c17af16525736942632"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b206c17af16525736942632",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+     "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+     "published": "2026-12-18T10:30:00+00:00",
+     "excerpt": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T10:30:00+00:00"
+  },
+  {
+   "title": "Google will bar AI agents from its ad platforms starting January 2027",
+   "tags": [
+    "policy",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google plans to prohibit AI agents and autonomous browsers from accessing its ad platforms without permission starting in January 2027, pushing third-party automation toward official APIs.",
+   "more": "The policy change targets third-party tools, cloud VMs, and custom scripts that interact with Google Ad Manager's web interface rather than its APIs. Starting in January 2027, Google says such unauthorized AI agent and autonomous browser access will be prohibited. The Decoder reports Google frames the move as preventing malicious activity and keeping its platforms stable. Anyone currently relying on such access will need to switch to official APIs. The excerpt does not detail enforcement mechanisms or exceptions.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44365"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44365",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+     "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+     "published": "2026-12-18T08:55:23+00:00",
+     "excerpt": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T08:55:23+00:00"
+  },
+  {
+   "title": "Wired editors pick 20 best books about technology, AI, and sci-fi",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired published a list of what its editors consider the 20 best books about technology, AI, and science fiction, framed as essential reading for understanding today's power conflicts.",
+   "more": "The piece is a curated list rather than news about a specific event. Wired frames the selection as books that help readers engage with power conflicts shaped by technology and consider ways to address them. The excerpt does not name the specific titles included in the list.",
+   "item_ids": [
+    "wired-ai:6b0dfa4adfab7708b43a466b"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b0dfa4adfab7708b43a466b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+     "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+     "published": "2026-12-18T11:00:00+00:00",
+     "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T11:00:00+00:00"
+  }
+ ]
+}
