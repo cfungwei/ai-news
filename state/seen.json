@@ -4775,7 +4775,7 @@
    "up": 0
   }
  },
- "last_digest": "2026-12-18T03:32:45.514708+00:00",
+ "last_digest": "2026-12-18T08:32:40.072131+00:00",
  "seen": {
   "anthropic": [
    "anthropic:https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -5751,7 +5751,8 @@
    "hf-blog:https://huggingface.co/blog/ibm-research/rad-tfm",
    "hf-blog:https://huggingface.co/blog/allenai/molmo3-vllm",
    "hf-blog:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "hf-blog:https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+   "hf-blog:https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "hf-blog:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   ],
   "hf-papers": [
    "hf-papers:2609.28654",
@@ -6375,7 +6376,14 @@
    "hf-papers:2612.23913",
    "hf-papers:2611.09218",
    "hf-papers:2612.26075",
-   "hf-papers:2612.26709"
+   "hf-papers:2612.26709",
+   "hf-papers:2612.29238",
+   "hf-papers:2612.27404",
+   "hf-papers:2612.29072",
+   "hf-papers:2612.29132",
+   "hf-papers:2612.22854",
+   "hf-papers:2612.29037",
+   "hf-papers:2612.21694"
   ],
   "hf-trending": [
    "hf-trending:convaiinnovations/laya",
@@ -6991,7 +6999,8 @@
    "latent-space:urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
    "latent-space:urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
    "latent-space:urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
-   "latent-space:urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626"
+   "latent-space:urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
+   "latent-space:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76"
   ],
   "localllama": [
    "localllama:t3_1wth4iz",
@@ -7550,7 +7559,9 @@
    "simonw:https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "simonw:https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "simonw:https://simonwillison.net/2026/Dec/17/datasette-paper/",
-   "simonw:https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+   "simonw:https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "simonw:https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "simonw:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
   ],
   "techcrunch-ai": [
    "techcrunch-ai:https://techcrunch.com/?p=3167791",
@@ -9026,26 +9037,26 @@
   ]
  },
  "source_ok": {
-  "anthropic": "2026-12-18T03:32:45.514708+00:00",
-  "ars-ai": "2026-12-18T03:32:45.514708+00:00",
-  "decoder": "2026-12-18T03:32:45.514708+00:00",
-  "deepmind": "2026-12-18T03:32:45.514708+00:00",
-  "google-ai": "2026-12-18T03:32:45.514708+00:00",
-  "hf-blog": "2026-12-18T03:32:45.514708+00:00",
-  "hf-papers": "2026-12-18T03:32:45.514708+00:00",
-  "hf-trending": "2026-12-18T03:32:45.514708+00:00",
-  "hn": "2026-12-18T03:32:45.514708+00:00",
-  "import-ai": "2026-12-18T03:32:45.514708+00:00",
-  "latent-space": "2026-12-18T03:32:45.514708+00:00",
+  "anthropic": "2026-12-18T08:32:40.072131+00:00",
+  "ars-ai": "2026-12-18T08:32:40.072131+00:00",
+  "decoder": "2026-12-18T08:32:40.072131+00:00",
+  "deepmind": "2026-12-18T08:32:40.072131+00:00",
+  "google-ai": "2026-12-18T08:32:40.072131+00:00",
+  "hf-blog": "2026-12-18T08:32:40.072131+00:00",
+  "hf-papers": "2026-12-18T08:32:40.072131+00:00",
+  "hf-trending": "2026-12-18T08:32:40.072131+00:00",
+  "hn": "2026-12-18T08:32:40.072131+00:00",
+  "import-ai": "2026-12-18T08:32:40.072131+00:00",
+  "latent-space": "2026-12-18T08:32:40.072131+00:00",
   "localllama": "2026-11-17T16:38:55.241696+00:00",
-  "meta-ai": "2026-12-18T03:32:45.514708+00:00",
-  "mistral": "2026-12-18T03:32:45.514708+00:00",
-  "mit-tr-ai": "2026-12-18T03:32:45.514708+00:00",
-  "openai": "2026-12-18T03:32:45.514708+00:00",
-  "simonw": "2026-12-18T03:32:45.514708+00:00",
-  "techcrunch-ai": "2026-12-18T03:32:45.514708+00:00",
-  "verge-ai": "2026-12-18T03:32:45.514708+00:00",
-  "wired-ai": "2026-12-18T03:32:45.514708+00:00"
+  "meta-ai": "2026-12-18T08:32:40.072131+00:00",
+  "mistral": "2026-12-18T08:32:40.072131+00:00",
+  "mit-tr-ai": "2026-12-18T08:32:40.072131+00:00",
+  "openai": "2026-12-18T08:32:40.072131+00:00",
+  "simonw": "2026-12-18T08:32:40.072131+00:00",
+  "techcrunch-ai": "2026-12-18T08:32:40.072131+00:00",
+  "verge-ai": "2026-12-18T08:32:40.072131+00:00",
+  "wired-ai": "2026-12-18T08:32:40.072131+00:00"
  },
  "telegram_offset": 115081541,
  "telegram_sent": "2026-12-18-1130",
