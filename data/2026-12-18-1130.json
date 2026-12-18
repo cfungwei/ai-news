@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-18",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Meta's Louisiana AI data center tests new federal permitting law",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Utility Entergy plans seven new gas-fired power plants to power Meta's rural Louisiana AI data center, after Louisiana regulators approved the plan under Congress's new permitting law.",
+   "more": "The Louisiana Public Service Commission approved Entergy's plan to build the gas plants specifically to serve Meta's planned data center. Critics cited by The Verge say the arrangement could saddle nearby residents with higher electricity bills as the utility recoups the cost of the new infrastructure. The case is being watched as an early test of how Congress's new permitting law affects approvals for AI-driven energy buildouts.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1058774"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1058774",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "published": "2026-12-18T02:01:55+00:00",
+     "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T02:01:55+00:00"
+  },
+  {
+   "title": "Gilad Edelman essay laments AI-generated writing displacing honest writers",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison quoted writer Gilad Edelman arguing that AI-generated \"slop\" crowds out writers who craft their own words and erodes trust in publishing gatekeepers.",
+   "more": "The quoted passage argues that writers who don't use AI to cheat lose opportunities, recognition, and their shot at an audience to people who prompt chatbots for polished but hollow text. It also contends that readers lose trust in the gatekeepers at journals and publications once human writing can no longer be told apart from AI output. The post frames this as a general critique of AI's effect on writing and publishing rather than citing a specific incident.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Gilad Edelman",
+     "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+     "published": "2026-12-18T00:27:27+00:00",
+     "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T00:27:27+00:00"
+  },
+  {
+   "title": "Thinking Machines launches real-time AI model in limited preview",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mira Murati's Thinking Machines released a limited preview of its real-time AI model, about seven months after first demonstrating it.",
+   "more": "TechCrunch described the launch as a small but real win for the startup after what it called a bumpy year. The model had first been shown publicly roughly seven months earlier, with the limited preview marking its first real release. Details on capabilities, access, and pricing were not specified in the announcement.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200852"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200852",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "published": "2026-12-18T01:32:25+00:00",
+     "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T01:32:25+00:00"
+  },
+  {
+   "title": "NVIDIA publishes guide on fine-tuning Nemotron 3.5 for agent model handoff",
+   "tags": [
+    "agents",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "NVIDIA posted a Hugging Face guide on fine-tuning its Nemotron 3.5 Decision model to improve handoff decisions between models in agentic systems.",
+   "more": "The blog post walks through fine-tuning the Nemotron 3.5 Decision model so it can decide when to hand a task off between models within a multi-agent pipeline. It was published directly on Hugging Face's blog rather than announced elsewhere. No further detail on the training approach, data, or benchmark results was included in the announcement.",
+   "item_ids": [
+    "hf-blog:https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+   ],
+   "items": [
+    {
+     "id": "hf-blog:https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+     "source": "hf-blog",
+     "source_name": "Hugging Face Blog",
+     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+     "published": "2026-12-17T22:51:03+00:00",
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T22:51:03+00:00"
+  },
+  {
+   "title": "Indian deep tech startups face funding slowdown as VCs stay cautious",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Indian deep tech startups, including Copperhead, are struggling to raise funding as VCs' risk appetite lags the sector's ambitions.",
+   "more": "The number of Indian deep tech startups securing their first investment fell 53% in 2026 compared with the prior year. Copperhead's own fundraising struggles were cited as an example of the broader trend. The gap highlights tension between India's deep tech ambitions and investors' willingness to back early-stage, capital-intensive technology bets.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3200444"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3200444",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+     "published": "2026-12-18T01:02:00+00:00",
+     "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T01:02:00+00:00"
+  }
+ ]
+}
