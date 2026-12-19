@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-19",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "a16z's Martin Casado says AI-driven cybersecurity risk doesn't scare him",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Andreessen Horowitz investor Martin Casado said that of his various concerns about AI, the risk of an AI-driven cybersecurity crisis isn't one of them, pushing back on fears of an AI security apocalypse.",
+   "more": "Casado, a prominent AI-focused investor at Andreessen Horowitz, said he keeps a list of things that worry him about AI, but cybersecurity is not among them. The excerpt does not elaborate on what is on his list of concerns or his specific reasoning for ruling out a security apocalypse.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3201166"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3201166",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "published": "2026-12-18T23:43:27+00:00",
+     "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T23:43:27+00:00"
+  },
+  {
+   "title": "FTC and DOJ say reverse acquihires still need antitrust review",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The FTC and DOJ issued a joint policy statement saying \"reverse acquihire\" deals, where a company absorbs both talent and technology from a startup, must still be reported for antitrust review. Such deals have grown common amid AI-era acquisitions.",
+   "more": "Reverse acquihires differ from standard acquihires, which typically involve only hiring a startup's staff: here, the acquiring company also takes on the target's underlying technology. The agencies' statement clarifies that this structure does not exempt a deal from standard merger reporting requirements. The move comes as tech giants have increasingly used such deals to absorb AI startups and their technology. The statement does not block these deals outright but subjects them to the usual antitrust review process.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1059671"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1059671",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "published": "2026-12-18T22:37:33+00:00",
+     "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T22:37:33+00:00"
+  },
+  {
+   "title": "Anthropic expands its research into AI safeguards",
+   "tags": [
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic announced an expansion of its research into safeguards for AI systems, per a post on its news page. The available excerpt did not include further specifics.",
+   "more": "The announcement, titled \"Expanding safeguards AI research,\" points to a broadened effort by Anthropic around AI safety guardrails. No excerpt text was available beyond the title, so the scope, methods, and findings of this expanded work remain unclear from the source alone.",
+   "item_ids": [
+    "anthropic:https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   ],
+   "items": [
+    {
+     "id": "anthropic:https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Expanding safeguards ai research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "published": null,
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": ""
+  },
+  {
+   "title": "Blog post details three bugs in Anthropic's verified Rattle parser",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A blog post describing three bugs found in Rattle, a formally verified parser from Anthropic, drew heavy discussion on Hacker News, reaching 317 points and 78 comments.",
+   "more": "The post, published on modulovalue.com, examines three bugs identified in Anthropic's formally verified Rattle parser. It gained significant traction on Hacker News, amassing 317 points and 78 comments. The excerpt available does not detail the specific bugs, their severity, or how they relate to the parser's formal verification.",
+   "item_ids": [
+    "hn:50958822"
+   ],
+   "items": [
+    {
+     "id": "hn:50958822",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Three bugs in Anthropic's verified Rattle parser",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+     "published": "2026-12-18T23:17:24+00:00",
+     "excerpt": "317 points, 78 comments. Discussion: https://news.ycombinator.com/item?id=50958822"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T23:17:24+00:00"
+  },
+  {
+   "title": "OpenAI brings ChatGPT's Skydive voice control to Windows",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI extended its Skydive voice control mode for the ChatGPT desktop app to Windows, days after launching it on macOS. It's also temporarily opening the feature to cheaper ChatGPT plans beyond Pro.",
+   "more": "Skydive lets users control their computer by voice through the ChatGPT desktop app. OpenAI launched it on macOS earlier in the week before bringing it to Windows. The feature initially required a Pro plan, which starts at a higher price, but OpenAI is temporarily extending access to more affordable tiers as well. It's unclear from the announcement how long this broader access will last.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1059712"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1059712",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "published": "2026-12-18T23:04:08+00:00",
+     "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T23:04:08+00:00"
+  }
+ ]
+}
