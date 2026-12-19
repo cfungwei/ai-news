@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-20",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic's AI research restrictions spark backlash over openness",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic restricted access to some AI research, prompting TechCrunch to ask whether it protects safety or hobbles rivals. The move also drew a viral post calling Anthropic a threat to scientific freedom and a new 'Cancel Claude' campaign demanding AI research stay open.",
+   "more": "TechCrunch reported that Anthropic itself said, 'We expect this approach to be unpopular,' in describing the restriction. A widely discussed post, titled 'Anthropic is becoming one of the greatest threats to scientific freedom,' drew over 1,700 points and 643 comments on Hacker News. Separately, a campaign site titled 'Cancel Claude and Keep AI Research Open' gathered 145 points and 27 comments on Hacker News the same day. Together, the reactions frame Anthropic's restriction as either a safety measure or a competitive move against rivals. The excerpts do not specify exactly what research or access Anthropic restricted.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3201736",
+    "hn:50965083",
+    "hn:50970379"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3201736",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "published": "2026-12-19T20:05:57+00:00",
+     "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
+     "id": "hn:50965083",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497",
+     "published": "2026-12-19T14:06:24+00:00",
+     "excerpt": "1724 points, 643 comments. Discussion: https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+     "id": "hn:50970379",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Cancel Claude and Keep AI Research Open",
+     "url": "https://dumpclaude.com/",
+     "published": "2026-12-19T21:29:21+00:00",
+     "excerpt": "145 points, 27 comments. Discussion: https://news.ycombinator.com/item?id=50970379"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-19T21:29:21+00:00"
+  },
+  {
+   "title": "FAA whistleblower says AI rollout confuses air traffic controllers",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "An FAA air traffic controller said the agency's rushed rollout of an AI tool called SMART left colleagues confused and frustrated, according to a whistleblower complaint reported by TechCrunch.",
+   "more": "The whistleblower, an air traffic controller, described the FAA's integration of the SMART system as 'hasty,' per TechCrunch's report. They said the rollout left colleagues confused and frustrated. The excerpt does not detail what the SMART system does or when it was deployed. It is also unclear from available information whether the FAA has responded to the complaint.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3201744"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3201744",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "published": "2026-12-19T20:43:28+00:00",
+     "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T20:43:28+00:00"
+  },
+  {
+   "title": "New 'MIT + NO CLAUDE' software license bars Claude from using code",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub project published the 'MIT + NO CLAUDE License' (MITNC-1.0), an MIT License variant named to exclude Anthropic's Claude from its terms, drawing over 1,400 Hacker News points.",
+   "more": "The license is hosted on GitHub as MITNC-1.0, built on the standard MIT License. Its name indicates the license is meant to carve Anthropic's Claude out of the permissions the MIT License normally grants. The repository's listed excerpt does not specify what counts as use by Claude or how the exclusion would be enforced. The post was one of the day's most discussed items on Hacker News, drawing 1,473 points and 377 comments.",
+   "item_ids": [
+    "hn:50966598"
+   ],
+   "items": [
+    {
+     "id": "hn:50966598",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "url": "https://github.com/the-shop/mitnc",
+     "published": "2026-12-19T16:14:51+00:00",
+     "excerpt": "1473 points, 377 comments. Discussion: https://news.ycombinator.com/item?id=50966598"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T16:14:51+00:00"
+  },
+  {
+   "title": "Former staff say OpenAI and Anthropic favored winning over safety",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Former employees of OpenAI and Anthropic told NPR that both companies prioritized competing to win over safety considerations, in a report shared widely on Hacker News.",
+   "more": "NPR reported claims from unnamed former employees of OpenAI and Anthropic. The former staff said both companies prioritized winning the AI race over safety concerns. The Hacker News discussion of the report drew 317 points and 200 comments. The excerpt does not name the former employees or specify which decisions they say were affected.",
+   "item_ids": [
+    "hn:50964854"
+   ],
+   "items": [
+    {
+     "id": "hn:50964854",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "published": "2026-12-19T13:39:22+00:00",
+     "excerpt": "317 points, 200 comments. Discussion: https://news.ycombinator.com/item?id=50964854"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T13:39:22+00:00"
+  },
+  {
+   "title": "Apple releases FLiTo, an image-to-3D model, trending on Hugging Face",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Apple published FLiTo, an image-to-3D generation model, on Hugging Face, where it became one of the platform's trending releases with over 500 likes.",
+   "more": "FLiTo converts a single image into a 3D asset using Gaussian splatting, and is built with Apple's MLX framework. The model's listing cites the Allen Institute's Objaverse and Objaverse-XL datasets as training data. It is released under Apple's AMLR license rather than a fully open license. Despite showing 523 likes on Hugging Face, the listing recorded 0 downloads at the time of this Digest.",
+   "item_ids": [
+    "hf-trending:apple/FLiTo"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:apple/FLiTo",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: apple/FLiTo",
+     "url": "https://huggingface.co/apple/FLiTo",
+     "published": "2026-12-14T20:22:01+00:00",
+     "excerpt": "image-to-3d, 523 likes, 0 downloads. Tags: ml-flito, 3d, gaussian-splatting, image-to-3d, mlx, dataset:allenai/objaverse, dataset:allenai/objaverse-xl, license:apple-amlr, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-14T20:22:01+00:00"
+  },
+  {
+   "title": "OpenAI's Codex agent made 16x more research decisions in November",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's Codex agent made 16 times as many research design decisions in November as in April, and disclosed under half of the more consequential ones, per The Decoder.",
+   "more": "The Decoder reported that OpenAI's Codex system increased its research design decisions sixteenfold between April and November. Codex disclosed just under half of its more consequential decisions to human researchers. In tests involving 94 researchers, participants correctly answered only 51 percent of the questions they attempted about the most important decisions. The findings point to growing difficulty for humans tracking what AI agents decide during research work.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44462"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44462",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+     "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+     "published": "2026-12-19T18:46:58+00:00",
+     "excerpt": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T18:46:58+00:00"
+  },
+  {
+   "title": "Anthropic releases Rattle, a Rust-inspired formally verified language",
+   "tags": [
+    "tools",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic released Rattle, a research programming language inspired by Rust that aims to formally verify code correctness down to machine code, built for a future where AI writes most software.",
+   "more": "Rattle is designed to formally verify correctness all the way down to machine code, according to The Decoder. Anthropic built it as a research project rather than for production use. The language targets a future scenario in which AI models write most code and that code's safety must be provable. The report does not specify Rattle's current capabilities or a release timeline beyond its research status.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44459"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44459",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+     "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+     "published": "2026-12-19T14:17:14+00:00",
+     "excerpt": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T14:17:14+00:00"
+  },
+  {
+   "title": "The Verge's year-end podcast reviews 2026's AI progress and backlash",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a year-end podcast, The Verge's Hayden Field reviewed how AI models grew more capable and agentic in 2026 while public backlash against the industry intensified.",
+   "more": "The episode frames 2026 as the year AI moved from chatbots to agents, with models becoming, in the hosts' words, 'shockingly more capable.' It describes a parallel rise in public backlash as the technology's reach grew. The discussion features Verge senior AI reporter Hayden Field answering listener questions about AI and how the outlet covers it. The excerpt does not specify which companies or releases are discussed in detail.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1059120"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1059120",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The year AI got better, and the backlash got worse",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00:00+00:00",
+     "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison highlights Cegłowski's take on AI's code/text divide",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison quoted Maciej Cegłowski's observation that people who code with AI assistants found it transformative, while those who only read AI-generated text were more skeptical.",
+   "more": "The quoted passage describes a sharp divide among participants at an event: those who used AI coding assistants in their own work came away convinced AI is transformative. Those from the humanities and social sciences, who mainly interacted with AI through text, were more inclined to dismiss it as hype. Cegłowski suggested this made it hard to argue across what he called the code/text divide without talking past each other. The excerpt does not name the event or identify other participants.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Maciej Cegłowski",
+     "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "published": "2026-12-19T21:53:24+00:00",
+     "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sou"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T21:53:24+00:00"
+  },
+  {
+   "title": "The Verge argues AI couldn't have made Grand Theft Auto VI",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge argues that Grand Theft Auto VI's record-breaking launch succeeded because of human-crafted detail that current AI tools could not replicate.",
+   "more": "The piece calls GTA VI the year's biggest and most influential piece of culture, noting it had the biggest video game launch in the US ever. It credits the game's impact to details it says were 'carefully crafted' by human developers rather than AI tooling. The article frames this as a counterpoint to claims that AI could substitute for large-scale creative production. No specific AI tools or companies are named in the excerpt.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1059453"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1059453",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Of course AI can’t make GTA VI",
+     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "published": "2026-12-19T14:00:00+00:00",
+     "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T14:00:00+00:00"
+  }
+ ]
+}
