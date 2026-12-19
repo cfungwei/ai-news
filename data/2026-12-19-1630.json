@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-19",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "OpenAI, Google and Thinking Machines release live duplex interaction models",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI, Google and Thinking Machines each shipped a live duplex AI model within three days of each other, per Latent Space's AINews roundup, pushing real-time conversational AI forward rapidly this week.",
+   "more": "Latent Space's AINews roundup reports that OpenAI, Google and Thinking Machines each released a live interaction (duplex) AI model within the same three-day window ending December 18, 2026. Duplex models allow more natural, overlapping back-and-forth conversation rather than strict turn-taking. The roundup frames the near-simultaneous releases as a fast-moving front among the three labs. Pricing, technical specifications and availability for each of the three models are not detailed in the excerpt. It is also unclear from the excerpt whether the releases were coordinated or coincidental timing from competing labs.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+     "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+     "published": "2026-12-19T06:17:33+00:00",
+     "excerpt": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T06:17:33+00:00"
+  },
+  {
+   "title": "meta-models' Muse-Glimmer-1.5-30B trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "An image-text-to-text model from the Hugging Face org meta-models, Muse-Glimmer-1.5-30B, is trending with 440 likes and an Apache 2.0 license.",
+   "more": "Muse-Glimmer-1.5-30B is a 30-billion-parameter image-text-to-text model published under the Hugging Face org meta-models. It has drawn 440 likes but just 3 recorded downloads, a gap typical of a model that is new to the trending list. Its tags describe it as a conversational model built with the transformers library, stored in safetensors format, and using a custom muse_glimmer architecture. It cites two arXiv papers (2504.13181 and 2609.19969) as reference research. The model is released under an Apache 2.0 license and is marked endpoints-compatible for direct deployment via Hugging Face Inference Endpoints. No benchmark results or training details are given in the listing.",
+   "item_ids": [
+    "hf-trending:meta-models/Muse-Glimmer-1.5-30B"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:meta-models/Muse-Glimmer-1.5-30B",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: meta-models/Muse-Glimmer-1.5-30B",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "published": "2026-12-10T21:32:05+00:00",
+     "excerpt": "image-text-to-text, 440 likes, 3 downloads. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181, arxiv:2609.19969, license:apache-2.0, endpoints_compatible, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-10T21:32:05+00:00"
+  }
+ ]
+}
