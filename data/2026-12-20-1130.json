@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-20",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Simon Willison details how Datasette powers datasette.io's Advent calendar",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison wrote a behind-the-scenes look at how datasette.io and its Advent calendar run on Datasette, with video transcripts built using MacWhisper and Claude Code.",
+   "more": "The Advent Day 19 post explains how datasette.io and the site's Advent calendar are built on top of Datasette. It describes how transcript pages for calendar videos are produced using MacWhisper and Claude Code. Willison also points to the \"Baked Data\" architectural pattern and the simonw/datasette.io GitHub repository as related references.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/19/datasette-io/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "published": "2026-12-19T23:56:01+00:00",
+     "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T23:56:01+00:00"
+  },
+  {
+   "title": "Blog post on avoiding Claude API token pricing tops Hacker News",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A blog post on avoiding Claude's per-token API pricing drew heavy Hacker News discussion, reaching 513 points and 240 comments.",
+   "more": "The post, titled \"Don't pay Claude API rates,\" generated a large Hacker News thread with 240 comments. The fetched excerpt gives only the discussion's score and comment count, not the post's specific argument or recommended alternatives to API billing.",
+   "item_ids": [
+    "hn:50971112"
+   ],
+   "items": [
+    {
+     "id": "hn:50971112",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Don't pay Claude API rates",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "published": "2026-12-19T22:47:07+00:00",
+     "excerpt": "513 points, 240 comments. Discussion: https://news.ycombinator.com/item?id=50971112"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-19T22:47:07+00:00"
+  }
+ ]
+}
