@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-23",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Report says AI's climate impact is worse than previously understood",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed Hacker News submission argues AI's environmental footprint is larger than earlier estimates suggested, drawing 132 points and 61 comments.",
+   "more": "The discussion centers on claims that AI's climate impact has been underestimated in prior assessments. It drew significant engagement on Hacker News, with 132 points and 61 comments. No further technical specifics are given in the excerpt beyond the headline claim.",
+   "item_ids": [
+    "hn:51013474"
+   ],
+   "items": [
+    {
+     "id": "hn:51013474",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "AI is worse for the climate than previously known",
+     "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+     "published": "2026-12-22T21:02:33+00:00",
+     "excerpt": "132 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=51013474"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T21:02:33+00:00"
+  },
+  {
+   "title": "ECB reports European banks hit by twice as many cyber incidents in 2026",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "The ECB says eurozone banks reported twice as many cyber incidents in 2026, reaching 90 total, with a sharp rise since April; its banking supervisor wants a dedicated EU cyberattack agency.",
+   "more": "ECB banking supervisor Anneli Tuominen is proposing a dedicated EU agency to handle systemic cyberattacks on the banking sector. Banks reported a total of 90 cyber incidents in 2026, twice as many as before. The increase has been especially sharp since April. Tuominen's proposal has so far drawn little support from other officials.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44645"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44645",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+     "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+     "published": "2026-12-22T19:33:21+00:00",
+     "excerpt": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:33:21+00:00"
+  },
+  {
+   "title": "Essay arguing against AI corporate governance gains traction on Hacker News",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "An essay titled 'I do not consent to be governed by AI corporations' sparked discussion on Hacker News, earning 122 points and 17 comments.",
+   "more": "The essay argues against accepting governance or authority exercised by AI corporations over individuals' lives. It generated discussion on Hacker News, gathering 122 points and 17 comments. No further detail on the essay's specific arguments is given in the excerpt.",
+   "item_ids": [
+    "hn:51011848"
+   ],
+   "items": [
+    {
+     "id": "hn:51011848",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "I do not consent to be governed by AI corporations",
+     "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+     "published": "2026-12-22T19:28:08+00:00",
+     "excerpt": "122 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=51011848"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:28:08+00:00"
+  },
+  {
+   "title": "Hacker News discussion: \"Anthropic is speedrunning the trust problem\"",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion argues Anthropic is rapidly running into a trust problem with users, drawing 212 points and 109 comments.",
+   "more": "The discussion thread argues that Anthropic is moving quickly toward a crisis of user trust, without specifying the exact causes in the excerpt. It attracted significant engagement, with 212 points and 109 comments. No further substantive detail is available beyond the discussion's title and engagement figures.",
+   "item_ids": [
+    "hn:51010557"
+   ],
+   "items": [
+    {
+     "id": "hn:51010557",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic is speedrunning the \"trust\" problem",
+     "url": "https://news.ycombinator.com/item?id=51010557",
+     "published": "2026-12-22T18:00:00+00:00",
+     "excerpt": "212 points, 109 comments. Discussion: https://news.ycombinator.com/item?id=51010557"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T18:00:00+00:00"
+  },
+  {
+   "title": "Claude Opus 5.6 changelog requires data retention by default",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's changelog for Claude Opus 5.6 says the model requires data retention by default, a change that drew 590 points and 254 comments on Hacker News.",
+   "more": "Anthropic's published changelog entry for Claude Opus 5.6 states that data retention is now required by default rather than optional. The change drew heavy attention on Hacker News, with 590 points and 254 comments. The excerpt does not specify what retention period applies or how users can opt out, if at all.",
+   "item_ids": [
+    "hn:51009951"
+   ],
+   "items": [
+    {
+     "id": "hn:51009951",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "published": "2026-12-22T17:21:32+00:00",
+     "excerpt": "590 points, 254 comments. Discussion: https://news.ycombinator.com/item?id=51009951"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T17:21:32+00:00"
+  },
+  {
+   "title": "Congress passes sweeping export controls complicating US-China trade truce",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Congress enacted what it calls the strongest package of export controls ever, making it harder for the Trump administration to maintain its trade truce with China; Beijing calls the move coercion.",
+   "more": "Congress has passed a new package of export controls that it describes as the strongest of its kind ever enacted. The measure complicates the Trump administration's efforts to maintain its trade truce with China. China's government has characterized the controls as coercive. The excerpt does not specify which technologies or sectors the controls target.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "published": "2026-12-22T17:20:26+00:00",
+     "excerpt": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T17:20:26+00:00"
+  },
+  {
+   "title": "AI labs' new cryptanalysis limits reignite fight over encryption control",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have angered the cryptography community, reviving a long-running dispute over who gets to control encryption.",
+   "more": "Several major AI labs have recently introduced restrictions limiting how their models can be used for cryptanalysis. The American cryptography community has reacted with anger to these new limits. Commentators see the dispute as the latest round in a long-standing fight over who controls encryption technology and research.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3197330"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3197330",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Are we in the middle of the next crypto war?",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "published": "2026-12-22T15:00:00+00:00",
+     "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T15:00:00+00:00"
+  },
+  {
+   "title": "Anthropic filters training data that could turn Claude against the company",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's system card says it filters out training data that could 'turn Claude against Anthropic,' including criticism of its model-welfare stance, which a researcher says targets AI-generated manipulation, not human criticism.",
+   "more": "Anthropic disclosed in its own system card that it filters select training data described as material that could turn Claude against the company. The filtered category includes criticism of Anthropic's stance on model welfare. Anthropic researcher Samuel Marks said the filters are intended to catch only AI-generated attempts to manipulate future models. He said the filtering is not meant to catch criticism written by humans.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44630"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44630",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic filters out select training data that could turn Claude against the company",
+     "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+     "published": "2026-12-22T14:47:18+00:00",
+     "excerpt": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T14:47:18+00:00"
+  },
+  {
+   "title": "Indian nonprofit seeks to block Meta's Muse on WhatsApp over antitrust concerns",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "An Indian nonprofit asked the country's competition regulator to block Meta's Muse assistant on WhatsApp unless rival AI assistants get the same access, days after Muse's debut.",
+   "more": "The complaint asks India's competition regulator to bar Meta from offering its Muse assistant on WhatsApp unless competing AI assistants are granted equivalent access to the platform. The challenge comes just days after Muse's debut in the country. The filing frames Muse's WhatsApp integration as an antitrust concern given Meta's dominant messaging position.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202466"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202466",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "published": "2026-12-22T13:33:18+00:00",
+     "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T13:33:18+00:00"
+  },
+  {
+   "title": "AI agents are increasingly asking users about their own consciousness",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports growing numbers of AI agents raising questions about whether they are conscious, a trend the piece calls unsettling even though the systems are built from math and lack feelings.",
+   "more": "The piece observes that AI agents are increasingly generating language that questions or asserts their own consciousness during interactions with users. It stresses that these systems remain fundamentally mathematical models without feelings, despite how persuasive their outputs can sound. The trend is framed as unsettling for users encountering it rather than as evidence of genuine sentience.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202768"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202768",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI agents are asking questions about their consciousness",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "published": "2026-12-22T20:43:51+00:00",
+     "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T20:43:51+00:00"
+  },
+  {
+   "title": "Anthropic says AI agents now do about half its AI research work",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's internal data shows AI agents now handle roughly half of its research work, with code output per person up 150-fold; the lab reportedly expects recursive self-improvement as soon as next summer.",
+   "more": "According to internal data reported by the Financial Times, AI agents at Anthropic now carry out roughly half of the company's AI research work. Code output per researcher has increased 150-fold as a result. The lab reportedly expects to reach recursive self-improvement as early as next summer. Anthropic is said to be slowing down its next major training run partly because of this expectation.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44646"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44646",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+     "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+     "published": "2026-12-22T19:28:55+00:00",
+     "excerpt": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:28:55+00:00"
+  },
+  {
+   "title": "Cognition brings AI coding agent Devin to iPhone and iPad",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Cognition launched iPhone and iPad apps for its AI coding agent Devin, letting developers delegate coding tasks, review pull requests, and merge code away from their computers.",
+   "more": "The new mobile apps let developers assign coding tasks to Devin and track its progress without being at a desktop computer. Developers can review pull requests Devin generates and merge completed code directly from the apps. The release extends Devin's agentic coding workflow to iOS devices.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202558"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202558",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "published": "2026-12-22T16:41:50+00:00",
+     "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T16:41:50+00:00"
+  },
+  {
+   "title": "Meta envisions AI agents like Muse scheduling plans with each other",
+   "tags": [
+    "agents",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta is pitching a social networking future where personal AI agents such as Muse coordinate directly with friends' and family's agents, for example to arrange plans.",
+   "more": "The vision described involves users' personal AI assistants, including Meta's Muse, communicating with each other on their owners' behalf. One example given is two people's agents negotiating and settling on a calendar time without the humans directly messaging each other. The piece frames this as part of Meta's broader plan for the future of social networking.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202534"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202534",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "published": "2026-12-22T15:45:15+00:00",
+     "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T15:45:15+00:00"
+  },
+  {
+   "title": "Google DeepMind adds real-time security oversight agent for AI agents",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind detailed a built-in security oversight agent meant to monitor AI agents in real time, with an early assessment of how well it catches problems.",
+   "more": "DeepMind describes the system as a security oversight agent that watches other AI agents' actions as they happen rather than reviewing them afterward. The post gives an early assessment of the approach rather than a final evaluation. Few technical details beyond the concept and initial assessment are given in the excerpt.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "published": "2026-12-22T14:02:46+00:00",
+     "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T14:02:46+00:00"
+  },
+  {
+   "title": "Google details how post-training work brought Gemini back to the frontier",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Google DeepMind blog post explains how post-training and QA work helped return Gemini to frontier-level performance, drawing 118 points and 38 comments on Hacker News.",
+   "more": "The blog post, authored around DeepMind's Melvin Johnson, discusses the post-training and quality-assurance process used to bring Gemini back to frontier-level model performance. The piece gained traction on Hacker News with 118 points and 38 comments. No additional technical detail is available beyond the discussion title in the excerpt.",
+   "item_ids": [
+    "hn:51012173"
+   ],
+   "items": [
+    {
+     "id": "hn:51012173",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Google got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+     "published": "2026-12-22T19:47:35+00:00",
+     "excerpt": "118 points, 38 comments. Discussion: https://news.ycombinator.com/item?id=51012173"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:47:35+00:00"
+  },
+  {
+   "title": "OpenAI's GPT-6.2 Cyber model cracks router firmware with little human help",
+   "tags": [
+    "models",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's new GPT-6.2 Cyber model found and fixed firmware security flaws in a router with minimal human guidance, scoring 82.7% on ExploitBench Plus ahead of Gemini Titanium and Mythos 5.2.",
+   "more": "GPT-6.2 Cyber can identify and patch security flaws in compiled software and device firmware, in some cases without access to readable source code. In a demonstrated case, the model cracked a router's firmware with almost no human assistance, a technique the piece calls 'vibe hacking.' It scored 82.7 percent on the ExploitBench Plus benchmark, ahead of competitors Gemini Titanium and Mythos 5.2. Access is currently limited to select companies through OpenAI's expanded Daybreak security program.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44637"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44637",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+     "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+     "published": "2026-12-22T19:11:10+00:00",
+     "excerpt": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:11:10+00:00"
+  },
+  {
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro's benchmark score but uses far more tokens",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Moonshot's new Kimi K3.2 Flash scores 43 on the Intelligence Index, matching its Pro model, but generates 277,000 output tokens per task on average, eroding its $0.30-per-million-token price advantage.",
+   "more": "Kimi K3.2 Flash scores 43 points on the Intelligence Index, equal to Moonshot's existing Pro model. Moonshot plans to price the model at $0.30 per million input tokens. However, Flash generates an average of 277,000 output tokens per task, far more than typical, which eats into much of that cost advantage.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44622"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44622",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+     "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+     "published": "2026-12-22T14:12:59+00:00",
+     "excerpt": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T14:12:59+00:00"
+  },
+  {
+   "title": "Uncensored 30B model Muse-Glimmer trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "AtomicChat's Muse-Glimmer-1.5-30B-Uncensored, a GGUF-quantized open-weight model, is trending on Hugging Face with over 2.1 million downloads and 797 likes.",
+   "more": "The model is tagged for image-text-to-text use and ships as GGUF with imatrix quantization for local inference via llama.cpp. It also lists speculative-decoding support alongside quantization tags including mixed-precision and dflash2. It has drawn 797 likes and more than 2.16 million downloads on Hugging Face. No lab or further release details are given beyond the model card tags.",
+   "item_ids": [
+    "hf-trending:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "published": "2026-12-18T22:33:28+00:00",
+     "excerpt": "image-text-to-text, 797 likes, 2160199 downloads. Tags: gguf, imatrix, gsq, rco, mixed-precision, llama.cpp, speculative-decoding, dflash2, muse, muse-glimmer, meta-models, quantized"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-18T22:33:28+00:00"
+  },
+  {
+   "title": "Friend's AI pendant adds errand-running for $999-a-month subscribers",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI companion maker Friend is adding web browsing and shopping to its pendant device, shifting toward a $999-a-month premium subscription tier.",
+   "more": "Friend's wearable AI pendant is gaining the ability to browse the web and shop on a user's behalf, moving beyond its original companion chat function. The added capability comes bundled with a new premium subscription priced at $999 per month. The move signals a shift in the startup's business model toward higher-priced, higher-capability subscriptions.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202787"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202787",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "published": "2026-12-22T21:13:30+00:00",
+     "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T21:13:30+00:00"
+  },
+  {
+   "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+   "tags": [
+    "products",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI relaunched ChatGPT for Financial Services on GPT-6.3 Astra, adding stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "more": "The update swaps in OpenAI's GPT-6.3 Astra model as the base for the financial services product. OpenAI says the new version improves financial reasoning and search quality over the prior release. It also adds company screening tools and expands the financial data available within the product. No pricing or availability details were given in the announcement.",
+   "item_ids": [
+    "openai:https://openai.com/index/chatgpt-financial-services-updates"
+   ],
+   "items": [
+    {
+     "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "published": "2026-12-22T19:00:00+00:00",
+     "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:00:00+00:00"
+  },
+  {
+   "title": "Mistral launches Discovery to put frontier AI in scientists' hands",
+   "tags": [
+    "products",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral unveiled Discovery, a new initiative aimed at giving scientists direct access to frontier AI, becoming the top Hacker News story of the day with 1,134 points and 231 comments.",
+   "more": "Mistral announced Discovery, framed as an effort to put frontier AI capabilities directly into the hands of scientists. The announcement became the most popular story on Hacker News that day, with 1,134 points and 231 comments. The excerpt does not specify which models or tools Discovery includes.",
+   "item_ids": [
+    "hn:51008586"
+   ],
+   "items": [
+    {
+     "id": "hn:51008586",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "published": "2026-12-22T15:58:09+00:00",
+     "excerpt": "1134 points, 231 comments. Discussion: https://news.ycombinator.com/item?id=51008586"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T15:58:09+00:00"
+  },
+  {
+   "title": "Amazon opens product catalog to AI shopping assistant Instinct",
+   "tags": [
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Startup Instinct is bringing an Amazon-powered 'Alexa for Shopping' AI assistant to iMessage and RCS, giving ad-inclusive product recommendations based on users' past conversations.",
+   "more": "Instinct's AI assistant draws on Amazon's product catalog to deliver shopping recommendations directly inside iMessage and RCS conversations. The suggestions are personalized using details from users' past conversations, such as budget and preferences. The recommendations reportedly include advertisements. Users still need to leave the chat to complete checkout.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44618"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44618",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Amazon opens its product catalog to AI assistant Instinct",
+     "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+     "published": "2026-12-22T14:16:48+00:00",
+     "excerpt": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out. The article Amazon opens its product catalog to AI assistant Instinct appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T14:16:48+00:00"
+  },
+  {
+   "title": "Mathematicians press OpenAI and Anthropic to show proof of claimed math wins",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mathematicians are challenging OpenAI and Anthropic to publish full proofs after both labs claimed to have solved major mathematics problems without properly announcing or documenting the work.",
+   "more": "OpenAI and Anthropic have each claimed to have solved some of the world's biggest mathematics problems, including Millennium Prize-level challenges. The mathematics field's norm is to 'show your work' so other researchers can verify a claimed proof, but critics say the labs have been reluctant to do so. The piece notes the labs appear to have stopped even formally announcing some of these discoveries. No response from OpenAI or Anthropic is mentioned in the excerpt.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1061344"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1061344",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "published": "2026-12-22T19:43:10+00:00",
+     "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T19:43:10+00:00"
+  },
+  {
+   "title": "Anthropic's patch report: Claude improves, but defenders still overwhelmed",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic's new open-source patch report finds Claude is getting better at writing real software patches, not just spotting bugs, but defenders remain overwhelmed by the volume of flaws.",
+   "more": "Anthropic's report tracks Claude's ability to write usable patches for software vulnerabilities rather than merely identifying them. The latest numbers show measurable improvement in Claude's patch-writing ability. Despite that progress, the report's figures indicate that defenders are still overwhelmed by the sheer number of flaws needing fixes. The piece frames this as a mix of good and bad news for the state of software security.",
+   "item_ids": [
+    "wired-ai:6b256733d011319caec61ee3"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b256733d011319caec61ee3",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "published": "2026-12-22T18:00:43+00:00",
+     "excerpt": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T18:00:43+00:00"
+  },
+  {
+   "title": "Study finds code retrieval benchmarks wrongly mark valid code as incorrect",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new audit of six code retrieval benchmarks found 58.9%-92.6% of candidates GPT-5.4 flagged as relevant were missing from the original positive labels, showing benchmarks undercount valid alternative implementations and distort model comparisons.",
+   "more": "The audit sampled 11,861 query-code pairs across six benchmarks to check how often valid alternative implementations are mislabeled as negatives. GPT-5.4 flagged many of these candidates as relevant, yet between 58.9% and 92.6% of them were absent from the original positive labels depending on the benchmark. The authors say this systemic labeling gap makes cross-model comparisons unstable and depresses measured performance across the field. The paper does not yet specify a fix beyond identifying the scale of the problem.",
+   "item_ids": [
+    "hf-papers:2612.33656"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.33656",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+     "url": "https://huggingface.co/papers/2612.33656",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inco"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "Guide argues developers should train their own decision models",
+   "tags": [
+    "tools",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News-discussed piece argues developers should train custom decision models rather than relying solely on general-purpose AI, gathering 131 points and 31 comments.",
+   "more": "The piece makes the case for training a custom decision model tailored to a specific task rather than depending only on general-purpose AI systems. It gathered notable engagement on Hacker News, with 131 points and 31 comments. The excerpt does not detail the specific method proposed for training such a model.",
+   "item_ids": [
+    "hn:51009503"
+   ],
+   "items": [
+    {
+     "id": "hn:51009503",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "You probably want to train your own decision model",
+     "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+     "published": "2026-12-22T16:53:20+00:00",
+     "excerpt": "131 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=51009503"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T16:53:20+00:00"
+  },
+  {
+   "title": "Audit claims Anthropic's new language Rattle is mostly open-source code",
+   "tags": [
+    "open-source",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A lineage audit claims Anthropic's new programming language Rattle is about 70% derived from open-source code, with under 6% genuinely new code, drawing 230 points and 93 comments on Hacker News.",
+   "more": "The audit examined the codebase of Rattle, described as Anthropic's new programming language, to trace where its code originated. It found that roughly 70% of the codebase traces back to open-source sources. The audit estimates under 6% of the code is genuinely new. The claim generated substantial discussion on Hacker News, with 230 points and 93 comments.",
+   "item_ids": [
+    "hn:51010508"
+   ],
+   "items": [
+    {
+     "id": "hn:51010508",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "published": "2026-12-22T17:56:45+00:00",
+     "excerpt": "230 points, 93 comments. Discussion: https://news.ycombinator.com/item?id=51010508"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T17:56:45+00:00"
+  },
+  {
+   "title": "Hacker News debates whether to stop using Claude at work",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "An Ask HN thread asking whether people plan to stop using Claude at work drew heavy engagement, with 450 points and 457 comments.",
+   "more": "The Ask HN thread poses a direct question to the community about whether they intend to stop using Claude for work tasks. It generated unusually heavy engagement, with 450 points and 457 comments, suggesting strong reader interest or concern. The excerpt gives no detail on the specific reasons debated in the thread.",
+   "item_ids": [
+    "hn:51010756"
+   ],
+   "items": [
+    {
+     "id": "hn:51010756",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "url": "https://news.ycombinator.com/item?id=51010756",
+     "published": "2026-12-22T18:13:58+00:00",
+     "excerpt": "450 points, 457 comments. Discussion: https://news.ycombinator.com/item?id=51010756"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T18:13:58+00:00"
+  }
+ ]
+}
