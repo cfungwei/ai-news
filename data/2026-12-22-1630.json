@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-22",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Study: multi-agent LLM teams need self-organization, not a fixed orchestrator",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper argues that multi-agent LLM systems underperform on long-horizon tasks because a single designer or orchestrator fixes roles and workflows in advance, and proposes letting teams organize their own work rather than just do it.",
+   "more": "The paper frames 'Collective Intelligence' as agent teams achieving more together than independent agents could at the same cost. It argues that in most current multi-agent systems, the organizing work, deciding roles, team size, or information flow, is handled by a single mind: either a human designer who fixes these choices upfront, or a central orchestrator who decides for everyone during the task. The authors say this becomes a bigger bottleneck as tasks grow longer and more complex, since organizing needs to scale alongside the work itself. The excerpt does not specify the alternative mechanism the paper proposes or what experiments back the claim.",
+   "item_ids": [
+    "hf-papers:2612.34628"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.34628",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "url": "https://huggingface.co/papers/2612.34628",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the wo"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "CyberPlayground benchmark probes why AI agents find or miss security bugs",
+   "tags": [
+    "research",
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, CyberPlayground, evaluates AI agents on finding vulnerabilities in code repositories and aims to explain why agents catch some bugs and miss others, rather than just ranking which model finds the most.",
+   "more": "Existing benchmarks for agentic vulnerability discovery are limited: testing on known CVEs risks contamination from training data, while synthetic vulnerability datasets often lack realism. Most prior benchmarks also only measure outcomes, how many vulnerabilities a model finds, without revealing why some are caught and others are missed. CyberPlayground is positioned as a controllable, repository-level benchmark meant to address both problems. The excerpt does not give further detail on its scale, construction method, or results for specific models.",
+   "item_ids": [
+    "hf-papers:2612.18102"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.18102",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+     "url": "https://huggingface.co/papers/2612.18102",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce Cyb"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "MiaodaBench measures whether coding agents can build full apps end-to-end",
+   "tags": [
+    "research",
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "MiaodaBench is a new benchmark, drawn from production traffic of the Miaoda no-code app-generation platform, that evaluates whether AI coding agents can deliver complete, runnable, well-designed applications rather than isolated functions or pages.",
+   "more": "The authors note that existing coding-agent benchmarks mostly test narrower tasks: synthesizing a single function, fixing a repository issue, or generating a single web page under holistic preference, leaving end-to-end app delivery unmeasured. MiaodaBench is built from production traffic of Miaoda, a commercial no-code application-generation platform, after strict desensitization and deduplication. It spans five categories, though the excerpt is cut off before naming them. The excerpt does not give baseline results for specific coding agents.",
+   "item_ids": [
+    "hf-papers:2612.32326"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.32326",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+     "url": "https://huggingface.co/papers/2612.32326",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "Hacker News asks developers where they moved after leaving Claude Code",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News thread asking which tools developers switched to after leaving Claude Code drew 126 points and 59 comments, pointing to active discussion about alternatives to Anthropic's coding agent.",
+   "more": "The item is an 'Ask HN' thread rather than an article, so the excerpt gives no specifics on which tools commenters named or why they moved away from Claude Code. It had reached 126 points and 59 comments at the time of collection. The volume of engagement suggests notable interest in alternatives to Claude Code within the Hacker News developer community. No further detail is available from the excerpt.",
+   "item_ids": [
+    "hn:51002896"
+   ],
+   "items": [
+    {
+     "id": "hn:51002896",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "published": "2026-12-22T07:21:28+00:00",
+     "excerpt": "126 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51002896"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T07:21:28+00:00"
+  },
+  {
+   "title": "Claude needs special \"Defense Access\" permission to finish an XSS audit",
+   "tags": [
+    "tools",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News post describes Claude Code refusing to complete a security audit of the poster's own website unless a feature called 'Defense Access' is enabled, drawing 370 points and 109 comments.",
+   "more": "The post, which reached 370 points and 109 comments on Hacker News, describes Claude declining to finish an XSS (cross-site scripting) audit on the poster's own website without a gating permission the poster calls 'Defense Access.' The excerpt does not explain what Defense Access is, how to enable it, or whether it is a deliberate safety guardrail or a bug. The strong engagement suggests the restriction surprised or frustrated a number of developers who expected to freely audit their own sites. No further technical detail is available from the excerpt.",
+   "item_ids": [
+    "hn:51002442"
+   ],
+   "items": [
+    {
+     "id": "hn:51002442",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+     "published": "2026-12-22T06:05:14+00:00",
+     "excerpt": "370 points, 109 comments. Discussion: https://news.ycombinator.com/item?id=51002442"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T06:05:14+00:00"
+  },
+  {
+   "title": "SwiftWAM speeds up robot world-action models for real-time control",
+   "tags": [
+    "robotics",
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce SwiftWAM, a minimal latent flow-matching world-action model built to run fast enough for real-time robot manipulation on consumer GPUs, addressing the high latency of prior multi-billion-parameter vision-language backbones.",
+   "more": "The paper contrasts robot-use agents, which generalize across many tasks but run slowly, with world-action models (WAMs), which are faster but typically rely on multi-billion-parameter pretrained video or vision-language backbones. That size creates inference latency that blocks high-frequency closed-loop control on consumer GPUs. SwiftWAM aims to be a minimal, efficient alternative, and the authors also describe a low-latency asynchronous variant, SwiftWAM-Async. The excerpt does not include benchmark numbers or details on model size.",
+   "item_ids": [
+    "hf-papers:2612.29342"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.29342",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+     "url": "https://huggingface.co/papers/2612.29342",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-ma"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "CoSiT trains robots via a real-to-sim-to-real simulation pipeline",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "CoSiT is a framework where a vision-language agent builds a photorealistic 3D simulation from a real-world observation, lets a robot policy practice there, and transfers that experience back to the real robot, cutting the cost of real-world trial and error.",
+   "more": "The motivation is that real-world trial and error is expensive, which limits how much experience a robot can gather. CoSiT addresses this with a real-to-sim-to-real loop: a vision-language agent writes code to reconstruct a 3D scene from a visual observation of the real environment, and a physics engine then simulates varied trials in that scene. The resulting simulated experience record is used to act on the real robot. The excerpt cuts off before describing the simulator's rendering approach in full or giving quantitative results.",
+   "item_ids": [
+    "hf-papers:2612.34071"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.34071",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+     "url": "https://huggingface.co/papers/2612.34071",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "Ichnia brings deep-research AI agents to medical evidence review",
+   "tags": [
+    "agents",
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ichnia is a family of 35B-A3B deep-research agents, with a general version and a medical version, built to search and synthesize evidence while judging how strong or applicable that evidence is for clinical use.",
+   "more": "Deep research agents typically search iteratively and synthesize findings from multiple sources into reports. Ichnia extends this to medicine, where agents must also judge the strength and applicability of evidence and decide when new findings should change clinical understanding or recommendations. The family includes a general-purpose version, Ichnia-base, and a medical-specific version, Ichnia-med, both built at 35B-A3B scale. Both agents maintain key information across context compression, per the excerpt, though the full mechanism is not described.",
+   "item_ids": [
+    "hf-papers:2612.34550"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.34550",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Ichnia: From General to Medical Deep Research",
+     "url": "https://huggingface.co/papers/2612.34550",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintai"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "LLScenes releases 2,000 3D scenes reconstructed from real-world scans",
+   "tags": [
+    "open-source",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "LLScenes is a new dataset of 2,000 editable 3D scenes, half outdoor and half indoor, reconstructed from real-world image scans using a coding agent that estimates layout and writes scene-building code.",
+   "more": "Each scene in LLScenes is built agentically: a coding agent estimates the 3D layout from multiple real-world views, then writes Python code to construct the geometry, assign materials, and set up lighting. The first release pairs 1,000 outdoor scenes sourced from the DL3DV dataset with 1,000 indoor scenes from ScanNet++. The scenes are designed to reproduce the originally captured views while also serving as a starting point for physical simulation. The excerpt is cut off before describing rendering fidelity or downstream evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.34577"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.34577",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+     "url": "https://huggingface.co/papers/2612.34577",
+     "published": "2026-12-22T00:00:00+00:00",
+     "excerpt": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the origina"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "title": "Meta's Muse Network lets your AI agent negotiate plans with friends' agents",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta launched Muse Network, letting its Muse AI agent talk directly to other users' Muse agents to coordinate things like schedules and trip planning, with a second model screening outgoing messages for unauthorized information.",
+   "more": "Muse Network connects a user's Muse agent to their friends' agents so the agents can negotiate logistics, such as scheduling and trip planning, without the humans relaying messages themselves. To limit oversharing, a second model checks every outgoing message against what information the agent actually has permission to share. The Decoder notes this also expands the attack surface for Muse, which has had several security flaws in recent months. The excerpt does not say whether the feature is available to all users or in a limited rollout.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44594"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44594",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+     "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+     "published": "2026-12-22T08:25:09+00:00",
+     "excerpt": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T08:25:09+00:00"
+  },
+  {
+   "title": "Hacker News discusses report on sitting Congress members' ties to Anthropic",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission links to a report examining ties between sitting members of the US Congress and Anthropic, drawing 242 points and 69 comments.",
+   "more": "The submission points to a site titled 'anthropic-network-money-congress,' which the excerpt does not quote directly, so the nature of the alleged ties, financial, advisory, or otherwise, is not specified here. The thread reached 242 points and 69 comments on Hacker News, indicating substantial reader interest. No details on specific members of Congress or the size or type of any connections are given in the excerpt. Further verification of the underlying claims would require reading the original report.",
+   "item_ids": [
+    "hn:51001448"
+   ],
+   "items": [
+    {
+     "id": "hn:51001448",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Sitting Congress members have ties to Anthropic",
+     "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+     "published": "2026-12-22T03:33:41+00:00",
+     "excerpt": "242 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=51001448"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T03:33:41+00:00"
+  }
+ ]
+}
