@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-22",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Congress sends chip export control bills to Trump after Nvidia scandal",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Following a security scandal at Nvidia, Congress sent three chip export control bills to President Trump's desk, with the House voting 331-0 on a package including the AI OVERWATCH Act and the MATCH Act.",
+   "more": "Congress sent three chip export control bills to President Trump's desk in the wake of a security scandal at Nvidia. The House voted 331-0 on Monday to send the package, which includes the AI OVERWATCH Act and the MATCH Act, along with a third chip-related bill whose full name was cut off in the source excerpt. The vote came in the final weeks of the year and reportedly united lawmakers across party lines. Further details on the underlying scandal and the bills' specific provisions were not included in this source.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1060680"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1060680",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T23:05:26+00:00",
+     "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-21T23:05:26+00:00"
+  },
+  {
+   "title": "Anthropic pilots a 'speed limit' on model usage",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic published a brief announcement titled \"Piloting a speed limit,\" but the source provided no excerpt beyond the title, so further details are unavailable.",
+   "more": "No excerpt was available for this announcement beyond its title, \"Piloting a speed limit,\" so what is being limited and why is not known from this source.",
+   "item_ids": [
+    "anthropic:https://www.anthropic.com/news/piloting-a-speed-limit"
+   ],
+   "items": [
+    {
+     "id": "anthropic:https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Piloting a speed limit",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "published": null,
+     "excerpt": ""
+    }
+   ],
+   "coverage": 1,
+   "newest": ""
+  },
+  {
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, tops AI benchmarks",
+   "tags": [
+    "models",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, priced like their predecessors; Opus 5.6 now tops the Artificial Analysis Intelligence Index at under half Fable 5.2's cost per task. The launch was overshadowed by backlash over Anthropic's new usage restrictions.",
+   "more": "Opus 5.6 and Sonnet 5.6 are priced the same as their predecessors but represent major capability upgrades, and are presumably Anthropic's last releases before Christmas. Opus 5.6 (max) scores 65 on the Artificial Analysis Intelligence Index, up 3 points from previous leader Fable 5.2 and up 10 from Opus 5.5, at under half Fable 5.2's cost per task; even Opus 5.6 on its low-effort setting outscores Opus 5.5 on max (59 vs. 55). Anthropic paired the launch with a temporary 2x usage limit and a free reset for subscribers over the holidays. Latent Space's AI newsletter described the gains as a 10x drop in the cost of intelligence. The release has been overshadowed by developer pushback, dubbed the '#DeClaude controversy', over Anthropic's pretraining safeguards restricting how the models can be used; the Hacker News discussion drew 150 points and 34 comments.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+    "hn:50999634",
+    "simonw:https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "simonw:https://simonwillison.net/2026/Dec/21/claude-5-6/"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+     "published": "2026-12-22T03:18:21+00:00",
+     "excerpt": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
+    },
+    {
+     "id": "hn:50999634",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "published": "2026-12-22T00:09:39+00:00",
+     "excerpt": "150 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=50999634"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Artificial Analysis",
+     "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+     "published": "2026-12-21T23:59:32+00:00",
+     "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analys"
+    },
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "published": "2026-12-21T23:47:39+00:00",
+     "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthro"
+    }
+   ],
+   "coverage": 3,
+   "newest": "2026-12-22T03:18:21+00:00"
+  }
+ ]
+}
