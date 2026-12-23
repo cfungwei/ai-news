@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-23",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Researchers propose WorkX, a desktop agent blending on-device and cloud models",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces WorkX, a desktop AI agent that switches between on-device and cloud models each turn to balance privacy, cost, and task complexity.",
+   "more": "WorkX targets long-horizon desktop tasks that need both local and cloud model capabilities. At each turn, the system picks a model based on the reasoning complexity required for that step, rather than committing to one inference location for an entire session. The approach aims to cut cloud inference costs and reduce the amount of user data sent off-device for agents handling everyday desktop workflows. The paper's excerpt does not specify benchmark results or which models were used in testing.",
+   "item_ids": [
+    "hf-papers:2612.36899"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.36899",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+     "url": "https://huggingface.co/papers/2612.36899",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning comp"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "BeyondDRC benchmark stress-tests LLM agents against experts in IC layout",
+   "tags": [
+    "agents",
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, BeyondDRC, tests whether LLM-generated analog IC chip layouts that pass standard verification actually hold up under stress conditions, comparing agents against human expert designs.",
+   "more": "Standard checks like DRC, LVS, parasitic extraction, and post-layout SPICE simulation are the usual bar for calling an LLM-generated analog IC layout 'verified.' The paper argues that bar is too low, since verified layouts can still fail or degrade under layout-dependent and reliability effects those checks miss. Existing benchmarks reportedly lack open, same-verifier human reference layouts and instead grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. BeyondDRC is introduced as an open benchmark meant to close that gap by stress-testing agent-designed layouts against human expert references.",
+   "item_ids": [
+    "hf-papers:2612.35410"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.35410",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+     "url": "https://huggingface.co/papers/2612.35410",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "Study: agentic coding lets humanoid robots self-improve their motion synthesis",
+   "tags": [
+    "robotics",
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present SIMON, a method where coding agents compare planned robot motions to real execution and use the mismatches to refine future motion synthesis without updating model weights.",
+   "more": "SIMON applies agentic self-improvement to humanoid motion synthesis by treating whole-body motion as editable code rather than fixed trajectories. The system compares kinematic reference motions against what the robot physically executes, surfacing mismatches between planned and actual dynamics. It then uses language-only recursive self-improvement to turn those mismatches into reflections, tools, and skills that transfer to new motions without retraining the underlying model. The paper frames this as a way for humanoid robots to improve over time through reasoning and tool use alone.",
+   "item_ids": [
+    "hf-papers:2612.35514"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.35514",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "url": "https://huggingface.co/papers/2612.35514",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "AstraBrain-Agent targets robots with standing roles, like greeting passersby",
+   "tags": [
+    "robotics",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes AstraBrain-Agent, a real-time agentic framework for robots that must continuously engage people in open spaces, such as greeting customers, rather than pausing between discrete tasks.",
+   "more": "Most agentic robotics systems are built for single-episode, object-centric manipulation with fixed goals, pausing execution while the agent deliberates. AstraBrain-Agent instead targets robots with proactive standing roles in shared public spaces, such as engaging passersby or welcoming customers at storefronts, where people continuously come and go. The system combines a foundation model with a structured runtime harness so the robot can plan, invoke skills, and recover from failures without task-specific retraining. The excerpt does not detail evaluation results or which robot platform was used.",
+   "item_ids": [
+    "hf-papers:2612.30173"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.30173",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+     "url": "https://huggingface.co/papers/2612.30173",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "Nested-MoE lets one trained MoE model serve multiple memory budgets",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce Nested-MoE, a method for adapting a single pretrained mixture-of-experts model into a family of models fitting different memory budgets, without training separate checkpoints for each.",
+   "more": "Mixture-of-experts models activate only a few experts per token but must keep all routed experts loaded in memory, so one fixed checkpoint can't serve deployments with different memory limits. Training a separate checkpoint per memory tier multiplies storage costs, while prior alternatives like width-sliced supernets, one-shot pruning, and joint distillation each have drawbacks: they can distort pretrained projections, break reasoning, or hurt accuracy at smaller budgets. Nested-MoE is presented as a lightweight two-stage framework that adapts one pretrained MoE checkpoint into a family of models spanning multiple memory budgets. The excerpt does not specify which base model or memory tiers were tested.",
+   "item_ids": [
+    "hf-papers:2612.37744"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.37744",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+     "url": "https://huggingface.co/papers/2612.37744",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained M"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "Paper finds looped LLMs can improve self-assessment accuracy",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new study examines whether looped LLMs, which add reasoning computation without generating more tokens, can reduce the overconfidence that hurts large language models' self-assessment of their own answers.",
+   "more": "Accurate self-assessment matters for making LLMs trustworthy, but models tend to be overconfident about their own correctness. Explicit reasoning can help self-assessment, but the researchers note the reasoning text itself can also interfere with it. Looped LLMs offer a middle path, increasing reasoning computation internally without producing additional intermediate tokens. The paper systematically investigates how this looped computation affects self-assessment, though the excerpt does not state the specific accuracy gains found.",
+   "item_ids": [
+    "hf-papers:2612.36998"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.36998",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Looping Can Improve LLM Self-Assessment",
+     "url": "https://huggingface.co/papers/2612.36998",
+     "published": "2026-12-23T00:00:00+00:00",
+     "excerpt": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects self-assessment remains largely unexplored. We systematically investigate self-assessm"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "title": "AI labs reportedly paying up to $100M for company codebases as training data",
+   "tags": [
+    "industry",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's AI News roundup reports a growing market where AI companies pay for proprietary codebases and company data, citing one founder paid $25K and a customer interested in buying an entire company.",
+   "more": "The roundup describes an emerging market in which AI companies pay to acquire proprietary codebases and company data for training, rather than relying only on public code. One example cited is a founder who received $25,000 for his codebase. A more striking case involves one of OpenHands' largest customers reportedly wanting to acquire the whole company, suggesting some buyers see outright acquisition as a way to secure proprietary data and talent. The post frames this as part of a broader trend of company data becoming a commodity AI labs will pay a premium for. Specific valuations beyond the two examples given are not detailed in the excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] The $100M market for your company's data",
+     "url": "https://latent.space/p/ainews-openhands-micro1/",
+     "published": "2026-12-23T07:44:11+00:00",
+     "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T07:44:11+00:00"
+  },
+  {
+   "title": "Estonia's PM pushes crypto curbs among steps against Russia (non-AI item)",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "An article pulled in via the Wired AI Source feed profiles Estonia's prime minister and proposals to counter Russia, including crypto curbs, unrelated to any AI development.",
+   "more": "This item came through the Wired AI Source feed but covers the Estonian prime minister's proposals for countering Russian aggression in 2027, including closing borders to Russian citizens, blocking alumina exports, and cracking down on crypto use tied to Russia. It contains no AI content. It is included here only because it appeared in that Source's feed during this fetch window.",
+   "item_ids": [
+    "wired-ai:6b23b674937e836bbabb557b"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b23b674937e836bbabb557b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+     "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+     "published": "2026-12-23T07:00:00+00:00",
+     "excerpt": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T07:00:00+00:00"
+  }
+ ]
+}
