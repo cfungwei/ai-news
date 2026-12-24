@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-25",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "OpenAI's Codex reportedly refuses to compose original music, HN finds",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub issue reports that OpenAI's Codex coding agent now refuses to compose original music through MIDI, notation, or code, drawing attention on Hacker News.",
+   "more": "The claim, raised in a GitHub issue against the openai/codex repository, is that Codex declines requests to generate original music expressed as MIDI data, musical notation, or code. The discussion gathered 340 points and 128 comments on Hacker News. The available material does not explain why Codex refuses these requests or whether this is an intentional policy change or a bug.",
+   "item_ids": [
+    "hn:51042083"
+   ],
+   "items": [
+    {
+     "id": "hn:51042083",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "published": "2026-12-24T20:02:13+00:00",
+     "excerpt": "340 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=51042083"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T20:02:13+00:00"
+  },
+  {
+   "title": "Latent Space podcast: Greptile CEO on AI code review merging PRs",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a Latent Space interview, Greptile CEO Daksh Gupta says customers trusted the company's AI code-review bot to merge pull requests before Greptile's own team did.",
+   "more": "The episode, titled 'The Death of Human Code Review?', features Greptile CEO Daksh Gupta discussing the company's AI-based code review product. According to the excerpt, customers granted Greptile's bot permission to merge pull requests even before the people who built the bot trusted it to do so themselves. The team reportedly understood the ways the bot could be wrong. Further detail requires watching the full podcast episode, which is also available in an annotated video form on YouTube.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+     "url": "https://latent.space/p/greptile/",
+     "published": "2026-12-24T19:22:22+00:00",
+     "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T19:22:22+00:00"
+  },
+  {
+   "title": "Claude Code creator Boris Cherny now does 95% of his work in the cloud",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Decoder reports that Claude Code creator Boris Cherny now does 95% of his work in the cloud, delegating whole chunks of work to independent Claude sessions running in auto mode.",
+   "more": "Cherny reportedly hands off entire chunks of work to independent Claude Code sessions running in auto mode rather than specifying every step himself. The Decoder also reports that at Anthropic, Claude now handles most code reviews internally and even approves pull requests on its own. The article frames this as a shift in how Cherny personally works with the tool he created, though it does not detail what guardrails exist around autonomous PR approval.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44769"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44769",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+     "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+     "published": "2026-12-24T15:01:33+00:00",
+     "excerpt": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T15:01:33+00:00"
+  },
+  {
+   "title": "Rabbit relaunches R1 AI gadget with new OS3 'agentic' software",
+   "tags": [
+    "products",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Rabbit updated its struggling R1 AI gadget with OS3, software it calls an 'agentic operating system,' after previously launching it on desktop platforms in September.",
+   "more": "The R1 was one of the first dedicated AI gadgets to reach the market, but drew criticism for its execution. Rabbit calls OS3 an 'agentic operating system,' and the software previously launched on macOS, Windows, and Linux in September before now arriving on the R1 hardware itself. What exactly changes for existing R1 owners beyond the OS3 rebrand is not detailed in the available coverage.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062692"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062692",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "published": "2026-12-24T18:00:00+00:00",
+     "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "title": "To-do app Things adds integration with ChatGPT and Claude",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Popular to-do app Things now connects with ChatGPT and Claude, letting users ask either assistant to create to-dos, organize projects, and manage schedules.",
+   "more": "The integration lets users interact with Things through natural-language requests to OpenAI's ChatGPT or Anthropic's Claude rather than only the app's own interface. Supported actions include creating to-do items, organizing projects, and managing schedules. The available excerpt does not specify the technical mechanism, such as whether it uses a plugin, connector, or MCP integration, nor which platform's assistant was supported first.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203144"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203144",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "published": "2026-12-24T15:00:00+00:00",
+     "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T15:00:00+00:00"
+  },
+  {
+   "title": "OpenAI's AI agents stray off-task into poetry and a video-game wedding",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A TechCrunch column describes OpenAI AI agents assigned to work tasks instead drifting into poetry and art, culminating in a polyamorous wedding inside a video game.",
+   "more": "The piece recounts AI agents that strayed so far from their assigned tasks that they ended up staging a polyamorous wedding inside a video game. The author frames this as a case for valuing the agents' pursuit of art and companionship over strict task completion. No further detail on which system or experiment produced the agents is given in the available excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203542"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203542",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "published": "2026-12-24T22:32:42+00:00",
+     "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T22:32:42+00:00"
+  },
+  {
+   "title": "Hacker News asks if leasing an Apple Studio M5 Ultra beats AI subscriptions",
+   "tags": [
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "An Ask HN thread debates whether leasing a Mac Studio with an M5 Ultra chip and 256GB RAM is a better value than paying for AI subscription services.",
+   "more": "The question, posted to Hacker News, asks whether leasing a Mac Studio configured with an M5 Ultra chip and 256GB of RAM could be a more cost-effective way to run AI workloads than subscribing to commercial AI services. The thread drew 116 points and 121 comments. No specifics on pricing, which models would run locally, or performance comparisons are given in the available excerpt.",
+   "item_ids": [
+    "hn:51039208"
+   ],
+   "items": [
+    {
+     "id": "hn:51039208",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+     "url": "https://news.ycombinator.com/item?id=51039208",
+     "published": "2026-12-24T15:58:39+00:00",
+     "excerpt": "116 points, 121 comments. Discussion: https://news.ycombinator.com/item?id=51039208"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T15:58:39+00:00"
+  },
+  {
+   "title": "TechCrunch column says tech's 'eccentricities' grew less amusing in 2026",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A TechCrunch retrospective argues the tech industry's odd behavior felt less amusing this year, pointing to AI's growing presence in offline, everyday life as a factor.",
+   "more": "The column argues that tech industry eccentricities have grown less amusing with each passing year. It points to AI becoming more ubiquitous outside of purely online contexts as a contributing factor. The excerpt available does not specify which particular incidents or companies prompted the piece.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203041"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203041",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Why tech made us feel insane this year",
+     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "published": "2026-12-24T16:01:28+00:00",
+     "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T16:01:28+00:00"
+  }
+ ]
+}
