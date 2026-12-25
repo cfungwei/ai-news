@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-25",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Alibaba study finds AI agents can't turn meeting video discussions into file edits",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A study using Alibaba's Omni-CoWork benchmark found AI agents almost always failed to watch a meeting video and independently make the file changes participants discussed, while human testers succeeded on most tasks.",
+   "more": "The researchers tested whether AI agents could extract action items from a meeting video and execute them as file edits without further instruction. Even the best-performing models failed on nearly every task in the benchmark, the study found. Human testers, by contrast, completed most of the same tasks successfully. The authors conclude that current AI agents remain far from reliable enough for everyday office work, though the excerpt does not name which specific models were tested.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44755"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44755",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+     "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+     "published": "2026-12-25T10:15:53+00:00",
+     "excerpt": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T10:15:53+00:00"
+  },
+  {
+   "title": "Omni-Agent lets any LLM reason over 126 data modalities without training",
+   "tags": [
+    "agents",
+    "open-source",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers release Omni-Agent, an open-source agent harness that lets any LLM perceive and reason over data types like medical volumes, seismic signals and radar, beyond text, images, audio and video, without additional training.",
+   "more": "The researchers compiled an atlas of 126 modalities and note that native omni-modal models currently handle only 15 of them, while coding agents that open such files often misread their content. Omni-Agent is built as an open-source harness rather than a newly trained model, aiming to let existing LLMs work across modalities such as medical volumes, physiological and seismic signals, radar and 3D scans. The excerpt does not specify which LLMs were tested or how the harness compares to native omni-modal models.",
+   "item_ids": [
+    "hf-papers:2612.35524"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.35524",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Omni-Agent: Harnessing Agents for Any Modality",
+     "url": "https://huggingface.co/papers/2612.35524",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "Slashy Labs and EcoGPT release text models built to evade AI detectors",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Slashy Labs and EcoGPT released three new text models: two that rewrite AI-generated text to sound human, and one from EcoGPT meant to catch such rewrites, though success claims are unverified.",
+   "more": "The models are part of what the article calls an AI writing arms race between text generators and AI-detection tools. Two of the three models focus on rewriting AI-generated text so detectors mistake it for human writing. EcoGPT also released a detector model aimed at catching that kind of rewrite, putting the company on both sides of the contest. The article notes that neither company's claimed success rates have been independently confirmed.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44733"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44733",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+     "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+     "published": "2026-12-25T09:20:41+00:00",
+     "excerpt": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T09:20:41+00:00"
+  },
+  {
+   "title": "3DGameAgentBench evaluates coding agents on shifting 3D game requirements",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, 3DGameAgentBench, tracks 65 browser-based 3D games through 529 revised user requests to test whether coding agents can handle changing requirements without missing bugs or over-testing old features.",
+   "more": "The benchmark follows 65 browser-based 3D games through 529 user requests submitted over multiple turns of dialogue. For each saved build, the request history determines which behaviors to test, since checking only the latest request can miss a broken feature while re-running every earlier test can wrongly penalize an intentional change. The paper frames this as a core gap in how coding agents are currently evaluated. The excerpt does not specify which agents or models were tested or how they performed.",
+   "item_ids": [
+    "hf-papers:2612.41291"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41291",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+     "url": "https://huggingface.co/papers/2612.41291",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each tes"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison details his workflow for building and releasing Datasette plugins",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a Datasette Advent post, Simon Willison walks through his process for building and shipping Datasette plugins, using a cookiecutter template, GitHub Actions, and help from Claude Code.",
+   "more": "The post is day 25 of Datasette Advent and covers Willison's end-to-end plugin workflow, from the datasette-plugin cookiecutter template to GitHub Actions for releases. He demonstrates the process by building datasette-sparklines, a plugin that turns JSON arrays of numbers into inline sparkline charts. The plugin is published on PyPI and can be tried live in Datasette Lite. Willison notes using Claude Code as part of his build process.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "published": "2026-12-25T11:31:54+00:00",
+     "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T11:31:54+00:00"
+  },
+  {
+   "title": "The Verge argues Jensen Huang's return as Nvidia CEO revives a flawed founder myth",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Verge opinion piece argues Nvidia's board was wrong to put Jensen Huang back in charge, and says his own public regret about resigning helped drive the reversal.",
+   "more": "The piece frames Huang's reinstatement as reviving the 'founder myth,' the idea that a company's founder is uniquely indispensable to its success. It says Huang had publicly signaled willingness to return after resigning, which the author reads as regret over his earlier departure. The author writes they were surprised the board actually reversed course and reinstated him. The excerpt does not give further detail on the timeline or the board's stated reasoning.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1057707"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1057707",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "published": "2026-12-25T12:00:00+00:00",
+     "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T12:00:00+00:00"
+  }
+ ]
+}
