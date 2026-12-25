@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-25",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Study finds attention sinks break in hybrid recurrent-attention LLMs",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper finds hybrid LLMs that mix linear recurrence with attention fall into repetition loops when old KV-cache entries are evicted but recurrent state is kept, unlike pure-attention models.",
+   "more": "The authors trace the problem to attention sinks: across nine hybrid model families, a zero initial linear state maps any boundary word to a shared sink key paired with a non-zero sink value. Evicting historical KV entries while the recurrent state carries that sink forward destabilizes generation and drives repetition loops. Pure-attention models, which have no such carried state, stay stable under the same eviction. The paper proposes carrying either short-convolution or recurrent state differently to avoid the failure, though the fix's effect on serving efficiency is not detailed in the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.32186"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.32186",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+     "url": "https://huggingface.co/papers/2612.32186",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "Multivac-RSI proposes a unified loop and gate for self-improving AI",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents Multivac-RSI, a platform for general recursive self-improvement that pairs a configurable 'Unified Loop' for evolutionary algorithms with a 'Unified Gate' to evaluate changes.",
+   "more": "Multivac-RSI is framed as a mediated bridge between improvement algorithms and the experimental environments they act on, aiming to evolve arbitrary objects toward diverse objectives rather than one fixed target. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms, and its self-similar recursive nesting lets agents iterate on their own improvement methods, not just the objects being improved. The Unified Gate's role is described as mediating or evaluating these improvement cycles, though the excerpt cuts off before detailing its exact mechanism. No benchmark results are given in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.39353"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.39353",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+     "url": "https://huggingface.co/papers/2612.39353",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "WorldVerse unifies multi-view generation into one traversable 3D world",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new video-diffusion world model, WorldVerse, combines camera control, flexible view composition, and sparse-view traversal that prior view-based and trajectory-based approaches handled separately.",
+   "more": "The paper argues existing generative world models split into two flawed camps: view-based models that synthesize separate views without guaranteeing smooth trajectories, and trajectory-based video models that waste computation on transition frames and lose consistency across routes and revisits. WorldVerse is positioned as a single video-diffusion model that unifies precise camera control with flexible view organization, working across sparse views, continuous trajectories, and multiple routes. The goal is a coherent 3D world built from limited observations that can be traversed consistently rather than re-synthesized per path. Specific benchmark numbers are not included in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.39578"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.39578",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+     "url": "https://huggingface.co/papers/2612.39578",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organiz"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "Paper argues AGI needs self-evolving organizations, not just agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A position paper contends that today's AI research overly relies on standalone foundation models or temporary multi-agent pipelines, and that lasting gains need organization-like structures with shared memory and rules.",
+   "more": "The authors draw an analogy to human civilization, where major breakthroughs come from durable organizations with clear roles and shared memory rather than isolated individuals. They argue current AI systems mostly concentrate capability inside single foundation models, or wire prompted agents into temporary chat pipelines with fixed roles, which works for short tasks but breaks down over long horizons as context and coordination needs grow. The paper frames 'Organizational AGI' as a direction where agent collectives evolve their own structure over time rather than following a fixed pipeline. The excerpt does not include a concrete implementation or evaluation.",
+   "item_ids": [
+    "hf-papers:2612.31967"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.31967",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+     "url": "https://huggingface.co/papers/2612.31967",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "RSI-Galaxy lets long-horizon AI agents evolve their own harness",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new framework, RSI-Galaxy, has agents recursively improve the scaffold around them, their prompts, planning, tools, memory, and context handling, rather than just the base model.",
+   "more": "The paper identifies the agent harness, the scaffold governing prompts, planning, tool use, memory, and context engineering, as the decisive factor in whether long-horizon agents complete complex, tool-using tasks reliably. RSI-Galaxy structures recursive self-improvement into coupled stages, starting with an 'Evolve' stage that fixes invariant mechanics in a plug-and-play Fixed Main Loop while optimizing five selectively activated modules. The excerpt is cut off before describing the remaining stages, named in the title as 'Scale' and 'Internalize.' No benchmark results are given in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.41368"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41368",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+     "url": "https://huggingface.co/papers/2612.41368",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "PixRenderer drops the VAE for faster streaming generative rendering",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new method, PixRenderer, removes the 3D VAE from generative reference renderers that turn rough game-engine or simulator output into photorealistic video, aiming to cut decoding delay for interactive use.",
+   "more": "Generative reference renderers convert rough simulator or game-engine output into photorealistic video, and interactive use demands both low per-chunk latency and controllability from varied reference inputs, from precise depth maps to coarse boxes. The paper identifies the 3D VAE used in current renderers as working against both goals: it slows down the input path, tints the output with the colors of the reference, and takes longer to decode a chunk than few-step denoising takes to generate one. PixRenderer is proposed as a VAE-free alternative to remove this bottleneck. The excerpt does not include quantitative latency or quality comparisons.",
+   "item_ids": [
+    "hf-papers:2612.41443"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41443",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+     "url": "https://huggingface.co/papers/2612.41443",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to g"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "LLaVA-OneVision-2.5 adds full-frame-rate streaming video understanding",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "LLaVA-OneVision-2.5, a 4B and 9B multimodal model family, unifies offline and streaming video understanding with shared weights, targeting high-frame-rate perception for computer-use and embodied agents.",
+   "more": "The paper motivates the work by noting that high-frame-rate visual perception matters for computer-use agents and embodied AI, citing GPT-6.3 Astra's ability to perceive motion directly from video and revisit key moments at higher frame rates as a reference point. LLaVA-OneVision-2.5 (OV2.5) comes in 4B and 9B sizes and is built to handle both offline and streaming video understanding with a single shared set of weights, rather than separate models for each mode. The excerpt frames the core technical challenge as efficiently encoding dense visual inputs while sustaining continuous perception during response generation. Further architecture and benchmark details are not included in the available excerpt.",
+   "item_ids": [
+    "hf-papers:2612.38897"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.38897",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+     "url": "https://huggingface.co/papers/2612.38897",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-fram"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "DeepMind's MultiVerse benchmark: top agents still miss 30% of everyday tasks",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind's new MultiVerse benchmark tests 12 AI models on everyday tasks across replicas of Gmail, Slack, and 33 other services; GPT-6 Astra leads at about 70% success.",
+   "more": "MultiVerse evaluates AI agents on everyday tasks using simulated replicas of 35 real-world services, including Gmail and Slack, rather than narrow synthetic benchmarks. Across 12 models tested, GPT-6 Astra came out on top with a success rate of roughly 70 percent, meaning even the strongest agent still failed about three in ten attempts. The Decoder reports that nearly 30 percent of failures stemmed from agents not asking users for missing information, rather than from reasoning or tool-use errors outright. The report does not detail how the other 11 models ranked or what specific task categories caused the most failures.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44740"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44740",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+     "published": "2026-12-25T08:00:10+00:00",
+     "excerpt": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T08:00:10+00:00"
+  }
+ ]
+}
