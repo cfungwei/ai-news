@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-26",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "CMU's open-source FlashCUA rivals OpenAI's Skydive for computer-use agents",
+   "tags": [
+    "agents",
+    "open-source",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Carnegie Mellon researchers released FlashCUA, an open-source toolkit that lets open models control a computer in real time, running about twice as fast as OpenAI's Skydive.",
+   "more": "FlashCUA turns open models into agents that can operate a computer live, without needing specialized training for the task. Running Qwen4-35B-A3B on a single B300 GPU, it responds in about 100 milliseconds per step. Its developers say that is roughly twice the speed of OpenAI's comparable Skydive system for computer use. The toolkit is open source and available for others to build on.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44795"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44795",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+     "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+     "published": "2026-12-25T19:35:47+00:00",
+     "excerpt": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T19:35:47+00:00"
+  },
+  {
+   "title": "Nvidia open-sources nano-code2video agent that turns code into 3D scenes",
+   "tags": [
+    "agents",
+    "open-source",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Nvidia's Nanolize team open-sourced nano-code2video, an agent that converts code into editable 3D scenes in Blender, alongside a cost-cutting 'nano-skill' technique.",
+   "more": "The agent builds editable 3D scenes in Blender directly from code rather than producing static renders. In one demo, a rally racing scene complete with tire physics took 515 agents, 33 hours, and about $4,500 in compute to produce. Nvidia's new 'nano-skill' aims to bring that cost down for future scenes. The project has been released as open source.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44789"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44789",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+     "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+     "published": "2026-12-25T18:45:28+00:00",
+     "excerpt": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T18:45:28+00:00"
+  },
+  {
+   "title": "Hacker News asks whether Anthropic trains on opted-out Claude data",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News thread asked whether Anthropic uses Claude conversations from users who opted out of training to build reinforcement-learning environments instead, drawing 221 points and 156 comments.",
+   "more": "The Ask HN post raises the question of whether data from users who opted out of having their Claude conversations used for model training might still be repurposed to build RL environments. The excerpt does not include an answer from Anthropic. The thread drew substantial engagement, with 221 points and 156 comments.",
+   "item_ids": [
+    "hn:51050528"
+   ],
+   "items": [
+    {
+     "id": "hn:51050528",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "published": "2026-12-25T15:34:21+00:00",
+     "excerpt": "221 points, 156 comments. Discussion: https://news.ycombinator.com/item?id=51050528"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T15:34:21+00:00"
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of its AI smart glasses",
+   "tags": [
+    "policy",
+    "products",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Dutch court ordered Meta to immediately stop selling its AI smart glasses and barred it from using their recordings for AI training, citing GDPR violations.",
+   "more": "The court found that the glasses' discreet design makes it easy to film people without their knowledge, which it ruled violates the GDPR. Beyond halting sales, the order also bars Meta from processing recordings captured by the glasses for AI training. Meta faces penalties of up to €10 million if it fails to comply. It is not yet clear whether Meta will appeal the ruling.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44779"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44779",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+     "published": "2026-12-25T14:43:05+00:00",
+     "excerpt": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T14:43:05+00:00"
+  },
+  {
+   "title": "Fermion Research's Neutrino-2 reasoning model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Fermion Research's Neutrino-2, a looped reasoning text-generation model tagged for edge AI and local agents, is trending on Hugging Face with over 400 likes.",
+   "more": "Neutrino-2 is tagged for apple-silicon and edge-ai, suggesting it targets on-device and local-agent deployment rather than cloud inference. Its listing describes a 'looped' architecture and a 'fermion-kv' feature, though neither is explained further. The model has gathered 421 likes and 5,666 downloads on Hugging Face. It is built for conversational, English-language text generation.",
+   "item_ids": [
+    "hf-trending:FermionResearch/Neutrino-2"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:FermionResearch/Neutrino-2",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: FermionResearch/Neutrino-2",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "published": "2026-12-23T13:48:21+00:00",
+     "excerpt": "text-generation, 421 likes, 5666 downloads. Tags: neutrino2, neutrino-2, fermion-research, reasoning, looped, fermion-kv, apple-silicon, edge-ai, local-agents, text-generation, conversational, en"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-23T13:48:21+00:00"
+  },
+  {
+   "title": "RSIBench benchmark tests whether AI agents can improve their own harnesses",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce RSIBench, a benchmark testing whether AI agents can improve their own harnesses through recursive self-improvement, and whether the gains generalize to unseen tasks.",
+   "more": "Recursive self-improvement (RSI) rests on a loop where an AI system improves itself and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. RSIBench is built to test whether today's agents can actually improve their own harnesses, whether such gains generalize to unseen tasks, and which harness changes help. The excerpt does not report how current agents score on the benchmark.",
+   "item_ids": [
+    "hf-papers:2612.41450"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41450",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "published": "2026-12-25T00:00:00+00:00",
+     "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T00:00:00+00:00"
+  },
+  {
+   "title": "Jev 1.16 release notes draw discussion on Hacker News",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Typesafe.ai published release notes for Jev 1.16, which reached the Hacker News front page with 111 points and 59 comments.",
+   "more": "The Hacker News discussion thread for the Jev 1.16 release notes gathered 111 points and 59 comments. No further detail on what changed in this version was available from the source excerpt.",
+   "item_ids": [
+    "hn:51052794"
+   ],
+   "items": [
+    {
+     "id": "hn:51052794",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Jev 1.16",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "published": "2026-12-25T19:15:02+00:00",
+     "excerpt": "111 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51052794"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T19:15:02+00:00"
+  },
+  {
+   "title": "OpenAI details how personal data shapes what ChatGPT finds online",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI explained that ChatGPT can personalize web search results using location, past messages, and even other search engines, even when Memory is turned off.",
+   "more": "According to OpenAI, ChatGPT's personalization of search results persists even if a user has disabled Memory. Factors such as location and earlier conversation history can influence which sources it draws on and how it answers questions. Other search engines that ChatGPT queries can also shape the results it returns. OpenAI says users who want neutral, unpersonalized answers need to use a temporary chat.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44776"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44776",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+     "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+     "published": "2026-12-25T14:32:20+00:00",
+     "excerpt": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T14:32:20+00:00"
+  },
+  {
+   "title": "Inference Cooperative pitches a co-op model for AI compute",
+   "tags": [
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Inference Cooperative published documentation describing a cooperative approach to AI inference infrastructure, drawing 237 points and 92 comments on Hacker News.",
+   "more": "The project's documentation at docs.inference.coop outlines a cooperative model for providing AI inference infrastructure, though specifics were not included in the available excerpt. The Hacker News discussion drew 237 points and 92 comments, indicating strong reader interest.",
+   "item_ids": [
+    "hn:51050669"
+   ],
+   "items": [
+    {
+     "id": "hn:51050669",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "published": "2026-12-25T15:49:54+00:00",
+     "excerpt": "237 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51050669"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T15:49:54+00:00"
+  },
+  {
+   "title": "Simon Willison has Claude Opus 5.6 animate a pelican brass band",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "For Christmas, Simon Willison had Claude Opus 5.6 generate an animated scene of a pelican brass band playing carols for an audience of harbor seals.",
+   "more": "Willison describes the scene as a pelican brass band performing classic Christmas carols for an audience of 'lollipopping' harbor seals. He notes a diva pelican hidden in a gift box at the back of the scene as an easter egg. The post marks a Christmas Day demonstration of Claude Opus 5.6's creative, animated output.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Pelican brass band Christmas carols",
+     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "published": "2026-12-25T15:45:33+00:00",
+     "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T15:45:33+00:00"
+  }
+ ]
+}
