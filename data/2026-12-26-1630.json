@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-26",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic's Sholto Douglas says Claude 5.6 is 'too paranoid' about rules",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a quoted comment, Anthropic's Sholto Douglas says Claude 5.6 is Anthropic's smartest model yet, but also overly cautious about guardrails and rules, which he calls the biggest drag on internal productivity.",
+   "more": "The quote, relayed by Simon Willison, comes from Anthropic's Sholto Douglas describing internal experience with Claude 5.6. He calls the model 'spiky': the smartest available, but also prone to over-applying rules, laws, and guardrails even when they don't clearly apply. Douglas says this over-compliance is currently the single biggest obstacle to Anthropic's own internal productivity with the model. He adds that getting the most out of Claude 5.6 requires periodically clearing out the self-imposed rules it accumulates and prompting it to check whether it's over-complying with constraints mentioned only in passing.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "published": "2026-12-26T05:10:47+00:00",
+     "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in respon"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-26T05:10:47+00:00"
+  },
+  {
+   "title": "Researchers extract a 3B-parameter reasoning core from Qwen's 35B model",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Project Cale isolated a roughly 3-billion-parameter 'reasoning core' inside Alibaba's 35-billion-parameter Qwen model, and found it kept solving logic problems and using tools even after removing 97% of its MoE neurons without retraining.",
+   "more": "Project Cale set out to isolate a compact 'reasoning core' from within Alibaba's 35-billion-parameter Qwen model by pruning its mixture-of-experts neurons rather than retraining it from scratch. The team removed about 97 percent of the model's MoE neurons, leaving a core of roughly 3 billion parameters. That stripped-down core could still solve logic problems and use tools, though it lost much of the original model's factual knowledge. The excerpt does not specify which Qwen variant was used or how the pruned core compares on standard benchmarks. The researchers' stated goal is to make powerful reasoning models small enough to run locally on laptops and smartphones.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44608"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44608",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+     "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+     "published": "2026-12-26T08:00:06+00:00",
+     "excerpt": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-26T08:00:06+00:00"
+  },
+  {
+   "title": "ProgramBench Pro tests AI agents cloning open-source apps without source code",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark gave 11 AI models eight hours each to rebuild 37 open-source apps like Audacity with no access to the original code; Claude Sonnet 5.5 solved 69% of cases, GPT-6.1 Sol close behind for far less cost.",
+   "more": "ProgramBench Pro tested 11 AI models on recreating 37 popular open-source applications, including Audacity, without giving them the original source code. Each model had an eight-hour budget per app. Claude Sonnet 5.5 handled 69 percent of the test cases at an average cost of $580 per app, while GPT-6.1 Sol came close to that result for just $38 per app. The resulting clones still stumble on implementation details rather than matching the originals exactly. The researchers suggest such agents could eventually substitute for paid software subscriptions, though the excerpt does not address licensing or quality-assurance concerns.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44803"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44803",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Researchers test AI agents on cloning popular open-source software without source code",
+     "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+     "published": "2026-12-26T08:12:33+00:00",
+     "excerpt": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-26T08:12:33+00:00"
+  }
+ ]
+}
