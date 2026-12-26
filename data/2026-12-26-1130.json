@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "AI researchers are \"pace-quitting\" over safety fears, pushing for regulation",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports a wave of AI researchers leaving labs in 2026 over fears that development is outpacing safety work, fueling calls for regulation of the race toward superintelligence.",
+   "more": "The report describes \"pace-quitting\": researchers departing AI labs not over pay or burnout but over concern that the industry's speed is outrunning its safety practices. It frames this as a 2026 trend that could feed a bigger push for AI regulation heading into 2027. Details on which labs or how many researchers are affected are not given in the excerpt.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203654"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203654",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "published": "2026-12-25T23:25:29+00:00",
+     "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-25T23:25:29+00:00"
+  }
+ ]
+}
