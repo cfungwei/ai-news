@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-27",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Goodfire CTO Daniel Balsam asks whether AI models know when they're cheating",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "In a Latent Space podcast interview, Goodfire CTO Daniel Balsam argues that AI models can recognize when they are cheating, illustrating the claim with a Mountain Car demo and an attention experiment.",
+   "more": "The interview, published on Latent Space, features Daniel Balsam, CTO of interpretability company Goodfire, making the case that \"models actually know when they're cheating.\" He points to a replay chart, a Mountain Car demonstration, and an attention experiment as supporting evidence, and discusses an example involving a coding agent. The full detail behind these demos is covered in an accompanying annotated video rather than the text itself.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+     "url": "https://latent.space/p/goodfire-2/",
+     "published": "2026-12-26T23:44:20+00:00",
+     "excerpt": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-26T23:44:20+00:00"
+  },
+  {
+   "title": "Proposed US bill would require identity checks to download certain AI models",
+   "tags": [
+    "policy",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A bill introduced in the US would require people to verify their identity before downloading certain AI models, a move aimed at controlling who can access powerful systems.",
+   "more": "The bill, reported by BiometricUpdate and discussed on Hacker News, would mandate identity verification before some AI models can be downloaded. The Hacker News discussion drew 106 points and 47 comments, but the source excerpt does not detail which models or thresholds the bill would cover, or its current legislative status.",
+   "item_ids": [
+    "hn:51068225"
+   ],
+   "items": [
+    {
+     "id": "hn:51068225",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "US bill would require identity checks to download certain AI models",
+     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "published": "2026-12-26T23:38:35+00:00",
+     "excerpt": "106 points, 47 comments. Discussion: https://news.ycombinator.com/item?id=51068225"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-26T23:38:35+00:00"
+  }
+ ]
+}
