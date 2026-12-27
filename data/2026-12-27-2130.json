@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-27",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Wired profiles the 'vibe printing' home manufacturing trend",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired reports on a year of hobbyists using AI chatbots paired with 3D printers to make toys, props, and housewares at home instead of ordering them from overseas.",
+   "more": "Wired's piece centers on a self-described 'vibe printing' movement in which people use AI chatbots to help design objects, then produce them on home 3D printers. Over the past year, this approach has reportedly been used to make toys, props, and housewares that might otherwise have been bought ready-made. The article frames this as a shift away from imported manufactured goods and toward small-scale, AI-assisted production at home. Further specifics, such as tools used or scale of adoption, are not given in the excerpt.",
+   "item_ids": [
+    "wired-ai:6b1b175a8bedcbea2e92cce5"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1b175a8bedcbea2e92cce5",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+     "published": "2026-12-27T11:00:00+00:00",
+     "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T11:00:00+00:00"
+  },
+  {
+   "title": "Wired writer calls himself a 'widget guy' after generating phone widgets with Claude",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired writer describes using Anthropic's Claude to generate multiple personalized smartphone widgets, saying it made his phone feel less like a collection of apps and more like his own space.",
+   "more": "The Wired article is a first-person account of a writer using Anthropic's Claude to create several personalized widgets for their smartphone. They describe the resulting home screen as feeling less like a set of separate apps and more like a customized personal space. The piece frames this as evidence that AI-generated, personalized interface elements can change how people relate to their devices. No additional detail on the widget-generation process or specific features is given in the excerpt.",
+   "item_ids": [
+    "wired-ai:6b217797bfb402530cb905f5"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b217797bfb402530cb905f5",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "It’s Official. I’m a Widget Guy Now",
+     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+     "published": "2026-12-27T10:30:00+00:00",
+     "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T10:30:00+00:00"
+  },
+  {
+   "title": "Testing finds Pangram's AI detector unreliable on both AI and human text",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "New testing by an XDA Developers editor found Pangram's AI detector rated hand-dictated, human-edited text as 100% AI-generated, while ChatGPT text written in an old style passed as human.",
+   "more": "XDA Developers editor Adam Conway tested Pangram's AI detection tool over several weeks and found it rated text he dictated into Apple Voice Memos and then edited by hand as 100 percent AI-generated. In a separate case, text produced by ChatGPT but written in the style of a 2001 document passed Pangram's check as human-written. The Decoder's write-up argues these results mean schools, news outlets, and others should not rely solely on Pangram, especially its percentage scores, to determine whether someone used AI. No response from Pangram is mentioned in the excerpt.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44855"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44855",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+     "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+     "published": "2026-12-27T09:50:42+00:00",
+     "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach. The article Pangram's AI detector isn't nearly as trustworthy as some pe"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T09:50:42+00:00"
+  },
+  {
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "tags": [
+    "models",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Tencent's new Hy World 3 model generates walkable, editable 3D scenes from text or images, with a coding agent for repositioning objects, and reportedly beats rivals from World Labs and Nvidia in Tencent's own comparison.",
+   "more": "Hy World 3 is a new Tencent model that converts text or image inputs into 3D scenes that users can walk through and edit. It includes a coding agent that lets users move individual objects within the generated scene. In a comparison Tencent published itself, Hy World 3 beat rival models from World Labs and Nvidia. However, the article notes that the model's geometry fell short of Tencent's own usability standard, suggesting some limitations remain unresolved.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44861"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44861",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+     "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+     "published": "2026-12-27T09:54:10+00:00",
+     "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T09:54:10+00:00"
+  },
+  {
+   "title": "Tencent's Hy4.1-flash multimodal model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Tencent's Hy4.1-flash, an image-text-to-text model, is trending on Hugging Face with 431 likes and over 6,300 downloads.",
+   "more": "Hy4.1-flash is an image-text-to-text model from Tencent's Hunyuan family, built on a mixture-of-experts architecture and distributed via Hugging Face in safetensors format. It supports instruction-following and conversational use, and is tagged for multimodal and text-generation tasks. The model has drawn 431 likes and more than 6,300 downloads on Hugging Face. Its license is listed as 'other', and no further details on training or benchmarks are available from this listing.",
+   "item_ids": [
+    "hf-trending:tencent/Hy4.1-flash"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:tencent/Hy4.1-flash",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: tencent/Hy4.1-flash",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "published": "2026-12-22T12:27:47+00:00",
+     "excerpt": "image-text-to-text, 431 likes, 6320 downloads. Tags: transformers, safetensors, hy_v4_flash, text-generation, hunyuan, hy4.1-flash, moe, multimodal, instruct, image-text-to-text, conversational, license:other"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-22T12:27:47+00:00"
+  },
+  {
+   "title": "Armin Ronacher reviews the state of agentic engineering and what's next",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison shares Armin Ronacher's end-of-year review of agentic engineering, highlighting concern that people who've opted out of AI tools are losing influence over where the field goes.",
+   "more": "Simon Willison links to Armin Ronacher's end-of-year review of agentic engineering, describing it as containing much to think about. Willison says he shares Ronacher's concern that people who have opted out of agentic AI tools are the ones whose voices and experience are most needed to help steer the field. Willison adds that many former colleagues made that opposite choice, and that he has lost touch with some of them as a result. The excerpt does not detail Ronacher's specific technical predictions or recommendations.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Endings and Beginnings",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "published": "2026-12-27T11:54:04+00:00",
+     "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T11:54:04+00:00"
+  },
+  {
+   "title": "Simon Willison on coding agents and shrinking tolerance for technical debt",
+   "tags": [
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Commenting on an interview with Colin Percival, Simon Willison says using coding agents has sharply lowered his tolerance for technical debt, since restructuring code is now a quick request rather than a costly trade-off.",
+   "more": "Simon Willison's post is a comment on 'You Can't Force People to Fix Things: An Interview with Colin Percival,' discussed on Hacker News. Willison writes that since leaning heavily into coding agents, his tolerance for technical debt has dropped sharply. He explains that technical debt used to be a deliberate trade-off, taken on for short-term speed in exchange for paying it down later. Now, he says, asking an agent to restructure a method into a new class and update the tests and documentation accordingly has become a near-instant operation, changing that calculation.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/27/hn-51072289/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "published": "2026-12-27T10:05:56+00:00",
+     "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and d"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T10:05:56+00:00"
+  },
+  {
+   "title": "OpenAI says its AI solved a stronger version of a Millennium Prize Problem",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI says its AI proved a stronger version of the Birch and Swinnerton-Dyer conjecture in six days, with a mathematician saying the model produced two new theories.",
+   "more": "OpenAI reports that its AI system proved a stronger form of the Birch and Swinnerton-Dyer conjecture, one of the Clay Millennium Prize Problems, completing the work in six days. Math professor Abhishek Saha, commenting on the result, said the model developed two new theories substantial enough to fill lengthy books. Saha also said he sees signs of something 'RSI-like' at OpenAI, referring to recursive self-improvement. The excerpt does not describe the proof itself or mention independent verification.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44867"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44867",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+     "published": "2026-12-27T10:45:24+00:00",
+     "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T10:45:24+00:00"
+  },
+  {
+   "title": "Simon Willison highlights a technique for publishing Git repos via static hosting",
+   "tags": [
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison links to Alex Chan's write-up on migrating public projects from GitHub to static hosting, using Git's 'dumb protocol' to serve read-only repos over plain HTTP.",
+   "more": "Simon Willison's blog highlights work by Alex Chan, who moved their public projects off GitHub onto self-hosted static hosting. The approach relies on Git's 'dumb protocol,' which allows a read-only copy of a repository to be served as static files over HTTP, without needing a dedicated Git server. Willison found the piece via Lobste.rs. The excerpt does not specify which projects were migrated or any performance comparison with GitHub.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/27/git-repos-static/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/27/git-repos-static/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Publishing Git repos with a static site generator",
+     "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+     "published": "2026-12-27T12:25:25+00:00",
+     "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T12:25:25+00:00"
+  },
+  {
+   "title": "Japan names 'gyurareru,' a term for losing a job to AI, its word of the year",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Japan's word of the year is 'gyurareru,' a new term describing losing one's job to AI, according to a Hacker News discussion with over 200 points.",
+   "more": "A Nippon.com article, submitted to Hacker News where it drew 205 points and 132 comments, reports that Japan's word of the year for 2026 is 'gyurareru,' a term for losing one's job to artificial intelligence. The excerpt does not provide further detail on the word's origin, who selected it, or specific job losses behind its popularity.",
+   "item_ids": [
+    "hn:51072023"
+   ],
+   "items": [
+    {
+     "id": "hn:51072023",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+     "url": "https://www.nippon.com/en/articles/-/58275",
+     "published": "2026-12-27T09:16:39+00:00",
+     "excerpt": "205 points, 132 comments. Discussion: https://news.ycombinator.com/item?id=51072023"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T09:16:39+00:00"
+  }
+ ]
+}
