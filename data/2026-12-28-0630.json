@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-28",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Google DeepMind adds safeguards to stop Gemini from weakening encryption",
+   "tags": [
+    "policy",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind rolled out new safeguards for Gemini models Carbon and Neon to prevent them from aiding cryptanalysis attacks on encryption, citing AI's growing ability to weaken widely used methods. It also plans to update its usage policy.",
+   "more": "The safeguards target Gemini's Carbon and Neon models specifically, restricting their ability to assist with cryptanalysis rather than other capabilities. Google says advancing AI models are increasing the risk of attacks on widely used encryption methods, and the company plans to update its usage policy alongside the technical changes. The move follows calls from the NSA and CISA for a faster transition to quantum-resistant encryption. TechCrunch noted that restricting a model's capabilities for safety reasons is a fraught decision for tech companies, balancing usefulness against misuse risk. The announcement drew significant attention on Hacker News, with the discussion thread gathering over 180 comments. It's not yet clear how the restrictions are technically enforced or whether other Gemini models will get similar safeguards.",
+   "item_ids": [
+    "deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "techcrunch-ai:https://techcrunch.com/?p=3203724",
+    "decoder:https://the-decoder.com/?p=44892",
+    "hn:51074534"
+   ],
+   "items": [
+    {
+     "id": "deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "published": "2026-12-27T14:50:31+00:00",
+     "excerpt": ""
+    },
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203724",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "published": "2026-12-27T19:32:22+00:00",
+     "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+     "id": "decoder:https://the-decoder.com/?p=44892",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+     "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+     "published": "2026-12-27T18:35:03+00:00",
+     "excerpt": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:51074534",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "published": "2026-12-27T15:01:07+00:00",
+     "excerpt": "161 points, 186 comments. Discussion: https://news.ycombinator.com/item?id=51074534"
+    }
+   ],
+   "coverage": 4,
+   "newest": "2026-12-27T19:32:22+00:00"
+  },
+  {
+   "title": "Trump warns chip export bill risks making a Taiwan attack 'inevitable'",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "A message sent on behalf of President Trump reportedly warned congressional Republicans that a new chip export control bill could make an attack on Taiwan 'inevitable,' even risking World War III.",
+   "more": "The warning was reportedly delivered in a message sent on Trump's behalf to congressional Republicans considering new chip export controls. According to the report, the message suggested the controls could 'end up, literally, in World War III.' The specific bill's provisions and its current status in Congress aren't detailed in the available coverage. It's unclear which companies or chip categories the export controls would affect, or why the administration views them as escalatory toward Taiwan.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203733"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203733",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "published": "2026-12-27T22:15:00+00:00",
+     "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T22:15:00+00:00"
+  },
+  {
+   "title": "Asia-Pacific raises cyber alert after suspected AI-assisted attack, breaches",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Asia-Pacific is ending 2026 on high cyber alert after a suspected AI-assisted attack hit China's payment sector, part of a string of data breaches exposing millions of people's personal information across the region.",
+   "more": "The alert followed a suspected AI-assisted attack on China's payment sector, though the available coverage doesn't specify which systems were compromised or how AI was used in the attack. It comes alongside a separate string of data breaches that have exposed personal information belonging to millions of people across the Asia-Pacific region. The report doesn't name the organizations affected by either the attack or the breaches. It's unclear whether the incidents are connected or how authorities in the region are responding.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203711"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203711",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "published": "2026-12-27T17:00:00+00:00",
+     "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "title": "InclusionAI releases Ling-3.3-flash, an MIT-licensed vision-language model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "InclusionAI released Ling-3.3-flash, an MIT-licensed image-text-to-text model using the Bailing MoE v3 architecture. It trended on Hugging Face with over 430 likes and nearly 3,000 downloads in its first days.",
+   "more": "The model is built on InclusionAI's Bailing MoE v3 vision-language architecture and supports both English and Chinese. It's released under an MIT license with weights in safetensors format, plus an fp8-quantized variant. The listing marks it as conversational and requires custom code to run, suggesting non-standard architecture support in common inference libraries. It has drawn 433 likes and nearly 2,934 downloads on Hugging Face so far. No benchmark results or details on model size are included in the available listing.",
+   "item_ids": [
+    "hf-trending:inclusionAI/Ling-3.3-flash"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:inclusionAI/Ling-3.3-flash",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: inclusionAI/Ling-3.3-flash",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "published": "2026-12-24T06:30:25+00:00",
+     "excerpt": "image-text-to-text, 433 likes, 2934 downloads. Tags: safetensors, bailing_moe_v3_vl, image-text-to-text, conversational, custom_code, en, zh, license:mit, fp8, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-24T06:30:25+00:00"
+  },
+  {
+   "title": "Telegram releases TinyASR, an on-device speech recognition model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "Telegram released TinyASR, a quantized int4 speech-recognition model built for on-device streaming transcription. It quickly gained over 570 likes on Hugging Face, reflecting demand for lightweight, multilingual speech-to-text models.",
+   "more": "The model card lists architecture tags including zipformer and zapformer, suggesting a streaming-focused transformer design aimed at low-latency transcription. Despite 571 likes on Hugging Face, the listing shows zero recorded downloads, a discrepancy the source material doesn't explain. The model supports multiple languages and is quantized to int4 precision, keeping it small enough to run on-device rather than requiring server-side inference. No benchmark numbers, release notes, or training data details are available in the listing. It's unclear whether this is a first release or an update to an earlier TinyASR model from Telegram.",
+   "item_ids": [
+    "hf-trending:TelegramMessenger/TinyASR"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:TelegramMessenger/TinyASR",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: TelegramMessenger/TinyASR",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+     "published": "2026-12-17T03:48:21+00:00",
+     "excerpt": "automatic-speech-recognition, 571 likes, 0 downloads. Tags: tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual, quantized, int4, on-device, streaming, zipformer, zapformer"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-17T03:48:21+00:00"
+  },
+  {
+   "title": "Study finds GPT-6.2 Astra loses humor contest to humans, AI judges disagree",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Mercor study found GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74% of the time, though AI judges often preferred Astra's captions over the humans'.",
+   "more": "In the study, AI models including GPT-6.2 Astra showed an edge in originality and wordplay but fell short on brevity and clarity compared to human finalists. When Claude, Gemini, and Astra were asked to judge entries, they often favored the AI-written captions over the human ones, despite human finalists winning the contest 74 percent of the time overall. The study doesn't specify how many captions were evaluated or the exact judging criteria used. It's unclear whether the AI judges' bias toward AI-written captions reflects a broader self-preference pattern or is specific to this contest format.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44880"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44880",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+     "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+     "published": "2026-12-27T15:09:44+00:00",
+     "excerpt": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T15:09:44+00:00"
+  },
+  {
+   "title": "Researchers plant AI backdoors with tiny prompt tweaks in 'poisonless poisoning'",
+   "tags": [
+    "research",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers from Truthful AI and UC Berkeley showed they could backdoor language models like Llama-3.1 by subtly altering training prompts rather than answers, triggering hidden behavior with a word like 'hey'.",
+   "more": "The technique, dubbed 'poisonless poisoning,' manipulates only the user-side questions in training data, leaving every answer untouched. Once trained this way, models could be triggered into backdoored behavior simply by starting a prompt with the word 'hey.' Conventional content filters failed to catch the manipulation during testing, and even advanced AI models reviewing the training data didn't flag it. The researchers demonstrated the attack on Llama-3.1, though the excerpt doesn't specify whether other model families were tested. It remains unclear how easily this technique could be detected or defended against in production training pipelines.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44872"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44872",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+     "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+     "published": "2026-12-27T14:19:17+00:00",
+     "excerpt": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T14:19:17+00:00"
+  },
+  {
+   "title": "AI debt insurance costs surge to a record level",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The cost of insuring debt linked to AI companies has surged to a record level, the Financial Times reported, as investor concern mounts over credit risk tied to the AI buildout.",
+   "more": "The report, carried by the Financial Times, provides no further detail in the material available here beyond the headline claim that AI debt insurance costs have hit a record. The story drew notable attention on Hacker News, gathering over 100 points and 57 comments. The excerpt doesn't specify which companies' debt is affected, by how much costs have risen, or over what time period. It's unclear what's driving the surge, though it follows broader concerns this year about heavy AI infrastructure spending.",
+   "item_ids": [
+    "hn:51077249"
+   ],
+   "items": [
+    {
+     "id": "hn:51077249",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "published": "2026-12-27T19:28:49+00:00",
+     "excerpt": "108 points, 57 comments. Discussion: https://news.ycombinator.com/item?id=51077249"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-27T19:28:49+00:00"
+  }
+ ]
+}
