@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "hf-papers",
+   "name": "Hugging Face Daily Papers",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://huggingface.co/api/daily_papers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  {
+   "source": "hf-trending",
+   "name": "Hugging Face Trending Models",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://huggingface.co/api/models?sort=trendingScore&limit=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": []
+}
