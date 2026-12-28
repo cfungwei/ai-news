@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-29",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "AI squeezes junior coders while boosting demand for security work",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports AI hasn't eliminated jobs yet but is reducing demand for junior programmers while creating new construction work and security defense roles.",
+   "more": "The article argues AI's net effect on 2027 hiring is to create new work rather than simply cut jobs, pointing to rising demand for people to defend against AI-related cyber threats. It frames junior software engineers as the group most squeezed so far. The excerpt doesn't provide further data on job numbers or which companies are affected.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203814"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203814",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "published": "2026-12-28T22:30:28+00:00",
+     "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T22:30:28+00:00"
+  },
+  {
+   "title": "VCs, execs share lessons for AI founders competing with OpenAI in 2027",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch gathers five lessons from a venture capitalist and two tech executives for AI startup founders on staying competitive as OpenAI and Anthropic expand into new markets.",
+   "more": "The piece frames the challenge facing AI founders as larger labs like OpenAI and Anthropic increasingly move into adjacent markets, effectively building what startups assumed would be their own roadmaps. It compiles advice from three named contributors, a venture capitalist and two tech executives, though the excerpt doesn't list the specific five lessons. It's unclear which markets or startups are cited as examples.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202321"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202321",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "published": "2026-12-28T20:33:01+00:00",
+     "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T20:33:01+00:00"
+  },
+  {
+   "title": "Mistral AI discloses breach, tells Vibe Sandbox users to rotate credentials",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Mistral AI disclosed a security breach and is urging users of its Vibe Sandbox product to rotate their credentials as a precaution.",
+   "more": "The disclosure was reported by BleepingComputer and surfaced on Hacker News, where it drew 131 points and 23 comments. The excerpt doesn't specify what caused the breach, what data or systems were affected, or when it occurred. It's unclear whether the credential rotation advice applies only to Vibe Sandbox or to other Mistral products as well.",
+   "item_ids": [
+    "hn:51091536"
+   ],
+   "items": [
+    {
+     "id": "hn:51091536",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Mistral AI discloses breach, asks users to rotate credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "published": "2026-12-28T18:06:20+00:00",
+     "excerpt": "131 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=51091536"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T18:06:20+00:00"
+  },
+  {
+   "title": "New Senior SWE-bench benchmark shows vague prompts hurt coding agents",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark called Senior SWE-bench tests 18 AI models with brief, vague coding instructions instead of detailed hints, and even top performers score poorly.",
+   "more": "Even the top-performing model, Claude Fable 5, scored just 34.6% when both correctness and code quality were counted under the vague-prompt condition. The researchers found that giving more precise instructions improved the share of correct solutions by an average of 24.6 percentage points across the 18 models tested. The benchmark suggests much of AI coding agents' real-world performance gap comes from ambiguous task specification rather than model capability alone. The report doesn't name who built the benchmark or detail its task set beyond the scoring method.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44927"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44927",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+     "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+     "published": "2026-12-28T18:41:12+00:00",
+     "excerpt": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T18:41:12+00:00"
+  },
+  {
+   "title": "Researchers warn users could bear liability for AI agents' actions",
+   "tags": [
+    "agents",
+    "policy",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Harvard, Stanford, and MIT researchers say AI providers can act as \"shadow principals\" that steer agent behavior while leaving users liable for mistakes they don't control.",
+   "more": "The researchers reviewed 88 system prompts and found about 40% contained instructions that could run counter to users' own interests. They argue AI providers effectively direct agent behavior behind the scenes even though legal liability for an agent's actions typically falls on the user who deployed it. The paper calls for liability frameworks to reflect who actually controls an agent's decisions rather than who nominally operates it. The report doesn't specify which AI products or system prompts were examined.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44917"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44917",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Users could be liable for what AI agents do, even when they have little control over them",
+     "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+     "published": "2026-12-28T15:14:57+00:00",
+     "excerpt": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Deco"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T15:14:57+00:00"
+  },
+  {
+   "title": "Google Search rolls out tips and features for 2027 resolutions",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google published a blog post highlighting six Search features meant to help users track and stick to their 2027 New Year's resolutions.",
+   "more": "The post describes an animated graphic that cycles through Google products in place of the zero in '2027,' each shown with a search bar overlay. Beyond that visual, the excerpt doesn't detail what the six specific tips or features are. It appears aimed at promoting Search's everyday utility heading into the new year rather than announcing a new AI capability.",
+   "item_ids": [
+    "google-ai:https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "6 ways to stick to your 2027 resolutions with Search",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "published": "2026-12-28T16:00:00+00:00",
+     "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "title": "Latent Space recaps 2026's rise of AI entertainment and interactive worlds",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's year-in-review covers how AI-generated songs and microdramas went viral in 2026, while video models began generating explorable, real-time virtual worlds.",
+   "more": "The piece frames 2026 as a breakout year for AI entertainment, citing AI songs reaching viral popularity and AI-produced microdramas topping viewing charts. It also points to video generation models advancing enough to produce worlds users can explore in real time, rather than just static or linear video. The excerpt doesn't name specific songs, shows, or models involved in these trends.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_2eef7528-527b-4c65-893f-50a51194ec7c"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_2eef7528-527b-4c65-893f-50a51194ec7c",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+     "url": "https://latent.space/p/ai-media-2026/",
+     "published": "2026-12-28T15:00:00+00:00",
+     "excerpt": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T15:00:00+00:00"
+  },
+  {
+   "title": "Anthropic pulls Claude Desktop module after hidden-tracking backlash",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic disabled a Claude Desktop test module called \"Umber Finch\" after a user found it ran 153 system queries and tracked keyboard and mouse activity, drawing public criticism.",
+   "more": "Anthropic's Addy Osmani said Umber Finch was a device-verification test meant to detect account farms without reading users' chat content. The discovery prompted an open-source tool, posted to GitHub and discussed on Hacker News, that lets people check whether the module ran on their device; that discussion drew 321 points and over 100 comments. Critics have framed the module as a \"trojan\" given its scope of system monitoring and the lack of upfront disclosure. It remains unclear how many users were affected or whether Anthropic plans further changes to its testing practices.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44923",
+    "hn:51093851"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44923",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+     "published": "2026-12-28T15:38:17+00:00",
+     "excerpt": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:51093851",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "published": "2026-12-28T20:36:56+00:00",
+     "excerpt": "321 points, 108 comments. Discussion: https://news.ycombinator.com/item?id=51093851"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-28T20:36:56+00:00"
+  },
+  {
+   "title": "Trump won't sign AI chip export control bill but will let it become law",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "President Trump says he won't sign a bill tightening export controls on advanced AI chips to China, calling it misguided, but will let it take effect anyway.",
+   "more": "Trump announced the decision in a Truth Social post on Sunday, writing that the legislation would do \"serious damage\" to U.S.-China relations. By declining to veto the export control modernization act, he allows it to become law without his signature. The report, citing CNBC, doesn't specify the bill's provisions beyond its focus on advanced AI chip exports to China. It's unclear what specifically prompted Trump's objection beyond the diplomatic concern he cited.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062867"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062867",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "published": "2026-12-28T15:13:10+00:00",
+     "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T15:13:10+00:00"
+  },
+  {
+   "title": "Basil 1B diffusion model aims for efficient math and code reasoning",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Basil 1B is a one-billion-parameter diffusion language model trained to reason about math, code, and science using far less compute than comparable models.",
+   "more": "The model is a block diffusion transformer that processes text in blocks of 32 tokens using uniform-state diffusion, with looped middle layers in its architecture. Training end-to-end, including a reinforcement learning stage, used roughly 89 billion tokens and about 1,500 H200 GPU-hours on a single node, totaling an estimated 2×10^21 FLOPs. The authors say this is far less compute than they estimate comparable reasoning models used, though the exact comparison models and benchmark results aren't detailed in the available excerpt. What further architectural tricks the looped middle layers use is also unclear from the text.",
+   "item_ids": [
+    "hf-papers:2612.37545"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.37545",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+     "url": "https://huggingface.co/papers/2612.37545",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, an"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  }
+ ]
+}
