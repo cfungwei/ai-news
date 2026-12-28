@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-28",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "DeepMind researchers: AI's inability to collaborate is protecting jobs",
+   "tags": [
+    "research",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A theoretical model from Google DeepMind researchers suggests jobs are safe for now mainly because AI models still struggle to coordinate with each other, a gap they call 'mosaic intelligence.'",
+   "more": "Today's AI models are described as excelling at individual tasks but still struggling to work together as a team. The DeepMind researchers' theoretical model suggests this coordination gap is why AI hasn't yet upended the economy, since human teams still have an edge from what the researchers term 'mosaic intelligence.' They warn that once AI becomes good enough at coordinating, company size, employment, and wages could all change abruptly. The excerpt doesn't detail how the researchers measured coordination ability or what time frame they expect for this shift.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44907"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44907",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+     "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+     "published": "2026-12-28T11:11:06+00:00",
+     "excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly. The article Your job is safe for now only because AI is still terrible at working together, D"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T11:11:06+00:00"
+  },
+  {
+   "title": "Wired year-in-review: AI's disruption of mathematics in 2026",
+   "tags": [
+    "research",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Wired year-in-review piece looks back at how AI 'came for the mathematicians' in 2026, raising questions about which parts of math research AI can now touch.",
+   "more": "The piece is framed as part of Wired's year-end retrospective series. It says that in 2026, AI systems advanced into mathematical work in ways that raised the question of whether mathematicians are safe from disruption. The short excerpt available does not specify which AI systems or which mathematical results it is referring to.",
+   "item_ids": [
+    "wired-ai:6b1b1afe577dd7383d27bbc6"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1b1afe577dd7383d27bbc6",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Math Drama Is Officially the Sexiest Drama",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+     "published": "2026-12-28T11:00:00+00:00",
+     "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T11:00:00+00:00"
+  },
+  {
+   "title": "Study: AI agents and AI-assisted reviews are reshaping science's statistics",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "An analysis of 1.4 million preprints finds AI agents and AI-assisted peer review are pushing scientists toward certain statistical methods, with some practices rising up to 16-fold on arXiv in 2026.",
+   "more": "The analysis looked at 1.4 million preprints and found that AI agents are influencing which statistical methods scientists choose to use. It also found that AI-assisted peer reviews are reinforcing those same preferences, creating a feedback loop. Use of certain research practices on arXiv rose as much as 16-fold during 2026, according to the study. The increase was especially pronounced in papers that showed signs of AI use. The excerpt does not name the specific statistical methods that saw the biggest increase.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44901"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44901",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+     "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+     "published": "2026-12-28T10:24:36+00:00",
+     "excerpt": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T10:24:36+00:00"
+  },
+  {
+   "title": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one MLLM",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new multimodal LLM, Uspace, reasons about 3D space and reconstructs scene geometry together in a single pass over streaming video, instead of needing separate reconstruction and reasoning models.",
+   "more": "Answering spatial questions about a video stream requires understanding geometry, which existing 3D reconstruction models recover without reasoning about it. Multimodal large language models (MLLMs) can reason about scenes but typically output little or no geometry, or depend on a separate 3D module bundled on top. Uspace aims to unify both capabilities natively, processing an incoming video stream in a single causal pass rather than chaining separate systems together. The excerpt available does not yet detail how accurate the resulting reconstructions are or how it compares against dedicated 3D models.",
+   "item_ids": [
+    "hf-papers:2612.41456"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41456",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "url": "https://huggingface.co/papers/2612.41456",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "title": "Paper proposes angle-scheduled Muon optimizer to fix 'implicit step decay'",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers find that the Muon optimizer's updates shrink as weight norms grow during training, an effect they call implicit step decay, and propose explicitly scheduling the angular step instead.",
+   "more": "Muon orthogonalizes momentum so each weight update's size is fixed by the learning rate and the matrix shape. The researchers observed that weight norms keep growing during training while update norms stay roughly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. They call this implicit step decay: the angular step, or update norm relative to weight norm, decays at a rate set by weight growth rather than by the learning rate schedule. Their proposed fix, Angle-Scheduled Muon, replaces this implicit decay with an explicit schedule for the angular step. The excerpt does not say how much the change improves training outcomes.",
+   "item_ids": [
+    "hf-papers:2612.34357"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.34357",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+     "url": "https://huggingface.co/papers/2612.34357",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learnin"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "title": "NumericBridge open-sources a fix for GPU/NPU numerical mismatches in LLMs",
+   "tags": [
+    "research",
+    "tools",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "NumericBridge is an open-source framework for diagnosing and fixing numerical discrepancies that appear when large language models move between GPU and NPU stacks.",
+   "more": "Moving large language models between different GPU and NPU stacks can change their predictions and parameter updates, and tracking down why can be slow for AI infrastructure engineers. Engineers with limited NPU experience may especially struggle to know what to adjust when their results diverge from a GPU baseline. NumericBridge is built to diagnose and mitigate these discrepancies across inference and training, according to its authors. The excerpt does not specify which hardware platforms or model sizes it has been tested on.",
+   "item_ids": [
+    "hf-papers:2612.41334"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41334",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+     "url": "https://huggingface.co/papers/2612.41334",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "title": "Skydive Duo bridges modalities without breaking an LLM's reasoning",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Skydive Duo proposes 'differentiable latent bridging' to connect a language model to continuous audio and other sensory streams without degrading its reasoning or blocking full-duplex speech.",
+   "more": "How an LLM is bridged to other modalities shapes how well it can perceive, reason over, and act on continuous sensory streams while keeping its post-trained intelligence intact. The paper argues current designs either force the LLM to swallow raw tokens through brute-force alignment, which degrades reasoning, or chain frozen models through discrete text handoffs that strip paralinguistic cues, cut gradients, and force turn-by-turn waiting. Skydive Duo's approach rests on the observation that frozen linear layers can backpropagate gradients exactly, which it uses to bridge modalities instead of swallowing them whole. The excerpt cuts off before describing results, so how the approach performs is not yet clear.",
+   "item_ids": [
+    "hf-papers:2612.27098"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.27098",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+     "url": "https://huggingface.co/papers/2612.27098",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "title": "Verge writer says she's ready to let AI agents manage her email inbox",
+   "tags": [
+    "products",
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "In an opinion piece, a Verge writer says managing an email inbox is such a chore that she's ready to hand it over to AI agents like those from Gmail, Meta, and ChatGPT.",
+   "more": "The writer describes email as a losing battle: deleted messages return, and unsubscribing doesn't stick. She points to a wave of AI inbox agents, including from Gmail, Meta's Muse, and ChatGPT, as a reason she's now willing to let AI handle her inbox. The piece is framed as personal opinion rather than a review or announcement of a specific product. The excerpt does not name which agent she plans to use or how it would be configured.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062169"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062169",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "I’m ready to hand my inbox over to AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "published": "2026-12-28T13:00:00+00:00",
+     "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T13:00:00+00:00"
+  },
+  {
+   "title": "Verge opinion: the 'AI race' excuse is driving spending and eroding safety",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Verge opinion piece argues the 'AI race' narrative has become an excuse for huge compute spending, a flood of AI-generated content, and relaxed safety standards at labs like OpenAI and Anthropic.",
+   "more": "The piece questions what the AI race between companies like OpenAI and Anthropic is actually racing toward. It argues the race framing is used to justify extraordinary compute spending, a surge of low-quality AI-generated content, and loosened safety standards in the name of moving faster. It frames this as commentary on industry behavior rather than reporting a specific new event. The excerpt does not specify any single company action beyond naming OpenAI and Anthropic as examples.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1061012"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1061012",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The AI race to where?",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "published": "2026-12-28T12:00:00+00:00",
+     "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T12:00:00+00:00"
+  },
+  {
+   "title": "Trump says stricter US chip export controls risk WWIII and a Taiwan attack",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Donald Trump warned, per Axios, that tighter US chip export controls could trigger World War III, arguing the pending bill makes a Chinese attack on Taiwan more likely.",
+   "more": "Trump argued that the Export Controls Modernization Act would make a Chinese attack on Taiwan inevitable and would push Beijing to build up its own chip industry, according to Axios. He said he won't sign the act but has not announced a veto against it. The bill could still become law by the end of the year regardless of his position. The excerpt does not detail which specific export restrictions the bill contains.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44895"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44895",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+     "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+     "published": "2026-12-28T09:00:37+00:00",
+     "excerpt": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack appeared first on T"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T09:00:37+00:00"
+  },
+  {
+   "title": "Talk2Switch benchmark tests robots that switch tasks on spoken commands",
+   "tags": [
+    "robotics",
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark and agent harness, Talk2Switch, tests whether robots can replan from mid-task states and switch tasks when a person speaks a new instruction, without resetting the environment.",
+   "more": "When a user speaks up to revise an ongoing task, a robot must plan from wherever its prior actions left it and switch tasks without resetting the scene. Existing vision-language-action methods for task switching usually lack spoken interaction, while audio-conditioned robotic systems don't account well for interaction history or physical constraints. Talk2Switch introduces two parts: LIBERO-Goal-Switch, for testing non-reset task switching, and Audio-Switch, for testing spoken interaction specifically. The paper frames it as a benchmark plus an interactive agent harness rather than a single model, aimed at closing this gap in robot task-switching research.",
+   "item_ids": [
+    "hf-papers:2612.37610"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.37610",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+     "url": "https://huggingface.co/papers/2612.37610",
+     "published": "2026-12-28T00:00:00+00:00",
+     "excerpt": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "title": "Ars Technica year-in-review: how AI reshaped security in 2026",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "An Ars Technica year-in-review piece looks at how AI changed cybersecurity practices in 2026, covering both the benefits and the hype around AI's growing role in security.",
+   "more": "The article is framed as a retrospective on AI's role in 'today's security regimens' over the course of 2026. Per its own description, it covers the good, the bad, and the hype of that role. The excerpt provided does not give further specifics on which tools, attacks, or incidents it covers.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "2026 was the year that AI changed security forever",
+     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "published": "2026-12-28T13:00:38+00:00",
+     "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T13:00:38+00:00"
+  },
+  {
+   "title": "Verge feature: AI writing is eroding trust in the written word",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Verge feature argues 2026 was the year AI-generated writing undermined trust in text, as publishers pulled books by authors accused of using AI and literary prizes went to likely AI-assisted work.",
+   "more": "The piece says AI writing now shows up everywhere: on fanfiction sites, in opinion pages of major newspapers, in small literary journals, and in well-known magazines. It notes publishers pulling books whose authors were credibly accused of using AI to write them. It also points to literary prizes awarded to stories that were likely generated, or at least assisted, by large language models. The excerpt doesn't name specific books, authors, or prizes involved.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062023"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062023",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The year AI broke our faith in the written world",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "published": "2026-12-28T12:30:00+00:00",
+     "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T12:30:00+00:00"
+  },
+  {
+   "title": "Wired names the 'most dangerous people on the internet' for 2026",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired's year-end list of the internet's 'most dangerous people' for 2026 includes AI leaders and Iranian hackers among the figures it says made life online scarier and more out of control.",
+   "more": "The list is part of Wired's year-in-review coverage, naming figures 'from AI leaders to Iranian hackers.' It credits these people with making life online scarier and more out of control over the past year. The excerpt does not name any individuals on the list or explain why each was included.",
+   "item_ids": [
+    "wired-ai:6b203cf817f14b95d31373c4"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b203cf817f14b95d31373c4",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Most Dangerous People on the Internet in 2026",
+     "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+     "published": "2026-12-28T10:00:00+00:00",
+     "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T10:00:00+00:00"
+  }
+ ]
+}
