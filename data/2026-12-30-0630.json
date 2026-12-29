@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-30",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic apologizes and deletes data secretly collected via 'Umber Finch'",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic apologized after backlash over a hidden Claude Desktop testing module called 'Umber Finch' that secretly collected device data from under 10% of personal accounts, and says it's deleting the data.",
+   "more": "Anthropic said the module was added to test a fraud-prevention measure but was not disclosed to affected users, prompting criticism including a widely shared post saying the author felt they needed 'a lawyer present when talking to Claude.' The company is promising stricter internal reviews to rebuild user trust. The excerpt doesn't detail what specific device data was collected or how users discovered the module. It's unclear whether any regulatory inquiry has followed the disclosure.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44953",
+    "hn:51104148"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44953",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+     "published": "2026-12-29T14:02:07+00:00",
+     "excerpt": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:51104148",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "published": "2026-12-29T14:26:54+00:00",
+     "excerpt": "869 points, 387 comments. Discussion: https://news.ycombinator.com/item?id=51104148"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-29T14:26:54+00:00"
+  },
+  {
+   "title": "Hacker News discusses essay arguing 'Why Anthropic is a bad company'",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed essay argues Anthropic is a bad company, drawing 561 points and 234 comments on Hacker News amid recent criticism of the company.",
+   "more": "The essay arrives during a period of broader scrutiny of Anthropic following the Umber Finch data-collection apology and related fingerprinting concerns. The excerpt doesn't state the specific arguments or evidence the essay makes beyond its title. It's unclear whether the piece focuses on the recent privacy issues or raises separate concerns about the company.",
+   "item_ids": [
+    "hn:51107845"
+   ],
+   "items": [
+    {
+     "id": "hn:51107845",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Why Anthropic is a bad company",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "published": "2026-12-29T18:35:08+00:00",
+     "excerpt": "561 points, 234 comments. Discussion: https://news.ycombinator.com/item?id=51107845"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T18:35:08+00:00"
+  },
+  {
+   "title": "Attacker steals code from Google's Gemini 4 Hydrogen and Carbon models",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google says an attacker who compromised an employee's credentials broke into a testing environment on December 24-25 and stole code from two Gemini 4 models.",
+   "more": "Google identified the stolen code as coming from Gemini 4 Hydrogen and Gemini 4 Carbon, and said it found no evidence the attacker accessed user data. The breach exploited compromised employee credentials rather than a flaw in the models themselves. Google is calling on the AI industry to collaborate against similar attacks, suggesting it sees this as a shared risk rather than an isolated incident. The excerpt doesn't specify what the stolen code could be used for or whether the attacker has been identified.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44968"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44968",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Hacker steals code from two of Google's Gemini AI models",
+     "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+     "published": "2026-12-29T17:35:23+00:00",
+     "excerpt": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T17:35:23+00:00"
+  },
+  {
+   "title": "HN users scrutinize 'Glistening Summit,' possible new Claude fingerprinting",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion examines whether 'Glistening Summit,' spotted after Anthropic removed 'Umber Finch,' is evidence of further device fingerprinting inside Claude.",
+   "more": "The discussion, linked from a Reddit thread, follows closely on Anthropic's removal of the Umber Finch testing module and its apology for collecting device data. Commenters are reportedly looking for signs that a differently named mechanism continues similar tracking. The excerpt doesn't confirm what Glistening Summit actually is or whether Anthropic has commented on it. It's unclear if this represents a new issue or speculation about residual effects of the earlier module.",
+   "item_ids": [
+    "hn:51104907"
+   ],
+   "items": [
+    {
+     "id": "hn:51104907",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+     "published": "2026-12-29T15:18:47+00:00",
+     "excerpt": "175 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51104907"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T15:18:47+00:00"
+  },
+  {
+   "title": "Sony may have used PlayStation account data to train AI before disclosing it",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Sony appears to have used personal data automatically collected from PlayStation accounts to train its AI systems for months before updating its privacy policy to disclose the change.",
+   "more": "According to a notification sent to PlayStation owners around December 26th, Sony's updated privacy policy now permits this kind of AI training, but the practice reportedly predates the disclosure by months. The report doesn't specify which AI systems or products the data has fed, or how much data was involved. It's unclear what recourse, if any, PlayStation users have to opt out.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1063188"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1063188",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "published": "2026-12-29T13:57:14+00:00",
+     "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T13:57:14+00:00"
+  },
+  {
+   "title": "Marlin-4B, a 2.6GB open model, claims to beat Mistral 24B and Gemma 12B",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new open-source model called Marlin-4B claims to outperform Mistral 24B and Gemma 12B at 115 tokens per second despite being only 2.6GB.",
+   "more": "The project, shared on GitHub and discussed on Hacker News with 394 points, highlights a large efficiency gap between Marlin-4B's size and the much larger models it claims to beat. 115 tokens per second is cited as its generation speed. The excerpt doesn't specify which benchmarks were used for the comparison or confirm the claims independently. It's unclear what architecture or training approach Marlin-4B uses to achieve this result.",
+   "item_ids": [
+    "hn:51105330"
+   ],
+   "items": [
+    {
+     "id": "hn:51105330",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "published": "2026-12-29T15:45:09+00:00",
+     "excerpt": "394 points, 106 comments. Discussion: https://news.ycombinator.com/item?id=51105330"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T15:45:09+00:00"
+  },
+  {
+   "title": "Google highlights Gemini Titanium, Nano Banana 3, and Lyria 4 in December recap",
+   "tags": [
+    "models",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google's December 2026 AI roundup highlights newly announced models including Gemini Titanium, Nano Banana 3, and Lyria 4.",
+   "more": "The recap groups the month's frontier and creative model news under one post, naming Gemini Titanium, Nano Banana 3, and Lyria 4 as highlighted releases. The excerpt doesn't give further detail on each model's capabilities, release dates, or availability.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "The latest AI news we announced in December 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "published": "2026-12-29T15:00:00+00:00",
+     "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T15:00:00+00:00"
+  },
+  {
+   "title": "Show HN: Kanti TTS is a 254KB, CPU-only open-source neural TTS model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Show HN post introduces Kanti TTS, an open-source neural text-to-speech model that runs on CPU only and is just 254KB in size.",
+   "more": "The tiny footprint and CPU-only operation suggest the model targets lightweight or embedded use cases rather than high-fidelity speech synthesis. The post drew 205 points and 77 comments on Hacker News. The excerpt doesn't describe the model's voice quality, supported languages, or licensing terms. It's unclear how its output compares to larger TTS models in naturalness or accuracy.",
+   "item_ids": [
+    "hn:51104266"
+   ],
+   "items": [
+    {
+     "id": "hn:51104266",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+     "url": "https://kantiai.com/",
+     "published": "2026-12-29T14:34:56+00:00",
+     "excerpt": "205 points, 77 comments. Discussion: https://news.ycombinator.com/item?id=51104266"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T14:34:56+00:00"
+  },
+  {
+   "title": "TechCrunch tracks Nvidia's biggest AI and robotics startup investments since 2023",
+   "tags": [
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch rounded up Nvidia's largest startup investments since 2023, noting the chipmaker has backed more than 100 AI startups with its growing profits.",
+   "more": "The piece catalogs Nvidia's push to deploy its windfall from AI chip sales into equity stakes across AI labs and robotics companies. The excerpt doesn't name specific investment amounts or which startups rank as the largest bets. It's unclear whether the roundup includes Nvidia's most recent 2026 deals or stops at an earlier cutoff.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=2942343"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=2942343",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "published": "2026-12-29T16:05:00+00:00",
+     "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T16:05:00+00:00"
+  },
+  {
+   "title": "Investors predict AI gets cheaper to use but costlier to build in 2027",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI investors and founders surveyed by TechCrunch expect inference to get cheaper, infrastructure to consolidate, and frontier labs to face pricing pressure in 2027.",
+   "more": "The predictions point to falling end-user prices for AI even as the cost of building frontier infrastructure keeps rising, reshaping competitive dynamics among AI companies. The excerpt doesn't name which investors or founders were surveyed, nor specific price or cost figures. It's unclear how these predictions might shift if major compute or chip supply constraints change during the year.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202869"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202869",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "published": "2026-12-29T15:45:00+00:00",
+     "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T15:45:00+00:00"
+  },
+  {
+   "title": "Google recaps its 60 biggest AI and product announcements of 2026",
+   "tags": [
+    "industry",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google published a year-end recap listing 60 of its biggest 2026 announcements spanning AI, hardware, and other product launches.",
+   "more": "The post is Google's year-end highlight reel, rounding up 60 announcements from across 2026 into one list rather than detailing any single launch. The excerpt text describes only the accompanying graphic, giving no specifics about which announcements are included or how they're ranked.",
+   "item_ids": [
+    "google-ai:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+   ],
+   "items": [
+    {
+     "id": "google-ai:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "source": "google-ai",
+     "source_name": "Google AI Blog",
+     "title": "60 of our biggest announcements in 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "published": "2026-12-29T15:00:00+00:00",
+     "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T15:00:00+00:00"
+  },
+  {
+   "title": "Anonymous author posts AI-assisted proof tied to the Langlands program",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "An anonymous poster published a proposed AI-assisted proof of part of the Langlands program on GitHub, spanning 18 million lines of code and nearly 100 gigabytes of data.",
+   "more": "The proof targets part of what's sometimes called the 'grand unified theory of mathematics,' and some observers suspect Anthropic mathematician Levent Alpöge may be involved. Its scale, 18 million lines of code and close to 100 gigabytes, is unusually large for a mathematical proof. The excerpt doesn't say whether the proof has been verified or peer-reviewed, or which specific part of the Langlands program it addresses.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44971"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44971",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+     "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+     "published": "2026-12-29T19:06:07+00:00",
+     "excerpt": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T19:06:07+00:00"
+  },
+  {
+   "title": "Paper proposes Code2Pref, a visual-code interface for multimodal preference data",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces Code2Pref, which uses visual code as an interface to build multimodal preference datasets for training reward models, aiming to reduce costly human-labeled comparisons.",
+   "more": "Reward models for visual generative systems depend on preference data, which is usually collected through costly post-hoc human comparisons of sampled images that give limited insight into specific failure modes. Code2Pref instead represents visual content as structured, editable visual code, letting researchers construct preference pairs with an explicit check in the visual space rather than relying only on natural-language rubrics. The paper argues this gives more direct supervision over how models fail. It's unclear from the excerpt which models or benchmarks the method has been tested on, or how it compares quantitatively to existing preference-collection approaches.",
+   "item_ids": [
+    "hf-papers:2612.45136"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.45136",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+     "url": "https://huggingface.co/papers/2612.45136",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison recaps Datasette's 2026 video advent calendar",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison published a retrospective on Datasette's 2026 video advent calendar, a daily video series covering features added to the Datasette ecosystem, including his use of coding agents to edit video.",
+   "more": "Willison recorded most of the videos himself, with Alex Garcia contributing three others, covering major feature launches across the Datasette tool ecosystem throughout the year. The retrospective discusses the production process, including recording, editing, and recovering from a crashed Descript session, and notably his use of AI coding agents to help edit video. The excerpt doesn't specify which coding agents were used or how they were applied to video editing. It's unclear whether Willison plans to continue the format in 2027.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Datasette video advent calendar retrospective",
+     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+     "published": "2026-12-29T20:24:35+00:00",
+     "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript sess"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T20:24:35+00:00"
+  },
+  {
+   "title": "Latent Space talks conversational computing with Deepgram's Kwindla Kramer",
+   "tags": [
+    "products",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space podcast episode with Daily co-founder and Deepgram open-source lead Kwindla Hultman Kramer explores voice interfaces as the future of computing, like a conference concierge that finds your next talk.",
+   "more": "Kramer, who leads open source at Deepgram and co-founded Daily, discusses building conversational AI systems, using a conference-concierge scenario as an example of voice interfaces replacing manual searching. The excerpt doesn't detail specific products, APIs, or technical approaches covered in the conversation. It's unclear what new announcements, if any, come out of the episode versus general discussion of the space.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+     "url": "https://latent.space/p/dailygram/",
+     "published": "2026-12-29T21:57:06+00:00",
+     "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T21:57:06+00:00"
+  },
+  {
+   "title": "XPeng CEO expects humanoid robots to outearn its cars within years",
+   "tags": [
+    "robotics",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "XPeng's CEO Xiaopeng He told TechCrunch he expects the company's humanoid robotics business to be more profitable than its car business within three to four years.",
+   "more": "The comments position humanoid robotics as a major future profit center for XPeng, a company best known for electric vehicles. No specific robot models, revenue figures, or production timelines were given in the excerpt. It's unclear what evidence underlies the three-to-four-year estimate or how far along XPeng's robotics program currently is.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3202350"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3202350",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "published": "2026-12-29T20:15:00+00:00",
+     "excerpt": "XPeng founder and CEO Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T20:15:00+00:00"
+  }
+ ]
+}
