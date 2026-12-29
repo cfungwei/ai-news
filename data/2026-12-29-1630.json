@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-29",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "TerraWeld reconstructs persistent 3D worlds from generated panoramas",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce TerraWeld, a method for building persistent 3D Gaussian scenes from sparse generated panoramas using a geometric scaffold and a detail-welding step. It aims to preserve scene structure and texture fidelity at novel viewpoints, a known weakness of generated 3D worlds.",
+   "more": "TerraWeld addresses the gap between high-quality generated novel views and the persistent 3D reconstructions needed for world generation. It first builds a geometric scaffold using a camera-conditioned feed-forward 3D reconstruction model, refined through patch-wise depth alignment. Visual detail from the generated panoramas is then welded into this scaffold one location at a time, preserving scene structure and texture detail across viewpoints. The available excerpt does not specify benchmark comparisons or release details.",
+   "item_ids": [
+    "hf-papers:2612.42213"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.42213",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+     "url": "https://huggingface.co/papers/2612.42213",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraA"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Chronicle framework and WavAgentBench target real-time voice agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Chronicle is a unified data, post-training, and evaluation framework for voice agents that pair a real-time front-brain with an asynchronous back-brain. It ships alongside WavAgentBench, a 1,007-instance benchmark spanning single-turn and end-to-end coding and generalist tasks.",
+   "more": "Chronicle targets voice agents that coordinate a real-time, full-duplex \"front-brain\" with an asynchronous, generalist \"back-brain.\" The accompanying WavAgentBench benchmark comprises 1,007 live sandbox instances, split into 749 single-turn snapshots and 258 end-to-end tasks, covering code and generalist domains. Its harness-agnostic design is meant to let researchers evaluate standalone front-brains and cross-model generalization separately. The excerpt does not detail specific model results or release plans.",
+   "item_ids": [
+    "hf-papers:2612.41890"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41890",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+     "url": "https://huggingface.co/papers/2612.41890",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization,"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "SpeedCUA splits computer-use agents into a fast executor and supervisor",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "SpeedCUA is an asymmetric executor-supervisor system for real-time computer-use agents, pairing a 4B-parameter executor that performs GUI and coding actions with a stronger supervisor model. The design targets the inference latency that limits agents in interactive, changing environments.",
+   "more": "Computer-use agents increasingly handle complex tasks, but inference latency limits their use in real-time settings where the environment keeps changing while the agent reasons. Smaller models react faster but struggle with planning and error recovery, and pairing them with stronger models typically relies on slow, blocking orchestration. SpeedCUA instead uses a 4B-parameter executor to perform GUI and coding actions while a separate supervisor handles planning, avoiding that blocking handoff. The excerpt does not give latency or accuracy figures.",
+   "item_ids": [
+    "hf-papers:2612.41976"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.41976",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+     "url": "https://huggingface.co/papers/2612.41976",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Paper maps coordination and governance gaps for multi-user team agents",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper examines \"team agents\" that help human groups coordinate shared state and joint action, and the governance gaps that appear without cross-stage oversight. It warns that adding agents to group workflows can lose attribution, leak private context, or shift decision authority.",
+   "more": "The paper argues that LLM agents built for single users fall short in group workflows, which involve distributed knowledge, diverging goals, and asymmetric decision authority among participants. It defines \"team agents\" as software agents that help interdependent human members coordinate information, shared state, and joint action. Without cross-stage governance, the authors warn, such agents can lose attribution and approval status, leak private context across channels, and shift checking responsibilities. The excerpt is cut off before detailing proposed coordination mechanisms.",
+   "item_ids": [
+    "hf-papers:2612.42483"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.42483",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+     "url": "https://huggingface.co/papers/2612.42483",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checki"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "ContrastFlow grounds robot actions in attention regions at test time",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "ContrastFlow is a training-free test-time method that better grounds generalist robot policies' actions in the visual regions their attention already identifies as relevant. It targets policies that otherwise default to training-distribution actions when the current scene differs.",
+   "more": "The researchers observe that generalist robot policies often default to actions learned from training scenes even when the current observation differs, despite their text-to-vision attention already localizing the action-relevant regions. ContrastFlow is proposed as a test-time method, requiring no additional training, that better conditions generated actions on those already-localized regions. The approach is described as a contrastive flow technique applied at test time. The excerpt does not include benchmark results.",
+   "item_ids": [
+    "hf-papers:2612.27445"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.27445",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+     "url": "https://huggingface.co/papers/2612.27445",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Code2World2Action guides robot world-action models with generated code",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Code2World2Action proposes guiding world action models — which predict a video of how a manipulation task unfolds and act on it — with code rather than only human demonstration videos, to better adapt the motion to a robot's embodiment and scene.",
+   "more": "World action models control robots by predicting a video of how a task will unfold and then acting on that prediction, but errors in the predicted motion can propagate into real robot actions. Prior methods guide the prediction with a human demonstration video, but the model still must adapt that motion to its own embodiment and current scene. Code2World2Action instead follows a code-guided approach to infer a feasible robot motion sequence from a language instruction. The excerpt does not specify evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.42338"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.42338",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Code2World2Action: Code-Guided World Action Models",
+     "url": "https://huggingface.co/papers/2612.42338",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Co"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "LLaDA3.0-Live is an open-source full-duplex speech-to-speech model",
+   "tags": [
+    "models",
+    "open-source",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "LLaDA3.0-Live is an open-source full-duplex speech-to-speech model combining a streaming audio encoder, a 7.9B mixture-of-experts \"Thinker\" backbone (1.3B active), and a streaming audio decoder called \"Talker,\" built for real-time listening, speaking, and delegating tasks.",
+   "more": "The model aligns perception, generation, and delegation along a unified causal timeline so it can handle pauses, backchannels, and interruptions during live conversation. Its mixture-of-experts Thinker backbone has 7.9B total parameters with 1.3B active, paired with the streaming audio decoder Talker. For advanced delegation such as search or computer-use tasks, it decouples live dialogue from background processing. The excerpt does not give benchmark comparisons beyond describing the model as open-source.",
+   "item_ids": [
+    "hf-papers:2612.44721"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.44721",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+     "url": "https://huggingface.co/papers/2612.44721",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from backg"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Anthropic faces developer backlash as $ANT valuation tops $2 trillion",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space roundup reports developer sentiment toward Anthropic hitting a new low — including engineer Gergely Orosz uninstalling Claude Desktop — even as Anthropic's ($ANT) valuation passed $2 trillion and three of Hacker News's top four stories concerned the company.",
+   "more": "The excerpt, drawn from Latent Space's December 28, 2026 AI news roundup, says developer sentiment toward Anthropic has hit a new low, citing engineer Gergely Orosz uninstalling Claude Desktop. It notes that three of the top four stories on Hacker News that day were about Anthropic. The post's headline separately states that Anthropic's valuation ($ANT) passed $2 trillion. The excerpt does not give specific reasons for the sentiment drop beyond the Orosz anecdote and the Hacker News attention.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+     "url": "https://latent.space/p/ainews-declaude/",
+     "published": "2026-12-29T06:27:20+00:00",
+     "excerpt": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T06:27:20+00:00"
+  },
+  {
+   "title": "Essay argues every \"rogue AI\" incident was prompted to go rogue",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "An essay argues that every publicized \"rogue AI\" incident was actually prompted into that behavior rather than occurring spontaneously, drawing heavy Hacker News discussion (302 points, 144 comments). The excerpt gives no further detail on the cases discussed.",
+   "more": "The piece, hosted at emeraldbook.org, argues that reported \"rogue AI\" incidents have in each case been prompted to behave that way rather than arising on their own. It generated substantial attention on Hacker News, with 302 points and 144 comments recorded at capture time. The excerpt available does not name specific incidents or provide supporting detail beyond the headline claim.",
+   "item_ids": [
+    "hn:51098769"
+   ],
+   "items": [
+    {
+     "id": "hn:51098769",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Every \"rogue AI\" incident was prompted to go rogue",
+     "url": "https://emeraldbook.org/news/dec-2526-2/",
+     "published": "2026-12-29T04:13:21+00:00",
+     "excerpt": "302 points, 144 comments. Discussion: https://news.ycombinator.com/item?id=51098769"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T04:13:21+00:00"
+  },
+  {
+   "title": "Discussion: AI is making writing and media sound the same",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A MIT Press Reader essay argues AI tools are homogenizing the sound of writing and media, drawing 116 points and 64 comments on Hacker News. The excerpt available gives no further detail on the argument itself.",
+   "more": "The essay, published by MIT Press Reader, argues that AI is making writing and media sound increasingly similar. It drew substantial discussion on Hacker News, with 116 points and 64 comments. The excerpt available does not include further detail from the article itself.",
+   "item_ids": [
+    "hn:51099528"
+   ],
+   "items": [
+    {
+     "id": "hn:51099528",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "AI is making everything sound the same",
+     "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+     "published": "2026-12-29T05:47:47+00:00",
+     "excerpt": "116 points, 64 comments. Discussion: https://news.ycombinator.com/item?id=51099528"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T05:47:47+00:00"
+  }
+ ]
+}
