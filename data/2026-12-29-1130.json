@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-29",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Neuphonic's NeuTTS Mini 1 trends on Hugging Face as on-device TTS model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "NeuTTS Mini 1, a lightweight on-device text-to-speech model from Neuphonic with voice-cloning and six-language support, is trending on Hugging Face with over 11,700 downloads.",
+   "more": "NeuTTS Mini 1 is distributed in GGUF format, a quantized format suited to running locally rather than on a server. It supports six languages — English, French, German, Spanish, Portuguese and Italian — and includes voice-cloning capability. On Hugging Face the model has drawn 588 likes and 11,747 downloads. Its rise on the trending list points to interest in compact, locally-run speech synthesis, though benchmark comparisons against other on-device TTS models aren't given in the listing.",
+   "item_ids": [
+    "hf-trending:neuphonic/neutts-mini-1"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:neuphonic/neutts-mini-1",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: neuphonic/neutts-mini-1",
+     "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+     "published": "2026-12-15T14:57:55+00:00",
+     "excerpt": "text-to-speech, 588 likes, 11747 downloads. Tags: gguf, speech, multilingual, voice-cloning, on-device, text-to-speech, en, fr, de, es, pt, it"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-15T14:57:55+00:00"
+  },
+  {
+   "title": "Anthropic support article describes removing a fraud-prevention test from Claude",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "A support.claude.com article says Anthropic has removed a fraud prevention test from Claude; the Hacker News post discussing it drew 116 points and 92 comments.",
+   "more": "The available detail is limited to the support article's title, which states that a fraud prevention test has been removed from Claude. The Hacker News submission of the article drew notable engagement, reaching 116 points and 92 comments. Which test was removed, why, and what effect it has for users aren't covered in the excerpt collected.",
+   "item_ids": [
+    "hn:51097445"
+   ],
+   "items": [
+    {
+     "id": "hn:51097445",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "published": "2026-12-29T01:18:53+00:00",
+     "excerpt": "116 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51097445"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T01:18:53+00:00"
+  }
+ ]
+}
