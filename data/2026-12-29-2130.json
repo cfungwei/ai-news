@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-29",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Wired: the push to merge AI with the brain via brain-computer interfaces",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired examines how AI industry figures, who have long discussed merging human and artificial intelligence, are increasingly pursuing brain-computer interfaces as the mechanism to do it.",
+   "more": "The piece describes AI industry figures who have long discussed merging human and artificial intelligence now pursuing brain-computer interfaces, or BCIs, as the mechanism to do it. The excerpt does not name specific companies, products, or BCI projects involved.",
+   "item_ids": [
+    "wired-ai:6b1b3137be1e8318a5693b5b"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1b3137be1e8318a5693b5b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "Get Ready for AI in Your Brain",
+     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "published": "2026-12-29T11:00:00+00:00",
+     "excerpt": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T11:00:00+00:00"
+  },
+  {
+   "title": "Microsoft study: coding agents do better without a fixed team structure",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Microsoft researchers found AI coding agents organized into flexible teams, which can recruit a teammate as soon as a gap appears, passed more tests and cost less than fixed teams using GPT-6.2 Sol.",
+   "more": "Microsoft researchers tested an approach called SMAT, in which any AI coding agent can recruit a teammate as soon as it spots a gap in the team's capabilities, rather than working within a fixed team structure. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams. The flexible approach also cost just over 40 percent less than the fixed-team baseline. The researchers note that whether agent teams are worth using in the first place is still up for debate.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44936"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44936",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+     "published": "2026-12-29T10:16:13+00:00",
+     "excerpt": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared firs"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T10:16:13+00:00"
+  },
+  {
+   "title": "New framework lets robot teams share a predictive 'brain' for coordination",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new multi-robot manipulation framework lets robots share a predictive model for team coordination while each keeps its own local controller, aiming to balance centralized planning with decentralized execution.",
+   "more": "Multi-robot manipulation tasks require robots to coordinate while each reliably executes its own actions. Existing methods trade off between decentralized policies, which keep per-robot controllers but lack shared context, and centralized policies, which model team interactions but tightly couple coordination with action generation. The new framework, called Look Ahead Together Act Locally, aims to combine both: a shared predictive model gives robots global context for planning, while action execution stays local to each robot. The paper frames this as a way to preserve the reliability of per-robot control without losing team-level coordination. The available excerpt does not include evaluation results.",
+   "item_ids": [
+    "hf-papers:2612.45387"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.45387",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+     "url": "https://huggingface.co/papers/2612.45387",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "FileMem stores personal files at multiple levels of detail for AI assistants",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce FileMem, a memory system for personal file assistants that stores observations at multiple fidelities, addressing a gap between compact retrieval representations and the detail needed to answer specific questions.",
+   "more": "Personal file assistants need to find and interpret evidence across documents, images, audio and video, but representations optimized for retrieval often omit details needed to answer a particular question, a mismatch the paper calls the 'level-of-detail gap.' FileMem addresses this by storing observations at multiple fidelities rather than a single compressed form. For each claim a query requires, FileMem assesses whether a stored observation is eligible for that claim type. The excerpt does not specify how FileMem performed against existing retrieval systems.",
+   "item_ids": [
+    "hf-papers:2612.42665"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.42665",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+     "url": "https://huggingface.co/papers/2612.42665",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whethe"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Codar-DNA-Bench finds DNA language models struggle on repetitive genome regions",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, Codar-DNA-Bench, tests whether DNA language models can distinguish similar gene copies and repetitive DNA regions. Six models scored only 9 to 42 out of 100 across 555 test items.",
+   "more": "Codar-DNA-Bench is designed to test whether DNA language models can distinguish gene copies and identify the specific bases that set them apart. It includes 555 controlled items covering paralog discrimination, copy localization, genomic rearrangements, haplotype recombination and tandem repeats in the human genome. Six DNA language models with fixed decoders were evaluated, scoring between 9.41 and 42.42 out of 100. The low scores suggest these models struggle with the homologous and repetitive regions the benchmark targets. The excerpt does not name the specific models tested.",
+   "item_ids": [
+    "hf-papers:2612.44391"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.44391",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+     "url": "https://huggingface.co/papers/2612.44391",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 over"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "C2A-Kernel-Bench benchmarks AI agents migrating CUDA kernels to Ascend chips",
+   "tags": [
+    "research",
+    "agents",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new benchmark, C2A-Kernel-Bench, evaluates how well autonomous coding agents can continually adapt CUDA kernels for Ascend hardware, a process requiring repeated profiling and validation.",
+   "more": "Cross-architecture kernel migration needs both functional correctness and high performance, and adapting to new hardware typically means repeated profiling, optimization and validation, a cycle the paper calls Continuous Kernel Evolution. C2A-Kernel-Bench is built to benchmark autonomous coding agents on this kind of continual kernel refinement, specifically for migrating CUDA kernels to Ascend hardware. The paper frames the ability to keep refining optimization strategies from hardware feedback under time constraints as a hallmark of intelligent coding agents. The excerpt is cut off before describing specific results or which agents were tested.",
+   "item_ids": [
+    "hf-papers:2612.44332"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.44332",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+     "url": "https://huggingface.co/papers/2612.44332",
+     "published": "2026-12-29T00:00:00+00:00",
+     "excerpt": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with object"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "title": "Anthropic pulls Claude Desktop module after it secretly scanned user devices",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic removed an undisclosed 'Umber Finch' module from Claude Desktop that ran 153 native system queries on a user's PC, after a developer flagged it as spyware-like behavior.",
+   "more": "The module, internally named 'Umber Finch,' was uncovered by Chinese developer WildVariable, who found it performed 153 native system queries gathering information about his PC. The discovery drew backlash describing the feature as 'spyware,' since it operated without disclosure to users. Anthropic removed the module from the Claude Desktop app following the criticism. The story also drew significant attention on Hacker News, with 166 points and 65 comments. The excerpt does not specify what the collected data was used for or how long the module had been active.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1063167",
+    "hn:51101985"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1063167",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "published": "2026-12-29T11:11:29+00:00",
+     "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]"
+    },
+    {
+     "id": "hn:51101985",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "published": "2026-12-29T11:12:53+00:00",
+     "excerpt": "166 points, 65 comments. Discussion: https://news.ycombinator.com/item?id=51101985"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-29T11:12:53+00:00"
+  },
+  {
+   "title": "The Verge previews Congress' 2027 plans to regulate Big Tech and AI",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Democrats campaigned on Big Tech and AI accountability in the 2026 midterms, partly over fears about AI data centers raising energy rates; The Verge previews their plans once the new Congress convenes.",
+   "more": "Democrats made Big Tech and AI regulation a major theme of the 2026 midterm elections. Much of that messaging centered on accountability and affordability, including fears that AI data centers are driving up energy rates. The new Congress convenes on January 3rd, when Democrats will get a chance to act on those campaign promises. The excerpt does not detail specific bills or proposals under consideration.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062287"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062287",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "published": "2026-12-29T13:00:00+00:00",
+     "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T13:00:00+00:00"
+  },
+  {
+   "title": "Sony's new PlayStation privacy policy lets it train AI on your data",
+   "tags": [
+    "policy",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Sony updated its PlayStation privacy policy to allow AI training on users' personal data, with no option to opt out, according to a widely discussed report.",
+   "more": "Sony has updated its PlayStation privacy policy to permit training AI systems on users' personal data, and the policy reportedly gives users no way to opt out. The story drew significant attention on Hacker News, with 218 points and 135 comments. The excerpt does not specify what categories of data are covered or when the policy change takes effect.",
+   "item_ids": [
+    "hn:51102198"
+   ],
+   "items": [
+    {
+     "id": "hn:51102198",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+     "published": "2026-12-29T11:37:46+00:00",
+     "excerpt": "218 points, 135 comments. Discussion: https://news.ycombinator.com/item?id=51102198"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T11:37:46+00:00"
+  },
+  {
+   "title": "Wired rounds up 2026's worst hacks, including AI agent breaches",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired's year-end roundup covers 2026's biggest digital security incidents, including breaches attributed to secret AI agents and attacks on US water utilities.",
+   "more": "The roundup covers what Wired calls the year's biggest digital threats, including breaches attributed to covert AI agents and attacks targeting US water utilities. It also references incidents involving compromised smart devices, described in the piece as 'the fridges.' The excerpt does not provide further detail on specific incidents, the organizations affected, or how they were resolved.",
+   "item_ids": [
+    "wired-ai:6b2052cdb5d925f0d7235a48"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b2052cdb5d925f0d7235a48",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "The Worst Hacks of 2026",
+     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "published": "2026-12-29T10:00:00+00:00",
+     "excerpt": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T10:00:00+00:00"
+  },
+  {
+   "title": "Amazon's health AI flagged a security flaw in its own code, researchers say",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Security firm Rein Security says it used plain English prompts to get Amazon's health assistant to describe its own code and surface a potential risk to patient data; Amazon disputes the severity.",
+   "more": "Rein Security says it prompted Amazon's health AI assistant in plain English to describe its own underlying code, which led the assistant to flag a potential security risk affecting patient data. Amazon has responded by saying the researchers overstated the danger. The excerpt does not detail the specific vulnerability, how it could be exploited, or what remediation, if any, has occurred.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44945"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44945",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Amazon's Health AI points out potential security flaws in its own code",
+     "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+     "published": "2026-12-29T10:01:39+00:00",
+     "excerpt": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T10:01:39+00:00"
+  },
+  {
+   "title": "OpenAI's Codex Cloud adds live browser previews for iPhone and iPad apps",
+   "tags": [
+    "tools",
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's Codex Cloud now lets developers build and preview iPhone and iPad apps directly in the browser, with interactive previews on desktop and iPhone for ChatGPT Plus, Pro and Business users.",
+   "more": "Codex Cloud now supports developing and testing iPhone and iPad apps directly in the browser, without requiring an Xcode setup. Interactive previews work on both desktop and iPhone, and the feature is available to ChatGPT Plus, Pro, and Business subscribers. There is no preview support for Android or Apple Watch apps. Users still need a Mac with Xcode installed to actually install the app on a device.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44934"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44934",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+     "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+     "published": "2026-12-29T09:35:14+00:00",
+     "excerpt": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T09:35:14+00:00"
+  },
+  {
+   "title": "The Verge: Claude's new office suite nudges toward 'workplace slopification'",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge argues Claude's new office suite, letting users build documents alongside the chatbot, makes practical sense but risks contributing to AI-generated workplace content, or 'slop.'",
+   "more": "The piece notes that Claude's version of Google Docs lets people who already spend time with the chatbot at work build shareable documents without leaving it. The author describes trying Claude's office suite and says something 'slippery' nagged at them about it. The excerpt does not elaborate further on specific features or the source of that unease.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1058674"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1058674",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "published": "2026-12-29T13:00:00+00:00",
+     "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T13:00:00+00:00"
+  },
+  {
+   "title": "OpenAI tells staff to prioritize revenue over growth ahead of 2027 IPO",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI is urging employees to prioritize revenue and compute efficiency over user growth as it targets an IPO in early 2027, per the Financial Times, amid investor skepticism about its $1.25 trillion valuation goal.",
+   "more": "According to the Financial Times, OpenAI is telling employees to prioritize revenue over user growth as the company targets an IPO in the first half of 2027. President Greg Brockman is reportedly urging staff to use computing power more efficiently. Most investors are said to be balking at OpenAI's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to demonstrate how much further it can grow before going public.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44950"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44950",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+     "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+     "published": "2026-12-29T11:00:10+00:00",
+     "excerpt": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-29T11:00:10+00:00"
+  }
+ ]
+}
