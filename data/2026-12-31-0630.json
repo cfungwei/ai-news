@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-31",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "HN users report Claude 5.6 refusing genealogical research requests",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion, with 107 points and 87 comments, centers on reports that Claude 5.6 is declining to help with genealogical research, linked via an imgur screenshot.",
+   "more": "The discussion links to an imgur screenshot rather than an article, so no written detail accompanies the claim. It drew 107 points and 87 comments on Hacker News, suggesting notable user interest or frustration. The specifics of what triggers the refusal, and whether it is a deliberate policy or a bug, aren't given in the item itself.",
+   "item_ids": [
+    "hn:51122825"
+   ],
+   "items": [
+    {
+     "id": "hn:51122825",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude 5.6 now bans genealogical research?",
+     "url": "https://imgur.com/a/3YQon9a",
+     "published": "2026-12-30T19:13:52+00:00",
+     "excerpt": "107 points, 87 comments. Discussion: https://news.ycombinator.com/item?id=51122825"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T19:13:52+00:00"
+  },
+  {
+   "title": "NEJM AI to fold AI checks into peer review, cut reviewers to one",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Medical journal NEJM AI is cutting its peer-review requirement from two outside reviewers to one starting in 2027, folding in AI-assisted editorial checks as it struggles to find enough reviewers for a growing flow of submissions.",
+   "more": "The journal cites a surge in submissions outpacing the supply of available reviewers as the reason for the change. Under the new approach, AI tools are limited to flagging possible errors in a manuscript; they cannot issue recommendations on acceptance. Editorial decisions remain entirely in the hands of human editors. The report doesn't specify which AI system NEJM AI plans to use for these checks.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44961"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44961",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+     "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+     "published": "2026-12-30T18:17:47+00:00",
+     "excerpt": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision. The article Medical journal NEJM AI makes AI checks a standard part of peer review appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T18:17:47+00:00"
+  },
+  {
+   "title": "South Korea issues guidance letting officials hang up on AI agents",
+   "tags": [
+    "policy",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "South Korea's government issued emergency guidance letting public employees end calls from AI agents at their own discretion, as weekly users of one such calling app surged roughly 50-fold, to about 1.17 million, in under two months.",
+   "more": "The new guidance applies to government employees dealing with calls initiated by AI agents, granting them latitude to simply hang up. It follows a sharp rise in the use of an AI calling app, whose weekly user base reportedly jumped about 50 times over, to roughly 1.17 million, in less than two months. The decoder report doesn't name the app or describe what the agents are calling about. It's also unclear whether similar discretion will be extended outside government roles.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45029"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45029",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "When AI agents call, South Korea says it's OK to hang up",
+     "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+     "published": "2026-12-30T16:38:56+00:00",
+     "excerpt": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T16:38:56+00:00"
+  },
+  {
+   "title": "FBI investigates cyberattack that stole Google Gemini 4 code",
+   "tags": [
+    "policy",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is reportedly cooperating with an FBI investigation into a cyberattack that let hackers steal source code from two of its newly released Gemini models, the Financial Times reports, citing a person familiar with the matter.",
+   "more": "The Financial Times broke the news, citing a person familiar with the matter, that the FBI is looking into the breach. Attackers reportedly took source code tied to Google's two most recently released Gemini models, including Gemini 4. The full scope of what was stolen hasn't been confirmed. Neither Google nor the FBI has disclosed the attackers' identity or method of entry.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1063534"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1063534",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "published": "2026-12-30T14:28:47+00:00",
+     "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T14:28:47+00:00"
+  },
+  {
+   "title": "ByteDance launches SeedWorld, a programmable 4D world model",
+   "tags": [
+    "models",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "ByteDance introduced SeedWorld, a \"programmable world model\" that builds interactive 4D environments complete with physics, memory and sound, which users can steer in real time using a mouse, keyboard or voice.",
+   "more": "According to the report, SeedWorld lets users manipulate cameras, objects and in-world events in real time using standard input devices or voice commands. ByteDance says early testing showed that robots trained inside SeedWorld performed real-world tasks more successfully afterward. The model is pitched as generating environments with built-in physics simulation and persistent memory. Access is currently limited to a preview version offered only to select corporate partners by invitation.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45009"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45009",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+     "published": "2026-12-30T14:46:24+00:00",
+     "excerpt": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T14:46:24+00:00"
+  },
+  {
+   "title": "GitHub project 'Shrooms.md' pitches recreational drugs for AI agents",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub repo called Shrooms.md, framed as \"recreational drugs for your agent,\" gained traction on Hacker News with 311 points and 108 comments, though what it actually does isn't described in the item itself.",
+   "more": "The Hacker News item provides only the project's provocative title and discussion stats, 311 points and 108 comments, without describing what the project's code does. The name suggests some kind of novelty or satirical tool aimed at altering AI agent behavior, but no further detail is available from the item alone.",
+   "item_ids": [
+    "hn:51120843"
+   ],
+   "items": [
+    {
+     "id": "hn:51120843",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Shrooms.md – recreational drugs for your agent",
+     "url": "https://github.com/xraymemory/shrooms.md",
+     "published": "2026-12-30T16:34:35+00:00",
+     "excerpt": "311 points, 108 comments. Discussion: https://news.ycombinator.com/item?id=51120843"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T16:34:35+00:00"
+  },
+  {
+   "title": "TechCrunch guide shows how to turn off Google Docs AI pop-ups",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch published a guide explaining how to disable the recurring 'write with Gemini' prompts that appear in Google Docs, for users who find them intrusive.",
+   "more": "TechCrunch's guide walks through disabling the 'write with Gemini' pop-ups that appear while editing in Google Docs. The piece frames the prompts as unwanted interruptions for many users, without detailing Google's reasoning for including them by default.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3134048"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3134048",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "published": "2026-12-30T15:27:00+00:00",
+     "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T15:27:00+00:00"
+  },
+  {
+   "title": "SpaceX reportedly used Anthropic's Claude to train Grok",
+   "tags": [
+    "industry",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "The New York Times reports that SpaceX spent over a year secretly using Anthropic's Claude to train Elon Musk's Grok chatbot, continuing through workaround accounts after Anthropic blocked access, until Anthropic's complaints led SpaceX to end the effort.",
+   "more": "The report says SpaceX's use of Claude to train Grok continued for more than a year before Anthropic cut the company off. SpaceX staff then reportedly turned to personal accounts and third-party providers to keep the training running. Only after Anthropic raised objections did SpaceX wind down the related projects, which the report says involved hundreds of people. It isn't clear how this training affected Grok's eventual behavior, or how xAI has responded to the account.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45038",
+    "hn:51121955"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45038",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+     "published": "2026-12-30T17:35:15+00:00",
+     "excerpt": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. The article Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers appeared first on The Decoder ."
+    },
+    {
+     "id": "hn:51121955",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "published": "2026-12-30T18:09:34+00:00",
+     "excerpt": "390 points, 310 comments. Discussion: https://news.ycombinator.com/item?id=51121955"
+    }
+   ],
+   "coverage": 2,
+   "newest": "2026-12-30T18:09:34+00:00"
+  },
+  {
+   "title": "Nate Silver essay: 'Nobody asked for this AI future' sparks HN debate",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Nate Silver essay arguing that the current AI boom wasn't something the public asked for drew significant Hacker News discussion, with 139 points and 116 comments.",
+   "more": "The Hacker News item gives no detail beyond the title and discussion stats: 139 points and 116 comments at time of writing. The piece is published on Nate Silver's own newsletter rather than a traditional news outlet.",
+   "item_ids": [
+    "hn:51123733"
+   ],
+   "items": [
+    {
+     "id": "hn:51123733",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Nobody asked for this AI future",
+     "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+     "published": "2026-12-30T20:14:05+00:00",
+     "excerpt": "139 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51123733"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T20:14:05+00:00"
+  }
+ ]
+}
