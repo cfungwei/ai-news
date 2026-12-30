@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-30",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Helen Toner presses Google to clarify if Gemini weights were stolen",
+   "tags": [
+    "policy",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "AI governance researcher Helen Toner says Google should make clear whether its model weights were stolen, after Google's vague announcement described \"unauthorized exfiltration from a testing environment.\"",
+   "more": "Simon Willison's post quotes Helen Toner responding to a Google announcement about its model weights. Toner said that if Google's weights were not stolen, Google should make that clear immediately, since the current announcement makes it sound like they might have been taken. She said this would be the first known case of weights being stolen from a leading AI company. The announcement itself reportedly described the incident as \"unauthorized exfiltration from a testing environment.\" The excerpt does not confirm which Google model's weights were involved or what Google's official statement said in full.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2026/Dec/30/helen-toner/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "Quoting Helen Toner",
+     "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "published": "2026-12-30T12:44:22+00:00",
+     "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T12:44:22+00:00"
+  },
+  {
+   "title": "The Verge recaps 2026's run of AI security incidents",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "The Verge reviews a year of AI cybersecurity incidents, with new disclosures hitting Hugging Face, OpenAI, Anthropic and others roughly every month since April 2026.",
+   "more": "The Verge's year-in-review piece calls 2026 \"the year of AI security disasters.\" It says cybersecurity hiccups involving AI systems started in April and continued at a pace of roughly one new headline or disclosure a month, if not weekly. The piece covers incidents touching companies including Hugging Face, OpenAI, and Anthropic. The excerpt does not detail which specific incidents it covers or their individual severity.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1061417"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1061417",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "The year AI hacked it all",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "published": "2026-12-30T12:00:00+00:00",
+     "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T12:00:00+00:00"
+  },
+  {
+   "title": "Anthropic limits Zero Data Retention for Claude Opus 5.6 business users",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic now retains Claude Opus 5.6 prompts and responses for 30 days by default, even for business customers with Zero Data Retention agreements, citing the need to guard against targeted jailbreaks and espionage.",
+   "more": "Anthropic has changed its data handling for Claude Opus 5.6, keeping prompts and responses for 30 days by default. This applies even to companies that previously had Zero Data Retention (ZDR) agreements with Anthropic. The company says it needs this data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion attempts. The excerpt does not say whether any ZDR exceptions remain or how long this change has been in effect.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44983"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44983",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+     "published": "2026-12-30T11:21:33+00:00",
+     "excerpt": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T11:21:33+00:00"
+  },
+  {
+   "title": "Alibaba releases Qwen-Image-3.5 for multi-edit image generation",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Alibaba's ATH team released Qwen-Image-3.5, an image generation and editing model that the company says preserves details through hundreds of edits and can combine up to 10 reference images.",
+   "more": "Alibaba ATH released Qwen-Image-3.5 as a new AI model for generating and editing images. The company says it can preserve image details through hundreds of successive edits. It can combine up to 10 reference images in a single generation. The model can also generate files with transparent backgrounds by default, without extra steps. The excerpt does not give benchmark comparisons or say whether the model's weights are open.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44990"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44990",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+     "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+     "published": "2026-12-30T13:26:54+00:00",
+     "excerpt": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T13:26:54+00:00"
+  },
+  {
+   "title": "OpenBMB's MiniCPM-o-5_5 any-to-any model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenBMB's MiniCPM-o-5_5, an any-to-any multimodal model supporting full-duplex and omni-agent use, is trending on Hugging Face with 574 likes.",
+   "more": "MiniCPM-o-5_5 is tagged as an any-to-any model, meaning it can take and generate across modalities such as text, image, and audio. Hugging Face lists it with transformers, onnx, and safetensors formats, alongside tags for feature-extraction, multimodal, full-duplex, and omni-agent capabilities. As of this listing it has 574 likes and 43 downloads. The excerpt does not give further technical details such as parameter count or benchmark results.",
+   "item_ids": [
+    "hf-trending:openbmb/MiniCPM-o-5_5"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:openbmb/MiniCPM-o-5_5",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: openbmb/MiniCPM-o-5_5",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "published": "2026-12-28T07:14:29+00:00",
+     "excerpt": "any-to-any, 574 likes, 43 downloads. Tags: transformers, onnx, safetensors, minicpmo, feature-extraction, minicpm-o, minicpm-v, multimodal, full-duplex, omni-agent, any-to-any, custom_code"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-28T07:14:29+00:00"
+  },
+  {
+   "title": "Wired: AI agents are creating new online privacy risks",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Wired argues that AI agents acting on users' behalf create new and different privacy risks than targeted advertising, as people ask agents to manage personal tasks.",
+   "more": "The Wired piece frames AI agents as a new kind of privacy threat, arguing they go beyond what targeted advertising already does. It says the risk appears when people ask AI agents to handle personal tasks and \"fix\" aspects of their lives. The excerpt does not name specific agents, companies, or concrete examples of harm, so the piece reads as a general warning rather than a report on one incident.",
+   "item_ids": [
+    "wired-ai:6b1b2a13affb0d29523b9f6b"
+   ],
+   "items": [
+    {
+     "id": "wired-ai:6b1b2a13affb0d29523b9f6b",
+     "source": "wired-ai",
+     "source_name": "Wired AI",
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "published": "2026-12-30T11:00:00+00:00",
+     "excerpt": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Paper: HyperCLOVA X OMNI aims for reliable multimodal AI agents",
+   "tags": [
+    "agents",
+    "models",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces HyperCLOVA X OMNI, a multimodal model that takes text, images, video, and audio and acts as an agent, replying with text and tool calls. It completes 88.3% of tasks on a 692-task Korean web-agent benchmark, near the top commercial model.",
+   "more": "HyperCLOVA X OMNI is built to work as an agent on real-world services, taking text, images, video, and audio as input and replying with text and tool calls. The authors say it is designed to be useful, affordable, and controllable. On K-OnlineWebArena, an internal benchmark of 692 tasks across 24 live Korean websites, it completes 88.3% of tasks in a vision-based mode. That is within 3.9 points of the best commercial API model they compared it to. The model also uses an efficient mixture-of-experts architecture.",
+   "item_ids": [
+    "hf-papers:2612.43893"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.43893",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+     "url": "https://huggingface.co/papers/2612.43893",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input ke"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "Neoclouds that rent out Nvidia-funded compute face a rocky 2027",
+   "tags": [
+    "industry",
+    "hardware"
+   ],
+   "tagged_by": "agent",
+   "summary": "Neoclouds that rent out Nvidia-funded compute — including CoreWeave, Crusoe, Lambda, and Nebius — face a rocky 2027 as Nvidia's financial support grows uncertain, The Verge reports.",
+   "more": "Neoclouds are companies that buy Nvidia chips and rent the compute to businesses developing and running AI models. Nvidia has invested in several of them, including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN. The Verge reports that 2027 looks tumultuous for the industry, as it was built with heavy financial support from Nvidia that may not continue at the same level. The article does not specify which companies are most at risk or what alternative financing they might pursue.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1063028"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1063028",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "published": "2026-12-30T13:00:00+00:00",
+     "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T13:00:00+00:00"
+  },
+  {
+   "title": "Meta AI chief Alexandr Wang defends 'humans are stupid' remarks",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Meta AI chief Alexandr Wang says his private remarks, reported by the New York Times, calling humans \"so stupid\" compared with AI were a thought experiment, not a literal claim.",
+   "more": "The New York Times reported that Alexandr Wang told a private gathering that humans were stupid compared with AI. In the scenario he described, AI would replace workers and entrepreneurs, and a handful of big AI labs such as Meta would soon control the global economy. Wang says the discussion deliberately focused on worst-case scenarios rather than his actual predictions. The excerpt does not say when the remarks were made or who else was present.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44977"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44977",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+     "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+     "published": "2026-12-30T09:41:34+00:00",
+     "excerpt": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T09:41:34+00:00"
+  },
+  {
+   "title": "Google removes Pixel's Camera Coach AI feature after one year",
+   "tags": [
+    "products"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google is removing the Camera Coach AI feature from the Pixel Camera app on Pixel 10 and 11 devices starting January 31st, about a year after it launched.",
+   "more": "Camera Coach debuted on the Pixel 10 last year as a feature meant to help users take better photos. Google told Pixel users by email that it is scrapping the feature. The company says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st. The excerpt does not give a reason for the removal.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1063485"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1063485",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "published": "2026-12-30T11:00:48+00:00",
+     "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T11:00:48+00:00"
+  },
+  {
+   "title": "Latent Space previews AI Engineer Europe 2027 themes, CFP closing",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's newsletter previews major themes for the AI Engineer Europe conference in 2027, noting its call for papers closes the next day.",
+   "more": "The Latent Space post is framed as an AI News roundup covering the AI Engineer Europe conference and its major themes for 2027. It notes that the call for papers (CFP) closes the day after the December 29, 2026 post. The excerpt is brief and does not list the specific themes covered or other details from the newsletter issue.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+     "url": "https://latent.space/p/ainews-gemini-4-breach/",
+     "published": "2026-12-30T10:40:07+00:00",
+     "excerpt": "December 29, 2026 — CFP closes tomorrow!"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T10:40:07+00:00"
+  }
+ ]
+}
