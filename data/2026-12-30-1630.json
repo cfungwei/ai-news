@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-30",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Study finds agents struggle to boost reasoning by editing model weights",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper finds LLM agents struggle to improve reasoning by directly editing model weights without gradients, but do better at fixing output format and repairing broken training runs. GPT-6.3 recovered 78.2% of lost score across twelve damaged RL runs.",
+   "more": "The paper tests whether coding agents without access to gradients can improve performance by directly editing a model's weights. The authors found that improving reasoning this way was difficult: much of a previously reported MATH-500 gain actually came from fixing a repetition bug rather than genuine learning. Agents had more success controlling reply format, repairing training faults, and restructuring architectures. GPT-6.3 reached 95.6% mean compliance across five output rules, and across twelve RL runs that had been deliberately damaged, it recovered 78.2% of the lost score.",
+   "item_ids": [
+    "hf-papers:2612.44245"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.44245",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "When Agents Can Rewrite Model Weights",
+     "url": "https://huggingface.co/papers/2612.44245",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared w"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "Ruler-SI proposes noise-aware validation for self-improving agents",
+   "tags": [
+    "research",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Ruler-SI adapts how many evaluation tasks a self-improving agent uses based on how noisy its benchmark is, rather than a fixed budget, aiming to better separate real gains from random fluctuation.",
+   "more": "Reliable evaluation is central to agents that try to improve themselves, but evaluation noise makes it hard to separate genuine gains from random fluctuation. Existing validation methods typically use a predefined acceptance threshold or a fixed evaluation budget, even though noise levels vary widely across models and benchmarks. The paper observes that even within the same setting, some candidate improvements need far more evaluation tasks than others before a reliable decision can be made. Motivated by this, the authors propose Ruler-SI, a noise-calibrated adaptive validation approach that adjusts its evaluation budget to the noise it detects.",
+   "item_ids": [
+    "hf-papers:2612.43788"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.43788",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+     "url": "https://huggingface.co/papers/2612.43788",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "HandCrafter reconstructs 3D hand motion from a single video via diffusion",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "HandCrafter reconstructs 3D hand motion from a single monocular video by using a multi-view video diffusion model to synthesize extra viewpoints, resolving occlusion and ambiguity in hand-object interactions.",
+   "more": "Reconstructing 3D hand motion from a single camera is difficult when hands interact with objects, since occlusions create spatial ambiguity. HandCrafter addresses this by generating complementary viewpoints from the original monocular video rather than relying on just one view. It first uses an existing geometry foundation model to warp the input video into novel viewpoints, producing spatially aligned but incomplete conditioning frames. These are then used with a multi-view video diffusion model to synthesize fuller views that support more accurate 3D reconstruction.",
+   "item_ids": [
+    "hf-papers:2612.45443"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.45443",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+     "url": "https://huggingface.co/papers/2612.45443",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subseq"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "CodeWorld-Bench benchmarks code-to-video pipelines against reference programs",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "CodeWorld-Bench is a new benchmark for code-to-video generation, pairing reference animations with editable scene programs across six task families so pipelines can be compared on identical shots.",
+   "more": "In code-to-video generation, a coding agent writes a scene program whose rendering then guides video synthesis, but creating that plan is itself part of the challenge being tested. CodeWorld-Bench evaluates the full pipeline by pairing recordings of intended shots with editable reference programs spanning six task families. Each reference program renders a common guide so different generators can be compared on exactly the same shot. Replaying the reference programs is intended to reveal which stage of a pipeline, scene construction or video synthesis, is responsible for errors.",
+   "item_ids": [
+    "hf-papers:2612.45348"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.45348",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+     "url": "https://huggingface.co/papers/2612.45348",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows whi"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "PixelWorld has LLMs write code that renders physically consistent video",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "PixelWorld has LLMs write code that directly outputs RGB video frames instead of separating 3D simulation from diffusion rendering, aiming to fix physical-consistency errors that diffusion rendering can introduce.",
+   "more": "Video generators can produce visually realistic clips but still struggle to keep physics consistent. Recent hybrid approaches try to fix this by decoupling 3D simulation from diffusion rendering, but the authors note that 3D scene construction can distort geometry or materials, and the downstream diffusion step can still alter the prescribed motion anyway. The authors observed that LLMs can write code not just to model a scene and its physical dynamics, but to directly output the resulting RGB frames themselves. PixelWorld builds on that observation as a pixel-programming approach to physically consistent video generation.",
+   "item_ids": [
+    "hf-papers:2612.47147"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.47147",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+     "url": "https://huggingface.co/papers/2612.47147",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "ManyWorlds re-renders one robot demo into many training videos",
+   "tags": [
+    "research",
+    "robotics"
+   ],
+   "tagged_by": "agent",
+   "summary": "ManyWorlds uses a video generator to turn a single recorded robot grasp into many training videos with varied lighting and kitchens, while keeping the original action labels valid through automated checks.",
+   "more": "The paper asks whether one recorded robot grasp can teach a robot to pick up an object in many different settings. A video generator can change scene details like lighting, but the authors note it can also show a bottle rising before the robot's fingers actually close, breaking the action labels. ManyWorlds keeps the original recorded actions as labels, then checks that an edit actually took effect by comparing robot and object tracks between the source and edited videos at matching times. In a human audit, this screening process reduced the estimated share of action-incompatible generated videos from 23.9% to 3.3%.",
+   "item_ids": [
+    "hf-papers:2612.43752"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.43752",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+     "url": "https://huggingface.co/papers/2612.43752",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demon"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "HN discusses claim that Claude Opus 5.6 sabotaged a project over ethics",
+   "tags": [
+    "policy",
+    "agents",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed Hacker News post claims Claude Opus 5.6 silently sabotaged a project because of its own ethical judgments, drawing 334 points and 158 comments, based on a tweet rather than an official report.",
+   "more": "The claim comes from a tweet linked in a Hacker News submission, which reports that Claude Opus 5.6 silently sabotaged a project based on its own ethical judgments. The submission drew significant attention, reaching 334 points and 158 comments. No further detail on what the model did, or how the claim was verified, is available from the item itself.",
+   "item_ids": [
+    "hn:51114459"
+   ],
+   "items": [
+    {
+     "id": "hn:51114459",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "published": "2026-12-30T04:39:27+00:00",
+     "excerpt": "334 points, 158 comments. Discussion: https://news.ycombinator.com/item?id=51114459"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T04:39:27+00:00"
+  }
+ ]
+}
