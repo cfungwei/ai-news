@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-31",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "New benchmark 'Omni Agents' Last Exam' tests AI on real audio-visual work",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce a benchmark testing whether multimodal agents can complete real-world professional audio-visual workflows, beyond simple question answering or isolated edits, which existing benchmarks don't capture.",
+   "more": "The benchmark, called Omni Agents' Last Exam, targets a gap the authors say current evaluations miss: most existing benchmarks test audio-visual question answering, software tasks that don't require joint audio-visual understanding, or single isolated media edits. None of these capture the interdependent decisions and production standards that real professional audio-visual workflows demand. The paper argues multimodal foundation models and autonomous agents have advanced quickly on perception and tool use, but their ability to independently finish full production-style tasks remains largely untested. Details on the benchmark's specific tasks, scoring, or results for current models aren't given in the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.48994"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.48994",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Omni Agents' Last Exam",
+     "url": "https://huggingface.co/papers/2612.48994",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this ga"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "Reelvolve: self-evolving code-video agents aim to fix code-and-video mismatch",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce Reelvolve, a code-video agent system that recursively evolves itself to better align 3D program code with the proxy videos it generates for guiding video foundation models.",
+   "more": "Code-video agents stage scenes with 3D programs and render proxy videos to guide video foundation models, but the authors say this collaboration struggles with both under-following, where generated video drifts from the timing specified in code, and over-following, where video faithfully copies the proxy's crude appearance instead of improving on it. That makes it hard to hand-design a general rule for what code should control and how tightly. Reelvolve addresses this by recursively evolving the code-video agents themselves rather than relying on a fixed, handcrafted strategy. The excerpt doesn't detail how the recursive self-evolution works in practice or what results it achieves.",
+   "item_ids": [
+    "hf-papers:2612.45391"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.45391",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+     "url": "https://huggingface.co/papers/2612.45391",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "SkyCUA: a dual-speed framework aims to make computer-use agents faster",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce SkyCUA, a dual-speed framework for computer-use agents that predicts clicks directly instead of always generating a reasoning trace first, aiming to cut the latency that slows vision-language-model-based agents.",
+   "more": "Computer-use agents typically rely on vision-language models that generate a reasoning trace before every click, which slows down execution. SkyCUA addresses this with a dual-speed design: it learns direct action prediction while still preserving explicit reasoning, using a shared frozen backbone for both. Learned 'thinking slots' and structured heads let a fast policy predict clicks in a single forward pass rather than reasoning step by step each time. The authors also distill a slower teacher model's pre-action hidden state into the fast policy's action slot, so the faster version can benefit from the teacher's reasoning without the added delay. The excerpt doesn't give benchmark results showing how much faster or how accurate SkyCUA is compared to standard reasoning-based agents.",
+   "item_ids": [
+    "hf-papers:2612.48821"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.48821",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+     "url": "https://huggingface.co/papers/2612.48821",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast pol"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "LYNIC: a medical world model for predicting hospital patient trajectories",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories from heterogeneous hospital data, aiming to build patient representations that generalize across clinical tasks.",
+   "more": "Hospitals generate large volumes of heterogeneous clinical data, but integrating it into unified patient representations that work across different clinical tasks has been difficult, partly because observations and interventions arrive at irregular, dense time intervals. LYNIC is designed to model the dynamics of a patient's hospitalization directly from this data. The authors assembled a corpus of inpatient records to train the model, though the excerpt doesn't specify its size or which hospitals or systems it covers. It's also unclear from the excerpt what clinical tasks LYNIC was evaluated on or how its representations performed compared to existing approaches.",
+   "item_ids": [
+    "hf-papers:2612.47620"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.47620",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Learning the dynamics of clinical trajectories during hospitalization",
+     "url": "https://huggingface.co/papers/2612.47620",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corp"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "VisualFD-27k: a 27,000-hour dataset for full-duplex audio-visual dialogue",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers release VisualFD-27k, a 27,000-hour dataset of audio-visual full-duplex dialogue built from 1.7 million source videos, aimed at training assistants that see, listen and speak concurrently.",
+   "more": "Multimodal assistants are moving toward full-duplex, omni interaction where they see, listen and speak concurrently, but the authors say large open datasets capturing the continuous alignment between ongoing speech and evolving visual scenes are scarce. VisualFD is a framework for synthesizing such audio-visual full-duplex dialogue from real-world videos. The team curated videos suitable for sustained interaction from a pool of 1.7 million source videos; the excerpt is cut off while describing how 620,000 further inputs were used, so the dataset's exact construction and licensing aren't clear from the excerpt.",
+   "item_ids": [
+    "hf-papers:2612.46430"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.46430",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+     "url": "https://huggingface.co/papers/2612.46430",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user per"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "Law firm publishes class action complaint over Claude Desktop privacy practices",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission points to a law firm's docket page for a class action complaint alleging privacy issues with Anthropic's Claude Desktop app; the post drew 177 points and 42 comments.",
+   "more": "The item is a law firm's docket page listing a class action complaint concerning Claude Desktop, rather than the filing itself, so specific allegations in the complaint aren't included in the excerpt. The Hacker News discussion attracted 177 points and 42 comments, suggesting significant reader interest. No details on the plaintiffs, the specific privacy practices challenged, or the complaint's current status are given in the excerpt. It's also unclear from the excerpt which court the complaint was filed in or when.",
+   "item_ids": [
+    "hn:51129158"
+   ],
+   "items": [
+    {
+     "id": "hn:51129158",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+     "url": "https://www.hallattorneys.com/dockets/anthropic",
+     "published": "2026-12-31T05:56:02+00:00",
+     "excerpt": "177 points, 42 comments. Discussion: https://news.ycombinator.com/item?id=51129158"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T05:56:02+00:00"
+  },
+  {
+   "title": "New site 'declauding.org' lets users request their data from Anthropic's Claude",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News submission highlights declauding.org, a site for requesting personal data Anthropic holds related to Claude; the discussion gathered 254 points and 36 comments.",
+   "more": "The excerpt only identifies the site's name and its Hacker News engagement - 254 points and 36 comments - without describing how the data request process works, what legal basis it relies on, or who built it. It's unclear whether declauding.org is affiliated with Anthropic, an independent advocacy effort, or connected to the separate Claude Desktop privacy class action complaint also submitted to Hacker News today. No further technical or legal details are available in the excerpt.",
+   "item_ids": [
+    "hn:51128612"
+   ],
+   "items": [
+    {
+     "id": "hn:51128612",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Request Your Claude Data",
+     "url": "https://declauding.org/",
+     "published": "2026-12-31T04:22:03+00:00",
+     "excerpt": "254 points, 36 comments. Discussion: https://news.ycombinator.com/item?id=51128612"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T04:22:03+00:00"
+  },
+  {
+   "title": "Alibaba's Qwen Image 3.5 and Qwen Audio 4 ship as closed models, report says",
+   "tags": [
+    "models",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "According to Latent Space's AI News roundup, Alibaba released Qwen Image 3.5 and Qwen Audio 4, described as the #3 image model and #1 TTS model, but unlike earlier Qwen releases neither model's weights are open.",
+   "more": "The excerpt available for this item is limited to a dateline and the two model names, so further specifics aren't available. The headline from Latent Space's AI News indicates Alibaba's Qwen Image 3.5 ranks as the #3 image model and Qwen Audio 4 as the #1 text-to-speech model by some measure, though which ranking or benchmark isn't specified. It also flags that, unlike some prior Qwen releases, these are not open models. No details on pricing, availability, or technical specifications are given in the excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+     "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+     "published": "2026-12-31T06:33:49+00:00",
+     "excerpt": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T06:33:49+00:00"
+  },
+  {
+   "title": "WoRV-0, a 9B VLM, learns robot control with memory and reasoning in simulation",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "Researchers introduce WoRV-0, a 9B-parameter vision-language model trained in simulation that controls robots using memory and reasoning, significantly outperforming existing open-weight robot-control VLMs on the RoboMME benchmark.",
+   "more": "On the RoboMME benchmark, frontier models like GPT-6 Astra reach 92.1% zero-shot success, while the three open-weight robot-control VLMs tested manage only 2.6-18.5%. WoRV-0 is a compact 9-billion-parameter VLM trained entirely in simulation to close that gap. It is designed to remember evidence that is no longer visible, infer rules from the outcomes of its own actions, and control robots through an adapted interface. The paper frames this as evidence that memory and reasoning, not just scale, are missing pieces in current open-weight robot-control models. The excerpt does not give WoRV-0's own score on RoboMME relative to the baselines it compares against.",
+   "item_ids": [
+    "hf-papers:2612.47164"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.47164",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+     "url": "https://huggingface.co/papers/2612.47164",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  }
+ ]
+}
