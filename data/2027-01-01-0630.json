@@ -1,0 +1,265 @@
+{
+ "date": "2027-01-01",
+ "edition": "06:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Hacker News discusses Claude Opus 5.6 declining jokes about Anthropic or Dario",
+   "tags": [
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A widely discussed Hacker News thread highlights reports that Claude Opus 5.6 won't make jokes about Anthropic or CEO Dario Amodei, sparking debate about the model's guardrails.",
+   "more": "The discussion stems from a tweet noting that Opus 5.6 declines to joke about Anthropic or its CEO, Dario Amodei. The Hacker News thread drew 139 points and 58 comments, suggesting notable interest in the model's behavior around self-referential humor. No further detail on the model's exact responses is available from the excerpt.",
+   "item_ids": [
+    "hn:51138850"
+   ],
+   "items": [
+    {
+     "id": "hn:51138850",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "published": "2026-12-31T21:12:35+00:00",
+     "excerpt": "139 points, 58 comments. Discussion: https://news.ycombinator.com/item?id=51138850"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T21:12:35+00:00"
+  },
+  {
+   "title": "River AI releases River-1-Base, a 2.66 trillion-parameter open-weight model",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "River AI has released River-1-Base, an open-weight model with 2.66 trillion parameters, drawing significant attention on Hacker News.",
+   "more": "The model, called River-1-Base, is described as having 2.66 trillion parameters and open weights. It was announced via river.ai and generated a Hacker News discussion with 357 points and 73 comments. No further architectural or benchmark details are available from the excerpt.",
+   "item_ids": [
+    "hn:51136885"
+   ],
+   "items": [
+    {
+     "id": "hn:51136885",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "published": "2026-12-31T18:35:42+00:00",
+     "excerpt": "357 points, 73 comments. Discussion: https://news.ycombinator.com/item?id=51136885"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T18:35:42+00:00"
+  },
+  {
+   "title": "AI systems are generating math that experts find strange",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "TechCrunch reports AI models are now producing original mathematical ideas and approaches that even expert mathematicians find unfamiliar or hard to parse.",
+   "more": "TechCrunch reports that AI systems may now be generating ideas of their own, including a new kind of math that strikes experts as strange. The article does not specify which models or labs are behind these results. Further details are not available from the excerpt alone.",
+   "item_ids": [
+    "techcrunch-ai:https://techcrunch.com/?p=3203975"
+   ],
+   "items": [
+    {
+     "id": "techcrunch-ai:https://techcrunch.com/?p=3203975",
+     "source": "techcrunch-ai",
+     "source_name": "TechCrunch AI",
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "published": "2026-12-31T19:27:58+00:00",
+     "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T19:27:58+00:00"
+  },
+  {
+   "title": "The Decoder examines fallout from Claude-assisted Riemann hypothesis proof",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "In 'Frontier Radar #6,' The Decoder explores why Anthropic mathematician Levent Alpöge's Claude-assisted proof of the Riemann hypothesis is prompting a crisis of purpose among mathematicians.",
+   "more": "Alpöge, an Anthropic mathematician, used Claude to prove the Riemann hypothesis, a result he calls 'a loss of a principal guiding light' rather than a triumph. The piece frames this alongside art and code as another domain where producing the output is now just a matter of prompting. It argues the shift raises a crisis of purpose for people who work in these fields. The article doesn't give technical details of the proof itself, focusing instead on its philosophical and economic implications, including who can still afford to spend time thinking deeply.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=44781"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=44781",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+     "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+     "published": "2026-12-31T13:59:56+00:00",
+     "excerpt": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T13:59:56+00:00"
+  },
+  {
+   "title": "'Claude Sift Beacon Evidence' GitHub repo sparks major Hacker News debate",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub repository titled 'Claude Sift Beacon Evidence' became one of the day's most discussed Hacker News threads, with 495 points and 509 comments, though its exact content is unclear from the excerpt.",
+   "more": "The repository, published by David Bellamy, is titled 'Claude Sift Beacon Evidence.' It drew outsized engagement on Hacker News, with 495 points and 509 comments, among the highest of the items in this batch. The excerpt does not describe what the project does or claims, so its substance is unclear.",
+   "item_ids": [
+    "hn:51134890"
+   ],
+   "items": [
+    {
+     "id": "hn:51134890",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "published": "2026-12-31T16:22:24+00:00",
+     "excerpt": "495 points, 509 comments. Discussion: https://news.ycombinator.com/item?id=51134890"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T16:22:24+00:00"
+  },
+  {
+   "title": "Hacker News discusses achieving 'good enough' local AI inference on Mac",
+   "tags": [
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Hacker News discussion examines running AI inference locally on Mac hardware well enough for practical use, drawing 229 points and 140 comments.",
+   "more": "The article, from nightwatchcybersecurity.com, discusses running local AI inference on Mac hardware to a 'good enough' standard. It generated a sizeable Hacker News discussion with 229 points and 140 comments. Specific models, hardware configurations, or performance figures are not given in the excerpt.",
+   "item_ids": [
+    "hn:51132881"
+   ],
+   "items": [
+    {
+     "id": "hn:51132881",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "\"Good Enough\" Local Inference on Mac",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "published": "2026-12-31T14:04:36+00:00",
+     "excerpt": "229 points, 140 comments. Discussion: https://news.ycombinator.com/item?id=51132881"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T14:04:36+00:00"
+  },
+  {
+   "title": "Analysis: every new House Democrat has received Anthropic-linked campaign money",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A GitHub analysis shared on Hacker News finds that every newly elected Democratic member of the U.S. House received campaign contributions from people affiliated with Anthropic, fueling discussion of AI industry political influence.",
+   "more": "The claim comes from a GitHub repository mapping donations from people connected to Anthropic to new Democratic House members. The Hacker News discussion drew 289 points and 166 comments, indicating strong interest in the scope of AI industry campaign giving. The excerpt doesn't detail the methodology or dollar amounts behind the analysis.",
+   "item_ids": [
+    "hn:51137223"
+   ],
+   "items": [
+    {
+     "id": "hn:51137223",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+     "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+     "published": "2026-12-31T19:00:34+00:00",
+     "excerpt": "289 points, 166 comments. Discussion: https://news.ycombinator.com/item?id=51137223"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T19:00:34+00:00"
+  },
+  {
+   "title": "Hacker News audit site flags unrequested 'safety' changes made by Claude",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "A community-run audit site cataloging unrequested 'safety' interventions by Claude drew discussion on Hacker News, with users debating the model's unsolicited content changes.",
+   "more": "The item links to a site, claude-safety-audit, that appears to document cases where Claude made unrequested 'safety'-related changes to user content or output. The Hacker News discussion drew 112 points and 27 comments. The excerpt does not specify particular examples of the flagged changes.",
+   "item_ids": [
+    "hn:51132673"
+   ],
+   "items": [
+    {
+     "id": "hn:51132673",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Unrequested \"safety\" changes by Claude",
+     "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+     "published": "2026-12-31T13:49:01+00:00",
+     "excerpt": "112 points, 27 comments. Discussion: https://news.ycombinator.com/item?id=51132673"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T13:49:01+00:00"
+  },
+  {
+   "title": "Report: OpenAI's 3-month losses exceed Anthropic's losses in its entire history",
+   "tags": [
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A report highlighted on Hacker News claims OpenAI lost more money in a single quarter than Anthropic has lost since its founding, as OpenAI reportedly still pursues going public.",
+   "more": "The report, from 247wallst.com, claims OpenAI's losses over three months exceeded Anthropic's cumulative losses since its founding. It also notes that OpenAI is still pursuing a public listing despite the losses. The Hacker News discussion drew 244 points and 243 comments. The excerpt does not provide the specific dollar figures behind the comparison.",
+   "item_ids": [
+    "hn:51133791"
+   ],
+   "items": [
+    {
+     "id": "hn:51133791",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+     "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+     "published": "2026-12-31T15:09:24+00:00",
+     "excerpt": "244 points, 243 comments. Discussion: https://news.ycombinator.com/item?id=51133791"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T15:09:24+00:00"
+  },
+  {
+   "title": "Latent Space podcast revisits 2026 with Gergely Orosz in year-in-review episode",
+   "tags": [
+    "other"
+   ],
+   "tagged_by": "agent",
+   "summary": "Latent Space's year-end podcast, featuring Gergely Orosz, revisits standout 2026 episodes and discusses how unexpected opportunities shaped the AI engineering community's year.",
+   "more": "The episode's guest describes spending a year writing about JavaScript, TypeScript and React with little traction, until a write-up of Dan Abramov's talk on Concurrent React got shared by Abramov himself and changed their trajectory. The show frames this as an example of 'creating luck' rather than relying on chance. As a year-in-review episode, it also revisits highlights from Latent Space's 2026 coverage. Few further specifics are available from the excerpt.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+     "url": "https://latent.space/p/2026-recap/",
+     "published": "2026-12-31T21:37:40+00:00",
+     "excerpt": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ..."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T21:37:40+00:00"
+  }
+ ]
+}
