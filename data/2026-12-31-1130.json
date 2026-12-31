@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-31",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Researchers propose PreciseGen for precise image generation and editing",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces PreciseGen, a plan-and-execute framework that transfers visual grounding from a multimodal model's understanding component to its generation component, improving precise image editing and multi-object composition.",
+   "more": "The paper argues that unified multimodal models (UMMs) have an internal capability disconnect: their understanding tower performs strong visual grounding and planning, but models lack a mechanism to carry those priors into the generation tower for precise synthesis. PreciseGen is proposed as a Plan-and-Execute framework meant to close that gap for tasks like multi-object composition and precise spatial manipulation. The excerpt does not give benchmark numbers or say whether code or model weights will be released.",
+   "item_ids": [
+    "hf-papers:2612.47191"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.47191",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+     "url": "https://huggingface.co/papers/2612.47191",
+     "published": "2026-12-31T00:00:00+00:00",
+     "excerpt": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where th"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "title": "DesignX agent targets professional-quality visual design for non-experts",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper presents DesignX, a recommendation-based visual design agent that helps non-experts create professional-quality designs and decomposes raster images into editable vector and text layers.",
+   "more": "DesignX is aimed at two problems: letting non-experts produce professional-quality visual designs, and converting raster images into unified, editable representations combining vector graphics and text. According to the excerpt, the authors built a large-scale template dataset to support the design agent. The excerpt does not specify model architecture, benchmark results, or release plans for code or models.",
+   "item_ids": [
+    "hf-papers:2612.43775"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.43775",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+     "url": "https://huggingface.co/papers/2612.43775",
+     "published": "2026-12-30T00:00:00+00:00",
+     "excerpt": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale tem"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "title": "Latent Space podcast examines AI agents moving into healthcare billing",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Latent Space interview with Commure's Dhruv Parthasarathy covers General Catalyst's $515M purchase of a hospital system as an AI test bed, and AI agents entering healthcare billing.",
+   "more": "The episode discusses why General Catalyst, a venture firm, bought a hospital system for $515 million to use as a test bed for AI agents. It covers how AI agents are being deployed to handle healthcare billing, and notes that insurance companies are responding by building agents of their own. The excerpt does not give further detail on specific products, timelines, or outcomes.",
+   "item_ids": [
+    "latent-space:urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a"
+   ],
+   "items": [
+    {
+     "id": "latent-space:urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
+     "source": "latent-space",
+     "source_name": "Latent Space",
+     "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+     "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+     "published": "2026-12-30T22:45:31+00:00",
+     "excerpt": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-30T22:45:31+00:00"
+  },
+  {
+   "title": "Reddit thread alleges Anthropic replaced a tracking tool with another",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "A Reddit post, also discussed on Hacker News, claims Anthropic swapped a tool it calls \"Umber Finch\" for one called \"Glistening Summit\"; Anthropic has not publicly confirmed or addressed the claim.",
+   "more": "The claim originates from a Reddit post that also reached Hacker News, where it gathered 139 points and 30 comments. The title characterizes both tools as \"spyware,\" but the excerpt gives no detail on what product or system is affected, or what either tool actually does. No official Anthropic statement on the claim is referenced in the excerpt.",
+   "item_ids": [
+    "hn:51127182"
+   ],
+   "items": [
+    {
+     "id": "hn:51127182",
+     "source": "hn",
+     "source_name": "Hacker News",
+     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "published": "2026-12-31T01:14:32+00:00",
+     "excerpt": "139 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=51127182"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T01:14:32+00:00"
+  }
+ ]
+}
