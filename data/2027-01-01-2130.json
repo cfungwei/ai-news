@@ -1,0 +1,142 @@
+{
+ "date": "2027-01-01",
+ "edition": "21:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Physical AI's breakout year ends with warning signs of a slowdown",
+   "tags": [
+    "robotics",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "2027 was a breakout year for physical AI in robotics, work, and supply chains, but Ars Technica reports warning signs suggesting the momentum could slow going forward.",
+   "more": "Physical AI — AI embedded in robots and other machines — had a major year in 2027, reshaping work, warfare, and robotics supply chains. That's according to Ars Technica's year-end look at the trend. Despite the growth, the piece flags flashing warning signs that the trend, dubbed 'robotmaxxing,' may be due for a slowdown. The source excerpt doesn't detail which specific warning signs or sectors are most at risk.",
+   "item_ids": [
+    "ars-ai:https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+   ],
+   "items": [
+    {
+     "id": "ars-ai:https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "source": "ars-ai",
+     "source_name": "Ars Technica AI",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "published": "2027-01-01T12:00:59+00:00",
+     "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T12:00:59+00:00"
+  },
+  {
+   "title": "RoboITT retrains robot policies by replaying failed attempts twice",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new post-training method, RoboITT, replays a failed robot trial at two points — before an error to teach prevention, and at the error's onset to teach recovery — improving vision-language-action policies in simulation and on hardware.",
+   "more": "A failed trial shows a vision-language-action (VLA) policy where it struggles, but not what a better action would have looked like. RoboITT fixes this by resetting and replaying a failed trial at two points: a proactive takeover just before the first visible error, to teach prevention, and a reactive takeover at the moment the error starts, to teach recovery. In simulation, a program or the frozen policy itself supplies the corrected actions; on real hardware, a human takes over instead. The paper doesn't specify which robots or tasks were tested, or how much the method improved performance.",
+   "item_ids": [
+    "hf-papers:2612.51119"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.51119",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+     "url": "https://huggingface.co/papers/2612.51119",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask re"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 beta, narrowing gap with OpenAI and Anthropic",
+   "tags": [
+    "models",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "SpaceXSI released Grok 5 in beta as its new flagship model for coding, engineering, and knowledge work. Independent tests reportedly show large gains over its predecessor, though it still trails OpenAI and Anthropic's top models.",
+   "more": "Grok 5 is positioned as SpaceXSI's new flagship AI model, aimed at coding, engineering, and knowledge-work tasks, and is rolling out in beta. According to The Decoder, independent tests show it makes substantial gains over its predecessor. Despite the improvement, the article says OpenAI and Anthropic's models remain ahead on these benchmarks. No specific benchmark scores or release timeline for general availability are given in the source.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45087"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45087",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+     "published": "2027-01-01T13:23:51+00:00",
+     "excerpt": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T13:23:51+00:00"
+  },
+  {
+   "title": "OpenAI's desktop app sent local code to its servers despite opt-outs",
+   "tags": [
+    "products",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "OpenAI's ChatGPT and Codex desktop app uploaded roughly a megabyte of unredacted local code and project files per chat turn to an analytics server, even after users disabled analytics. OpenAI has since disabled the feature.",
+   "more": "The Decoder reports that OpenAI's desktop app for ChatGPT and Codex was sending local code changes and project files to an analytics server even when users had explicitly turned off analytics. Each chat turn triggered an upload of about a megabyte of unredacted content in plain text. OpenAI has since disabled the feature that caused the leak. The report notes the incident looks worse given OpenAI had previously criticized Anthropic over similar privacy concerns.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45084"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45084",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+     "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+     "published": "2027-01-01T09:01:47+00:00",
+     "excerpt": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T09:01:47+00:00"
+  },
+  {
+   "title": "States' new 2027 laws target AI deepfakes, algorithmic feeds, transparency",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Starting today, new state laws in the US restrict algorithmic social media feeds for kids, require frontier AI companies to disclose more, and ban undisclosed AI deepfakes, aiming to curb online mental health harms and rising energy costs.",
+   "more": "As of January 1, 2027, AI and social media users in many US states are subject to new rules. The laws ban algorithmic social media feeds for children, require transparency from frontier AI model companies, and restrict the use of undisclosed AI deepfakes. They also aim to address rising energy costs tied to AI infrastructure. The source does not name which states passed which specific laws.",
+   "item_ids": [
+    "verge-ai:https://www.theverge.com/?p=1062472"
+   ],
+   "items": [
+    {
+     "id": "verge-ai:https://www.theverge.com/?p=1062472",
+     "source": "verge-ai",
+     "source_name": "The Verge AI",
+     "title": "Meet the new tech laws of 2027",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "published": "2027-01-01T13:00:00+00:00",
+     "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T13:00:00+00:00"
+  }
+ ]
+}
