@@ -59,3 +59,13 @@ _Avoid_: Credibility score, source quality
 **Reader**:
 A person who receives a Digest. Currently only the owner.
 _Avoid_: User, subscriber
+
+### Evaluation
+
+**Gold set**:
+Whole Editions whose Stories and Tags the owner has corrected by hand, in `eval/gold.json`. The reference that curation is scored against.
+_Avoid_: Test set, ground truth, labels (as a separate concept)
+
+**Gate**:
+Re-curating the Gold set with the current prompt and failing if merging, tagging or faithfulness falls below the committed baseline. Run before any change to the prompt or the Tags ships.
+_Avoid_: Regression test, check

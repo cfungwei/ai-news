@@ -5,6 +5,7 @@
     python -m ainews.run publish   render, push to the `digests` branch, post to Telegram.
     python -m ainews.run fail --reason "..."   tell Telegram this Edition failed.
     python -m ainews.run rebuild   re-render every page (after a layout change).
+    python -m ainews.run hosts     the hosts a Run needs, for the network allowlist.
 
 The Edition is worked out from the clock (config.current_edition). `publish --local`
 renders into build/site without pushing or posting.
@@ -159,6 +160,11 @@ def rebuild(args):
     return 0
 
 
+def hosts(args):
+    print("\n".join(config.allowed_hosts()))
+    return 0
+
+
 def fail(args):
     """No backup Runs: the next Edition picks up this one's news, so just say so now."""
     edition = Edition()
@@ -180,6 +186,7 @@ def main():
                                 help="render into build/site only; don't push or post")
     publish_parser.set_defaults(func=publish)
     steps.add_parser("rebuild").set_defaults(func=rebuild)
+    steps.add_parser("hosts").set_defaults(func=hosts)
     fail_parser = steps.add_parser("fail")
     fail_parser.add_argument("--reason", required=True)
     fail_parser.set_defaults(func=fail)

@@ -30,6 +30,13 @@ export default {
     }
 
     if (request.method === "POST" && pathname === "/vote") {
+      // One IP may cast VOTE_LIMITER's quota of votes a minute (wrangler.toml). Stops a
+      // script from minting voter ids to stuff the totals. No binding (e.g. local dev): no limit.
+      if (env.VOTE_LIMITER) {
+        const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+        const { success } = await env.VOTE_LIMITER.limit({ key: ip });
+        if (!success) return json({ error: "too many votes, try again in a minute" }, 429);
+      }
       const body = await request.json().catch(() => ({}));
       const { story, voter, vote } = body;
       if (!STORY.test(story || "") || !VOTER.test(voter || "") || ![1, -1, 0].includes(vote)) {

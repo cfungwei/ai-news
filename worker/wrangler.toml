@@ -10,3 +10,10 @@ ALLOWED_ORIGIN = "https://cfungwei.github.io"
 binding = "DB"
 database_name = "ai-news-votes"
 database_id = "5ad7177a-1013-44a0-9a12-0d6fee30599d"
+
+# Per-IP limit on POST /vote (Workers rate limiting binding, free plan).
+# A reader voting on every Story of a busy Edition stays well under it.
+[[ratelimits]]
+name = "VOTE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 30, period = 60 }
