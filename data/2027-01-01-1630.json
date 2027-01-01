@@ -1,0 +1,194 @@
+{
+ "date": "2027-01-01",
+ "edition": "16:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Dropout Forcing regularizes video generators' history to curb long-horizon errors",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "Dropout Forcing is a proposed training method that regularizes the cached history autoregressive video generators rely on, aiming to stop past generation errors from compounding over minute-scale video generation.",
+   "more": "Autoregressive video generators condition new frames on previously generated ones, but that cached history also carries forward the model's own generation errors into future predictions. The paper reports that simply dropping a fixed subset of historical key-value tokens during training fails in practice, since keeping the same mask fixed across denoising steps causes problems the excerpt describes as permanent before cutting off. Dropout Forcing is introduced as an unbiased historical regularization method aimed at minute-scale video generation. The excerpt does not specify how the masking is varied or what results the method achieves.",
+   "item_ids": [
+    "hf-papers:2612.49296"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.49296",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+     "url": "https://huggingface.co/papers/2612.49296",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanent"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "Paper proposes unified programmatic representation to align omni-modal models",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper proposes compiling different modalities into a shared programmatic representation so omni-modal models keep understanding and generation in sync across arbitrary inputs and outputs.",
+   "more": "Multimodal models are moving toward omni-modality, where one system must comprehend and generate content across any combination of modalities, which requires understanding and generation to work in synergy so information inferred from inputs carries through to outputs. The authors note that current unified models leave the two capabilities semantically misaligned, while agentic systems that chain separate generators together connect them only through prompts, whose unspecified details are filled in by each generator's own learned distribution. The paper proposes compiling omni-modality through a unified programmatic representation meant to close this gap. The excerpt does not detail the representation's structure or report experimental results.",
+   "item_ids": [
+    "hf-papers:2612.48314"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.48314",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+     "url": "https://huggingface.co/papers/2612.48314",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "Study argues dataset distillation methods are judged on accuracy but not consistency",
+   "tags": [
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A paper argues that dataset distillation, which condenses large datasets into small synthetic ones, has mostly been judged on accuracy, and that the consistency of distilled data deserves equal weight.",
+   "more": "Dataset distillation condenses large datasets into compact synthetic ones, promising comparable model performance at a fraction of the training cost, which would make hyperparameter optimization and neural architecture search feasible even for large foundation models. Recent methods report strong accuracy, but the paper argues that accuracy alone does not establish whether distillation delivers on that promise. It proposes consistency, how stable the distilled data's behavior is, as an equally important measure alongside accuracy. The excerpt does not specify how consistency is measured or what the study finds when applying it to existing methods.",
+   "item_ids": [
+    "hf-papers:2612.43762"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.43762",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "In Search of Lost Consistency in Dataset Distillation",
+     "url": "https://huggingface.co/papers/2612.43762",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "DreamOne trains world-action models to self-improve via video-only dreaming",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new method called DreamOne has world-action models imagine video futures to improve their own action predictions, aiming to help robots generalize better to unseen tasks.",
+   "more": "World-action models (WAMs) transfer video knowledge of physical interactions and language grounding into robotic actions, but generalizing to unseen tasks remains difficult. DreamOne builds on two insights: adapting WAMs to imagine successful video futures also improves their action predictions, and imagined videos are easier to verify than actions because they can be checked through multimodal understanding. The approach trains models to self-improve by dreaming, rather than relying on labeled actions for every case. The available excerpt does not specify benchmarks used or measured gains.",
+   "item_ids": [
+    "hf-papers:2612.51192"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.51192",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+     "url": "https://huggingface.co/papers/2612.51192",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal unde"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "Reflex-RUA pairs fast action policies with VLMs to cut cost of robot agents",
+   "tags": [
+    "robotics",
+    "agents"
+   ],
+   "tagged_by": "agent",
+   "summary": "Reflex-RUA combines a frontier vision-language model with a faster action policy so Robot Use Agents can control robots more cheaply, while addressing instruction mismatch and slow failure recovery.",
+   "more": "Robot Use Agents let vision-language models (VLMs) control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. A common fix pairs a frontier VLM acting as a slower 'System 2' with a faster 'System 1' action policy, but prior hierarchical designs still suffer instruction mismatch, frequent costly VLM verification, and poor recovery from failures in novel scenes. Reflex-RUA addresses this with co-evolved wrappers and a mixture-of-policies approach, per the paper's title. The excerpt does not give further detail on the architecture or reported results.",
+   "item_ids": [
+    "hf-papers:2612.47935"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.47935",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+     "url": "https://huggingface.co/papers/2612.47935",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, "
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "webProgramBench tests if coding agents can rebuild live apps from scratch",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "tagged_by": "agent",
+   "summary": "The webProgramBench benchmark evaluates whether coding agents can reconstruct complete, live web applications through black-box interaction alone, rather than just fixing bugs in existing repositories.",
+   "more": "Existing software-development benchmarks for coding agents mostly test requirement-driven generation or screenshot-based interface cloning, judged by visual similarity, selected functional checks, or model-based judgments. webProgramBench instead asks agents to reconstruct a live application from scratch using only black-box interaction, without access to the original source. The authors argue this format exposes gaps left by prior benchmarks' narrower evaluation criteria. The excerpt does not specify which models were tested or how they performed.",
+   "item_ids": [
+    "hf-papers:2612.44359"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.44359",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+     "url": "https://huggingface.co/papers/2612.44359",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for s"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "Anthropic discloses second Claude data leak, this time via vendor Sift",
+   "tags": [
+    "policy",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Anthropic disclosed a second Claude data leak, dating to summer 2024, in which page URLs and the titles of users' chats, projects, and artifacts were shared with fraud-detection vendor Sift.",
+   "more": "The leak is the second Claude data exposure Anthropic has disclosed, and it dates back to summer 2024. The data accidentally shared with fraud-detection vendor Sift included page URLs and the titles of users' chats, projects, and artifacts. According to the report, entire prompts or search terms may also have been among the data exposed. The excerpt does not say how many users were affected or what remediation Anthropic has taken.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45078"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45078",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+     "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+     "published": "2027-01-01T08:01:11+00:00",
+     "excerpt": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T08:01:11+00:00"
+  }
+ ]
+}
