@@ -34,4 +34,6 @@ jobs:
             echo "::warning::No ANTHROPIC_API_KEY secret, so the eval gate did not run."
             exit 0
           fi
-          python -m ainews.eval gate
+          # Same curator as production and as eval/baseline.json; the
+          # settings.yaml default (Opus 5.5) would compare against the wrong run.
+          python -m ainews.eval gate --model claude-sonnet-5

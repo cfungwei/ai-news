@@ -41,9 +41,9 @@ Write anything ambiguous in the Edition's `notes` field in `gold.json`. Those ca
 | `python -m ainews.eval curate` | about $0.70 | Re-curates the gold Editions with today's `routine/PROMPT.md` and scores the result |
 | `python -m ainews.eval gate` | about $1.20 | `curate`, then `judge`, then a comparison with `eval/baseline.json` |
 
-Costs are rough estimates from token counts, for Claude Opus 5.5 as the curator and Claude Sonnet 5.5 as the judge. Nothing has been run against the API yet. Every command that calls the API prints what it actually spent. Runs are saved under `build/eval/`.
+Costs are rough estimates from token counts. A gate run costs about $1.10 in practice (first baseline: Claude Sonnet 5 as curator, Sonnet 5.5 as judge). Every command that calls the API prints what it actually spent. Runs are saved under `build/eval/`.
 
-The API commands need Anthropic credentials, either `ANTHROPIC_API_KEY` or an `ant auth login` profile. Install the extra packages with `pip install -r requirements-api.txt`.
+The API commands need Anthropic credentials: the `ANTHROPIC_API_KEY` environment variable, which the SDK reads automatically. Install the extra packages with `pip install -r requirements-api.txt`.
 
 ## Checking the judge
 
@@ -63,6 +63,6 @@ The gate fails if merge F1, Tag F1, primary Tag accuracy or the faithful rate dr
 
 The same gate runs in GitHub Actions on any pull request that touches the prompt, the Tags, the curator or the gold set. It needs an `ANTHROPIC_API_KEY` repository secret. Without one, it skips with a warning.
 
-The routine curates with Claude Sonnet 5, while the gate curates through the API. To make the gate measure the prompt as production runs it, run with `--model claude-sonnet-5`, or set `curate.model` in `config/settings.yaml`.
+The routine curates with Claude Sonnet 5, while the gate curates through the API. To make the gate measure the prompt as production runs it, run with `--model claude-sonnet-5` (the committed baseline and the CI workflow both pin this model, so keep it in sync if you change either).
 
 The 0.03 tolerance is a starting guess. Model output varies between runs, so measure the real noise first. Run `curate` twice on an unchanged prompt and compare the two runs, then set `TOLERANCE` in `ainews/eval.py` just above that gap.
