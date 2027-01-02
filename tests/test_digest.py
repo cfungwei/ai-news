@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from ainews import config, feeds, fetch, health, pages, render, telegram
+from ainews import config, feeds, fetch, health, pages, render, search, telegram
 from ainews.run import RunFailed, check_fetch
 
 TAG_ORDER = ["models", "research", "agents", "tools", "open-source", "products", "industry",
@@ -417,3 +417,49 @@ class TestFeeds:
             root = ET.parse(feeds_dir / f"{tag}.xml").getroot()  # Raises if malformed.
             assert root.find("channel/lastBuildDate") is not None
         assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["M"]
+
+
+class TestSearch:
+    def site(self, monkeypatch, tmp_path, editions):
+        """A tmp SITE with saved Editions under data/; returns its search directory."""
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        for day, stories in editions.items():
+            saved = saved_edition(day, stories, edition="11:30")
+            (data / f"{day}-1130.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+        return site / "search"
+
+    def test_build_index_shape_and_links(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        records = search.build_index()
+        assert len(records) == 1
+        record = records[0]
+        assert set(record) == {"sid", "date", "slot", "title", "summary", "tags", "url"}
+        assert record["sid"] == "2026-10-11-1130-1"
+        assert record["url"] == pages.story_url(record["sid"])
+        assert record["date"] == "2026-10-11" and record["slot"] == "1130"
+        assert record["title"] == "M" and record["tags"] == ["models"]
+
+    def test_records_survive_json_round_trip(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path,
+                  {"2026-10-11": [story('A "quoted" & <b>', ["models"], ["a1"])]})
+        records = search.build_index()
+        assert json.loads(json.dumps(records)) == records
+
+    def test_search_page_has_an_input_and_the_inline_filter(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        html = search.search_page(search.build_index())
+        assert 'id="q"' in html
+        assert "<script>" in html
+        assert "setTimeout" in html  # Debounced.
+        assert "slice(0, 50)" in html  # Capped.
+
+    def test_write_lands_index_json_and_page(self, monkeypatch, tmp_path):
+        search_dir = self.site(monkeypatch, tmp_path,
+                               {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        search.write(search.build_index())
+        records = json.loads((search_dir / "index.json").read_text(encoding="utf-8"))
+        assert records[0]["sid"] == "2026-10-11-1130-1"
+        assert (search_dir / "index.html").exists()

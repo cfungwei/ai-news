@@ -12,7 +12,7 @@ import json
 import re
 from html import escape
 
-from ainews import config, feeds
+from ainews import config, feeds, search
 from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
 
 STYLE = """
@@ -183,7 +183,7 @@ def day_page(date, editions, tag_order):
 def index_page(dates):
     items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>' for d in dates)
     body = (f"<header><h1>AI Digest</h1><p>What's new in AI, four Editions a day. "
-            f'<a href="health/">Source health</a></p></header>'
+            f'<a href="health/">Source health</a> · <a href="search/">Search</a></p></header>'
             f'<ol class="days">{items}</ol>')
     return page("AI Digest", body, root="./")
 
@@ -202,8 +202,10 @@ def all_dates():
 def write(date):
     """Rebuild the day's page and its Story pages, and the index of days.
 
-    Feeds are rewritten in full afterwards: they accumulate across days, so
-    every publish leaves feeds/ consistent with the site just rendered.
+    Feeds and the search index are rewritten in full afterwards: both
+    accumulate across days, so every publish leaves them consistent with
+    the site just rendered. (write_all is the rebuild path; the daily
+    publish calls write, so both live here — see plan 010's call-graph note.)
     """
     tag_order = list(config.tags())
     editions = day_editions(date)
@@ -219,6 +221,7 @@ def write(date):
     (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
     feeds.write_all()
+    search.write(search.build_index())
 
 
 def write_all():
