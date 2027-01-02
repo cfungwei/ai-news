@@ -8,7 +8,7 @@ can run locally or in CI, and so every call reports its tokens, cost and latency
     python -m ainews.curate                 build/items.json -> build/stories.json
     python -m ainews.curate --model claude-sonnet-5-5
 
-Needs Anthropic credentials (ANTHROPIC_API_KEY, or an `ant auth login` profile).
+Needs Anthropic credentials: the ANTHROPIC_API_KEY environment variable.
 """
 
 import argparse
