@@ -171,7 +171,8 @@ def main():
             seen = set(state["seen"].get(source["id"], []))
             # A Source that failed in earlier Runs keeps its window open until it succeeds.
             last_ok = state.get("source_ok", {}).get(source["id"])
-            since = min(default_since, datetime.fromisoformat(last_ok)) if last_ok else default_since
+            since = (min(default_since, datetime.fromisoformat(last_ok))
+                     if last_ok else default_since)
             try:
                 found = list(FETCHERS[source["kind"]](client, source, since, state))
             except Exception as error:

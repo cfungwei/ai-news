@@ -54,7 +54,8 @@ def check_fetch(fetched, source_count):
     """An Edition can still go out with some Sources down, but not with all of them."""
     if source_count and len(fetched["sources_failed"]) >= source_count:
         errors = "; ".join(f"{f['name']}: {f['error']}" for f in fetched["sources_failed"][:3])
-        raise RunFailed(f"Every Source failed, so there is nothing to publish. First errors: {errors}")
+        raise RunFailed(f"Every Source failed, so there is nothing to publish. "
+                        f"First errors: {errors}")
 
 
 def send(edition):

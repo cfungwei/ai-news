@@ -128,9 +128,12 @@ def story_page(story, sid, saved):
     tags = "".join(f'<span class="tag">{escape(t)}</span>' for t in story["tags"])
     fallback = "" if story["tagged_by"] == "jev" else " (tagged by fallback)"
     sources = "".join(
-        f'<li><a href="{escape(i["url"])}">{escape(i["source_name"])}: {escape(i["title"])}</a></li>'
+        (f'<li><a href="{escape(i["url"])}">'
+         f'{escape(i["source_name"])}: {escape(i["title"])}</a></li>')
         for i in story["items"])
-    body = f"""<nav><a href="../">← AI Digest · {saved['date']}</a> · {saved['edition']} Edition</nav>
+    nav = (f'<nav><a href="../">← AI Digest · {saved["date"]}</a>'
+           f' · {saved["edition"]} Edition</nav>')
+    body = f"""{nav}
 <div class="votes">
 <button id="up" aria-label="Thumbs up" disabled>👍 <span>–</span></button>
 <button id="down" aria-label="Thumbs down" disabled>👎 <span>–</span></button>

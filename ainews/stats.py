@@ -122,7 +122,8 @@ def markdown(s):
     lines += ["", "## Source uptime\n", "| Source | Items | Editions failed | Uptime |",
               "|---|---|---|---|"]
     for sid, v in sorted(s["sources"].items(), key=lambda kv: kv[1]["uptime"]):
-        lines.append(f"| {v['name']} | {v['items']} | {v['failed_editions']} | {pct(v['uptime'])} |")
+        lines.append(f"| {v['name']} | {v['items']} | {v['failed_editions']} | "
+                     f"{pct(v['uptime'])} |")
     lines += ["", "## Primary Tags\n", "| Tag | Stories |", "|---|---|"]
     lines += [f"| {t} | {n} |" for t, n in s["primary_tags"].items()]
     return "\n".join(lines) + "\n"

@@ -116,7 +116,8 @@ class TestTelegram:
         [text] = self.messages(ordered([story("Sonnet 5.5 ships", ["models"], ["a1"]),
                                         story("Agents & <tools>", ["agents"], ["c1"])]))
         assert text.startswith("🗞 <b>AI Digest · 2026-10-11 · 11:30</b> · 2 Stories")
-        assert "<b>🧠 Models</b>\n• <a href=\"https://x/Sonnet 5.5 ships/\">Sonnet 5.5 ships</a>" in text
+        assert ("<b>🧠 Models</b>\n• <a href=\"https://x/Sonnet 5.5 ships/\">"
+                "Sonnet 5.5 ships</a>") in text
         assert "Agents &amp; &lt;tools&gt;" in text
         assert "summary" not in text  # Summaries live on the Story page.
         assert text.endswith('<a href="https://x/2026/10/11/">Open the day\'s page →</a>')
