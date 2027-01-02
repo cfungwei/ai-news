@@ -233,6 +233,14 @@ class TestPages:
         assert 'property="og:title"' in html
         assert 'name="twitter:card"' in html
 
+    def test_page_head_advertises_tag_feeds(self):
+        # Autodiscovery: every page head links one RSS feed per Tag.
+        saved = saved_edition("2026-10-11", [story("A", ["models"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'rel="alternate"' in html
+        assert 'type="application/rss+xml"' in html
+        assert "feeds/models.xml" in html
+
 
 class TestHomepage:
     def site(self, monkeypatch, tmp_path, editions):
@@ -478,6 +486,15 @@ class TestFeeds:
             root = ET.parse(feeds_dir / f"{tag}.xml").getroot()  # Raises if malformed.
             assert root.find("channel/lastBuildDate") is not None
         assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["M"]
+
+    def test_write_all_emits_a_feed_index(self, monkeypatch, tmp_path):
+        feeds_dir = self.site(monkeypatch, tmp_path,
+                              {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        feeds.write_all()
+        html = (feeds_dir / "index.html").read_text(encoding="utf-8")
+        assert html.startswith("<!doctype html")  # Site styling, via pages.page.
+        for tag in config.tags():
+            assert f'<a href="{tag}.xml">' in html
 
 
 class TestSearch:

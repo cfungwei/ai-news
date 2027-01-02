@@ -73,6 +73,10 @@ DESCRIPTION = ("AI news digest published four Editions a day: Stories merged "
 
 
 def page(title, body, root, script=""):
+    feed_links = "".join(
+        f'<link rel="alternate" type="application/rss+xml" title="AI Digest — {t}" '
+        f'href="{root}feeds/{t}.xml">'
+        for t in config.tags())
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -85,7 +89,7 @@ def page(title, body, root, script=""):
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{escape(title)}">
 <meta name="twitter:description" content="{DESCRIPTION}">
-<style>{STYLE}</style></head>
+{feed_links}<style>{STYLE}</style></head>
 <body><main>{body}
 <footer><p><a href="{root}">All Digests</a></p></footer></main>{script}</body></html>
 """
@@ -243,7 +247,8 @@ def index_page(dates):
     latest = f"<h2>Latest Stories</h2>{preview}" if preview else ""
     archive = f"<h2>Archive</h2>{archive_html(dates)}" if dates else ""
     body = (f"<header><h1>AI Digest</h1><p>What's new in AI, four Editions a day. "
-            f'<a href="health/">Source health</a> · <a href="search/">Search</a></p></header>'
+            f'<a href="health/">Source health</a> · <a href="search/">Search</a>'
+            f' · <a href="feeds/index.html">Feeds</a></p></header>'
             f'{latest}{archive}')
     return page("AI Digest", body, root="./")
 

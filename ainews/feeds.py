@@ -82,4 +82,9 @@ def write_all():
         tree = ET.ElementTree(_feed(tag, entries, site_url))
         ET.indent(tree, space="  ")
         tree.write(out / f"{tag}.xml", encoding="utf-8", xml_declaration=True)
+    items = "".join(f'<li><a href="{t}.xml">ai-news — {t}</a></li>' for t in tags)
+    body = ("<p>One RSS feed per Tag — a Story appears under every Tag it "
+            "carries.</p>" f'<ul class="stories">{items}</ul>')
+    (out / "index.html").write_text(pages.page("AI Digest feeds", body, root="../"),
+                                    encoding="utf-8")
     print(f"feeds: {len(tags)} Tag feeds written, {skipped} untagged Stories skipped")
