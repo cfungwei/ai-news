@@ -19,7 +19,6 @@ from ainews.render import (
     group_heading,
     groups,
     tagger_marker,
-    unavailable_note,
 )
 
 STYLE = """
@@ -184,15 +183,22 @@ def tag_chip(tag):
     return f'<span class="tag tag-{escape(tag)}">{inner}</span>'
 
 
-def story_page(story, sid, saved):
+def story_page(story, sid, saved, prev_sid=None, next_sid=None):
     tags = "".join(tag_chip(t) for t in story["tags"])
     fallback = tagger_marker(story)
     sources = "".join(
         (f'<li><a href="{escape(i["url"])}">'
          f'{escape(i["source_name"])}: {escape(i["title"])}</a></li>')
         for i in story["items"])
+    # prev is the Story shown above on the day page (newer); next is below (older).
+    steps = []
+    if prev_sid:
+        steps.append(f'<a href="../{prev_sid[11:]}/">← Previous Story</a>')
+    if next_sid:
+        steps.append(f'<a href="../{next_sid[11:]}/">Next Story →</a>')
     nav = (f'<nav><a href="../">← AI Digest · {saved["date"]}</a>'
-           f' · {saved["edition"]} Edition</nav>')
+           f' · {saved["edition"]} Edition'
+           + (f' · {" · ".join(steps)}' if steps else "") + "</nav>")
     body = f"""{nav}
 <div class="votes">
 <button id="up" aria-label="Thumbs up" disabled>👍 <span>–</span></button>
@@ -219,8 +225,6 @@ def edition_section(saved, tag_order):
     position = {id(s): n for n, s in enumerate(stories)}
     count = f"{len(stories)} Stories" if stories else "Nothing new"
     parts = [f"<section><h2>{saved['edition']} Edition · {count}</h2>"]
-    if saved["failed"]:
-        parts.append(f'<p class="warning">⚠️ {escape(unavailable_note(saved["failed"]))}</p>')
     for tag, group in groups(stories, tag_order):
         parts.append(f"<h3>{group_heading(tag)}</h3><ul class=\"stories\">")
         for story in group:
@@ -236,7 +240,17 @@ def day_page(date, editions, tag_order):
     head = (f"<header><h1>AI Digest · {date}</h1>"
             f"<p>{len(editions)} Edition{'s' if len(editions) != 1 else ''} · "
             f"{total} Stories</p></header>")
-    body = head + "\n".join(edition_section(e, tag_order) for e in editions)
+    # One warning per day, not per Edition: the same Source failing in every
+    # Edition used to repeat its name down the page.
+    seen = []
+    for e in editions:
+        for f in e["failed"]:
+            if f["name"] not in seen:
+                seen.append(f["name"])
+    warning = (f'<p class="warning">⚠️ Unavailable today: {escape(", ".join(seen))}. '
+               f'Their news will appear in a later Edition.</p>') if seen else ""
+    body = head + (("\n" + warning) if warning else "") + "\n".join(
+        edition_section(e, tag_order) for e in editions)
     return page(f"AI Digest · {date}", body, root="../../../")
 
 
@@ -312,12 +326,20 @@ def write(date):
     day = config.SITE / date.replace("-", "/")
     day.mkdir(parents=True, exist_ok=True)
     (day / "index.html").write_text(day_page(date, editions, tag_order), encoding="utf-8")
-    for saved in editions:
-        for index, story in enumerate(saved["stories"]):
-            sid = story_id(saved, index)
-            out = config.SITE / story_path(sid)
-            out.mkdir(parents=True, exist_ok=True)
-            (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
+    # Display order (newest Edition first, matching the day page) is the
+    # prev/next sequence; `next_sid` shadows nothing — the builtin stays free.
+    ordered = [(saved, index, story) for saved in editions
+               for index, story in enumerate(saved["stories"])]
+    sids = [story_id(saved, index) for saved, index, _ in ordered]
+    for n, (saved, index, story) in enumerate(ordered):
+        sid = sids[n]
+        prev_sid = sids[n - 1] if n else None
+        next_sid = sids[n + 1] if n + 1 < len(sids) else None
+        out = config.SITE / story_path(sid)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            story_page(story, sid, saved, prev_sid=prev_sid, next_sid=next_sid),
+            encoding="utf-8")
     (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
     (config.SITE / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")

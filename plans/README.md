@@ -58,7 +58,7 @@ plan's tip.
 | 014 | [Site identity: favicon, meta description, social card](014-site-identity.md) | P2 | S | LOW | 013 | direction (UX) | done |
 | 015 | [Make the RSS feeds discoverable](015-feed-discovery.md) | P2 | S | LOW | 013, 014 | direction (UX) | done |
 | 016 | [Tag chips get a colour and emoji per Tag](016-tag-chips.md) | P2 | S | LOW | 015 | direction (UX) | done |
-| 017 | [Story prev/next, one day-level warning, labelled search box](017-story-nav-and-polish.md) | P3 | S | LOW | 016 | direction (UX) + accessibility | not started |
+| 017 | [Story prev/next, one day-level warning, labelled search box](017-story-nav-and-polish.md) | P3 | S | LOW | 016 | direction (UX) + accessibility | done |
 
 Notes on ordering:
 

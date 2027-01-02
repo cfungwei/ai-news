@@ -241,6 +241,36 @@ class TestPages:
         assert 'type="application/rss+xml"' in html
         assert "feeds/models.xml" in html
 
+    def test_story_page_links_prev_and_next(self):
+        # Display order (newest Edition first): 1130-1, 1130-2, 0630-1, 0630-2.
+        noon = saved_edition("2026-10-11", [story("A", ["models"], ["a1"]),
+                                            story("B", ["agents"], ["b1"])], edition="11:30")
+        morning = saved_edition("2026-10-11", [story("C", ["models"], ["a2"]),
+                                               story("D", ["agents"], ["d1"])])
+        html_first = pages.story_page(noon["stories"][0], "2026-10-11-1130-1", noon,
+                                      next_sid="2026-10-11-1130-2")
+        assert "Previous Story" not in html_first
+        assert 'href="../1130-2/"' in html_first and "Next Story →" in html_first
+        html_mid = pages.story_page(noon["stories"][1], "2026-10-11-1130-2", noon,
+                                    prev_sid="2026-10-11-1130-1",
+                                    next_sid="2026-10-11-0630-1")
+        assert 'href="../1130-1/"' in html_mid and 'href="../0630-1/"' in html_mid
+        html_last = pages.story_page(morning["stories"][1], "2026-10-11-0630-2", morning,
+                                     prev_sid="2026-10-11-0630-1")
+        assert "Next Story" not in html_last
+        assert 'href="../0630-1/"' in html_last and "← Previous Story" in html_last
+
+    def test_day_page_warns_once_per_day(self):
+        failed = ("FakeSource",)  # Not in ITEMS, so its name is unique to the warning.
+        noon = saved_edition("2026-10-11", [story("A", ["models"], ["a1"])],
+                             failed=failed, edition="11:30")
+        morning = saved_edition("2026-10-11", [story("B", ["agents"], ["b1"])],
+                                failed=failed)
+        html = pages.day_page("2026-10-11", [noon, morning], TAG_ORDER)
+        assert html.count("Unavailable") == 1  # Was one per Edition before.
+        assert "Unavailable today: FakeSource" in html
+        assert html.count("FakeSource") == 1
+
 
 class TestHomepage:
     def site(self, monkeypatch, tmp_path, editions):
@@ -557,6 +587,11 @@ class TestSearch:
         records = json.loads((search_dir / "index.json").read_text(encoding="utf-8"))
         assert records[0]["sid"] == "2026-10-11-1130-1"
         assert (search_dir / "index.html").exists()
+
+    def test_search_input_has_accessible_label(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        html = search.search_page(search.build_index())
+        assert 'aria-label="Search the digest"' in html
 
 
 class TestWeeklyStats:
