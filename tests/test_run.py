@@ -24,6 +24,7 @@ def story(title, tags, item_ids):
 class TestRecord:
     def test_seen_source_ok_and_last_digest(self, monkeypatch, tmp_path):
         seen_file = tmp_path / "seen.json"
+        monkeypatch.setattr(config, "STATE", tmp_path / "state")
         monkeypatch.setattr(config, "SEEN_FILE", seen_file)
         sources = [{"id": "x", "name": "X"}, {"id": "y", "name": "Y"}, {"id": "z", "name": "Z"}]
         monkeypatch.setattr(config, "sources", lambda: sources)
