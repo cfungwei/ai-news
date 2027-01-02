@@ -15,7 +15,7 @@ import argparse
 import json
 import sys
 
-from ainews import config, fetch, health, pages, render, site, telegram, votes
+from ainews import config, fetch, health, pages, render, site, stats, telegram, votes
 
 DONE = 10
 
@@ -70,7 +70,14 @@ def send(edition):
     state["telegram_sent"] = edition.key
     fetch.save_state(state)
     if edition.is_first_of_week():
-        telegram.send(telegram.health_message(health.write(state), health.url()))
+        health_text = telegram.health_message(health.write(state), health.url())
+        digest = stats.weekly_text(stats.load_editions(), state, config.editions(), config.now())
+        combined = f"{health_text}\n\n{digest}"
+        if len(combined) <= telegram.LIMIT:
+            telegram.send(combined)
+        else:  # Rare: health table plus digest would exceed one message.
+            telegram.send(health_text)
+            telegram.send(digest, silent=True)
 
 
 def refresh_votes():

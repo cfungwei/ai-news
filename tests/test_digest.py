@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from ainews import config, feeds, fetch, health, pages, render, search, telegram
+from ainews import config, feeds, fetch, health, pages, render, run, search, stats, telegram
 from ainews.run import RunFailed, check_fetch
 
 TAG_ORDER = ["models", "research", "agents", "tools", "open-source", "products", "industry",
@@ -463,3 +463,60 @@ class TestSearch:
         records = json.loads((search_dir / "index.json").read_text(encoding="utf-8"))
         assert records[0]["sid"] == "2026-10-11-1130-1"
         assert (search_dir / "index.html").exists()
+
+
+class TestWeeklyStats:
+    NOW = datetime(2027, 1, 2, 12, 0, tzinfo=timezone.utc)
+
+    def test_weekly_text_summarises_the_window(self):
+        editions = [saved_edition(day, [story(f"S on {day}", ["models"], ["a1"])], edition="06:30")
+                    for day in ("2026-12-27", "2027-01-01")]
+        text = stats.weekly_text(editions, {"votes": {"s1": {"up": 3, "down": 1}}},
+                                 ["06:30"], self.NOW)
+        assert "2 of 7 scheduled" in text  # 7 days x one slot per day
+        assert "2 Items in 2 Stories" in text
+        assert "Lowest Source uptime" in text
+        assert "Page votes: 3 👍 / 1 👎" in text
+        assert len(text.splitlines()) <= 8
+
+    def test_zero_editions_degrades_to_one_honest_line(self):
+        assert stats.weekly_text([], {}, ["06:30"], self.NOW) == \
+            "No Editions published in the last 7 days."
+        # Editions exist, but none inside the 7-day window.
+        old = [saved_edition("2026-09-01", [story("X", ["models"], ["a1"])])]
+        assert stats.weekly_text(old, {}, ["06:30"], self.NOW) == \
+            "No Editions published in the last 7 days."
+
+    def test_weekly_send_carries_the_digest(self, monkeypatch, tmp_path):
+        site_dir = tmp_path / "site"
+        (site_dir / "data").mkdir(parents=True)
+        state_dir = tmp_path / "state"
+        state_dir.mkdir()
+        monkeypatch.setattr(config, "SITE", site_dir)
+        monkeypatch.setattr(config, "STATE", state_dir)
+        monkeypatch.setattr(config, "SEEN_FILE", state_dir / "seen.json")
+
+        edition = run.Edition()  # The real current Edition, from the real clock.
+        edition.data.parent.mkdir(parents=True, exist_ok=True)
+        edition.data.write_text(json.dumps(saved_edition(
+            edition.date, [story("Weekly test", ["models"], ["a1"])], edition=edition.time)),
+            encoding="utf-8")
+
+        monkeypatch.setattr(run.Edition, "is_first_of_week", lambda self: True)
+        monkeypatch.setattr(health, "write", lambda state: [])
+        monkeypatch.setattr(health, "url", lambda: "https://example.com/health/")
+        edition_messages, weekly = [], []
+        monkeypatch.setattr(telegram, "send_all",
+                            lambda messages: edition_messages.extend(messages))
+        monkeypatch.setattr(telegram, "send", lambda text, silent=False: weekly.append(text))
+        today = config.now().date().isoformat()  # Inside any week's window.
+        monkeypatch.setattr(stats, "load_editions",
+                            lambda: [saved_edition(today, [story("S", ["models"], ["a1"])])])
+
+        run.send(edition)
+
+        assert len(edition_messages) == 1  # The Edition itself still goes out.
+        assert len(weekly) == 1  # Health message and digest fit one message today.
+        assert "Weekly Source health" in weekly[0]
+        assert "Last 7 days" in weekly[0]
+        assert len(weekly[0]) <= telegram.LIMIT

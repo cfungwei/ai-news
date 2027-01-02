@@ -97,6 +97,27 @@ def pct(x):
     return "n/a" if x is None else f"{x:.1%}"
 
 
+def weekly_text(editions, state, times, now):
+    """A few plain-text lines summarising the last week, for Telegram.
+
+    Deliberately short: it rides along with the weekly health message.
+    """
+    since = (now.date() - timedelta(days=7)).isoformat()
+    week = [e for e in editions if e["date"] >= since]
+    if not week:
+        return "No Editions published in the last 7 days."
+    s = compute(week, state, times, now)
+    lines = [f"📈 Last 7 days ({s['from']} to {s['to']}):",
+             f"• Editions: {s['editions_published']} of {s['editions_scheduled']} scheduled",
+             f"• Every Source fetched: {pct(s['editions_fully_fetched'])}",
+             f"• {s['items']} Items in {s['stories']} Stories"]
+    worst = min(s["sources"].values(), key=lambda v: v["uptime"])
+    lines.append(f"• Lowest Source uptime: {worst['name']} at {pct(worst['uptime'])}")
+    if s["page_votes"]["stories"]:
+        lines.append(f"• Page votes: {s['page_votes']['up']} 👍 / {s['page_votes']['down']} 👎")
+    return "\n".join(lines)
+
+
 def markdown(s):
     if not s:
         return "No Editions found.\n"
