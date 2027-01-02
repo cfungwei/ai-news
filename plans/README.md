@@ -42,6 +42,36 @@ Notes on ordering:
 - 003, 006, 012 are independent and can run any time after their (few)
   prerequisites.
 
+## Second audit: user experience (2027-01-02)
+
+Five more self-contained plans from an advisor audit that used the live site
+(`https://cfungwei.github.io/ai-news/`) as a reader would — desktop and
+mobile, every page type — plus the generated-page code. Written at commit
+`cb9a4af` (the tip of PR #3); they assume PR #3 is merged before execution
+(the feeds and search code they touch ships with it). Base branch:
+`advisor/user-ux-plans`; each implementation branches from the previous
+plan's tip.
+
+| # | Plan | Priority | Effort | Risk | Depends on | Category | Status |
+|---|------|----------|--------|------|------------|----------|--------|
+| 013 | [Homepage shows latest Stories, then a month-grouped archive](013-homepage-latest-stories.md) | P1 | M | LOW | — | direction (UX) | not started |
+| 014 | [Site identity: favicon, meta description, social card](014-site-identity.md) | P2 | S | LOW | 013 | direction (UX) | not started |
+| 015 | [Make the RSS feeds discoverable](015-feed-discovery.md) | P2 | S | LOW | 013, 014 | direction (UX) | not started |
+| 016 | [Tag chips get a colour and emoji per Tag](016-tag-chips.md) | P2 | S | LOW | 015 | direction (UX) | not started |
+| 017 | [Story prev/next, one day-level warning, labelled search box](017-story-nav-and-polish.md) | P3 | S | LOW | 016 | direction (UX) + accessibility | not started |
+
+Notes on ordering:
+
+- **Strict stack 013 → 017**: every plan edits `ainews/pages.py` (and 015
+  also `feeds.py`, 017 also `search.py`); running them out of order creates
+  conflicts none of them are written to resolve.
+- **013 first** because the homepage is the highest-leverage fix: it is the
+  first page every visitor sees and today shows no news at all.
+- Accessibility check results folded in, no separate plans: WCAG contrast
+  passes in both colour schemes (no finding); small tap targets (19–21 px
+  text links) are fixed inside 013's CSS step; the unlabelled search input
+  is fixed inside 017.
+
 ## What the audit found (summary)
 
 1. **Eval gate non-functional** — `eval/gold.json` has 7 Editions, none
@@ -65,6 +95,20 @@ Notes on ordering:
    of the fetchers, only `fetch_page` parsing is tested. → plan 002.
 
 ## Findings considered and rejected (do not re-flag)
+
+From the UX audit (2027-01-02), in addition to the per-plan rejections:
+
+- Vote buttons above the Story title — documented as intentional
+  (`pages.py:5` docstring) and pinned by `TestPages`; a design tweak, not a
+  bug. Left to the owner (see plan 017's rejected findings).
+- Colour contrast — automated WCAG check passes in light and dark; no
+  finding.
+- Archive pagination — rejected in favour of month grouping (plan 013);
+  revisit past ~2 years of days.
+- `og:image` and canonical URLs — rejected in plan 014 (SVG not supported by
+  social platforms; `page()` lacks path awareness).
+
+From the first audit:
 
 - `run.py:64`'s `id()`-keyed dict for vote tracking — correct; objects
   outlive the dict within the call.
