@@ -223,6 +223,16 @@ class TestPages:
         assert 'story = "2026-10-11-1130-1"' in html
         assert "A &lt;b&gt; summary." in html and "Verge: a1" in html
 
+    def test_pages_carry_identity_meta(self):
+        # One edit to page() fixes every page: icon, description, social card.
+        saved = saved_edition("2026-10-11", [story("A <b>", ["models"], ["a1", "a2"])],
+                              edition="11:30")
+        html = pages.story_page(saved["stories"][0], "2026-10-11-1130-1", saved)
+        assert 'rel="icon"' in html and "A &lt;b&gt;" in html  # escaping unchanged
+        assert 'name="description"' in html
+        assert 'property="og:title"' in html
+        assert 'name="twitter:card"' in html
+
 
 class TestHomepage:
     def site(self, monkeypatch, tmp_path, editions):
@@ -259,6 +269,20 @@ class TestHomepage:
         html = pages.index_page([])
         assert "<h1>AI Digest</h1>" in html
         assert '<h2>Archive</h2>' not in html and 'class="days"' not in html
+
+
+class TestSiteIdentity:
+    def test_write_emits_favicon(self, monkeypatch, tmp_path):
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        saved = saved_edition("2026-10-11", [story("M", ["models"], ["a1"])])
+        (data / "2026-10-11-0630.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+        pages.write("2026-10-11")
+        favicon = site / "favicon.svg"
+        assert favicon.exists()
+        assert favicon.read_text(encoding="utf-8").startswith("<svg")
 
 
 class TestTagMarker:

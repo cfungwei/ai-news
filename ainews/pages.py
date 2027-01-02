@@ -60,12 +60,32 @@ th:first-child, td.name { text-align:left; white-space:normal; }
 .flag { color:var(--accent); font-size:12px; }
 """
 
+# The light-mode accent (#9a4d12, see --accent above); favicons have no dark mode.
+FAVICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+    '<rect width="64" height="64" rx="14" fill="#9a4d12"/>'
+    '<text x="32" y="45" font-family="sans-serif" font-size="30" font-weight="bold"'
+    ' text-anchor="middle" fill="#fff">AI</text></svg>'
+)
+
+DESCRIPTION = ("AI news digest published four Editions a day: Stories merged "
+               "from many Sources, grouped by Tag.")
+
 
 def page(title, body, root, script=""):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)}</title><style>{STYLE}</style></head>
+<link rel="icon" type="image/svg+xml" href="{root}favicon.svg">
+<title>{escape(title)}</title>
+<meta name="description" content="{DESCRIPTION}">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{DESCRIPTION}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{escape(title)}">
+<meta name="twitter:description" content="{DESCRIPTION}">
+<style>{STYLE}</style></head>
 <body><main>{body}
 <footer><p><a href="{root}">All Digests</a></p></footer></main>{script}</body></html>
 """
@@ -260,6 +280,7 @@ def write(date):
             (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
     (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
+    (config.SITE / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
     feeds.write_all()
     search.write(search.build_index())
 
