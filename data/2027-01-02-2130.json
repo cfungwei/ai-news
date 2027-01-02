@@ -1,0 +1,110 @@
+{
+ "date": "2027-01-02",
+ "edition": "21:30",
+ "failed": [],
+ "stories": [
+  {
+   "title": "Google DeepMind builds an AI agent to review other AI agents' risky actions",
+   "tags": [
+    "agents",
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind's Security Oversight Agent combines fixed rules with a language model to screen risky actions before AI agents take them, reviewing over 30 million actions in one week, with rules alone handling about two-thirds.",
+   "more": "The tool is meant to curb developers who rubber-stamp approval requests from AI agents without real scrutiny. It pairs deterministic rules with an LLM-based check, and in one week at Google it reviewed more than 30 million agent actions. Rules alone disposed of about two-thirds of those actions, leaving the rest for the model-based review. The report does not say what happens to actions the model itself cannot resolve, or how the system is deployed beyond Google's internal use.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45124"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45124",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+     "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+     "published": "2027-01-02T13:14:11+00:00",
+     "excerpt": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-02T13:14:11+00:00"
+  },
+  {
+   "title": "Simon Willison says AI coding models make almost everything trivial to build",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison writes that the old programmer joke, that calling something trivial meant you knew how to build it, no longer holds, because imagination-class coding models now make almost anything qualify as trivial by that old definition.",
+   "more": "Willison recalls a long-running joke that if a programmer called a problem 'trivial,' it meant they knew how to build it, while 'non-trivial' meant they didn't. He argues the joke has stopped working because newer 'imagination-class' models can now make almost any problem 'trivial' under that definition. The post is tagged by Willison under 'programming' and 'coding-agents,' tying it to the broader shift in how coding agents change what counts as easy. The excerpt does not name specific models or give further detail beyond this observation.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2027/Jan/2/trivial/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2027/Jan/2/trivial/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "No more trivial problems",
+     "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+     "published": "2027-01-02T09:01:52+00:00",
+     "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-02T09:01:52+00:00"
+  },
+  {
+   "title": "China's proposed AI law would shield open-source developers from liability",
+   "tags": [
+    "policy",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "China's draft AI law aims to boost its AI industry, shield open-source developers from some liability, and let authorities shut down AI systems in an emergency, though it leaves copyright and training-data questions unresolved.",
+   "more": "The bill is described as sweeping, touching both industrial policy and safety powers. It would protect developers who release open-source AI from certain liability claims, a protection not yet common in AI legislation. It would also give authorities emergency powers to shut down AI systems. Key questions about copyright and AI training remain unanswered in the current draft.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45119"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45119",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "China's proposed AI law would protect open-source developers from liability",
+     "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+     "published": "2027-01-02T11:21:22+00:00",
+     "excerpt": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered. The article China's proposed AI law would protect open-source developers from liability appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-02T11:21:22+00:00"
+  },
+  {
+   "title": "DeepMind researcher argues AI risk is an engineering problem, not a rival mind",
+   "tags": [
+    "policy"
+   ],
+   "tagged_by": "agent",
+   "summary": "Google DeepMind's Sebastien Krier argues AI should be treated as a controllable resource rather than a rival species, managed through engineering principles like dividing responsibilities, restricting access, and monitoring behavior rather than trying to interpret a model's mind.",
+   "more": "Krier's view pushes back on treating frontier AI as an alien or adversarial mind to be decoded. Instead, he frames the challenge as applying familiar engineering discipline: dividing responsibilities among systems, restricting what each can access, and monitoring what they actually do. This reframes AI safety as a systems-engineering problem rather than a philosophical one about machine intent. The argument comes from a DeepMind researcher, giving it weight inside one of the labs building frontier models, though the excerpt does not detail how these principles would be implemented in practice.",
+   "item_ids": [
+    "decoder:https://the-decoder.com/?p=45113"
+   ],
+   "items": [
+    {
+     "id": "decoder:https://the-decoder.com/?p=45113",
+     "source": "decoder",
+     "source_name": "The Decoder",
+     "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+     "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+     "published": "2027-01-02T09:46:41+00:00",
+     "excerpt": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do. The article Why AI isn't out to take over the world, according to a Google Deepmind researcher appeared first on The Decoder ."
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-02T09:46:41+00:00"
+  }
+ ]
+}
