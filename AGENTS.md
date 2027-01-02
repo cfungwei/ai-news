@@ -39,7 +39,7 @@ the synonym.
 
 ```
 pip install -r requirements-dev.txt
-pytest -q                    # full suite (51 tests)
+pytest -q                    # full suite
 ruff check .                 # lint gate, same rules CI runs
 python -m ainews.run prepare   # fetch into build/items.json
 python -m ainews.curate        # curate via the API (needs ANTHROPIC_API_KEY)
@@ -50,6 +50,10 @@ python -m ainews.run hosts     # hosts for the routine's network allowlist
 
 On this machine the project environment is the conda env `ai-news`
 (`C:\Users\User\miniconda3\envs\ai-news\python.exe`); `conda` is not on PATH.
+
+Dependencies are pinned to exact versions in `requirements*.txt`. Bump a
+version only in its own commit, with `pytest -q` green before and after;
+never let CI float to newest.
 
 ## Hard rules
 
