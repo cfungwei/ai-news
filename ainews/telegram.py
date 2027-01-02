@@ -1,7 +1,8 @@
 """Telegram: one message per Edition, one line per Story, grouped by primary Tag.
 
 Each line links to the Story's page, where the Summary, detail and 👍/👎 live. An Edition
-too long for one message is split between Tag groups, never inside one.
+too long for one message is split between Tag groups, and a Tag group too long for one
+message is split between its lines — never inside a line.
 """
 
 import os
@@ -35,7 +36,7 @@ def edition_messages(title, stories, failed, page_url, story_url, tag_order):
     head = [f"🗞 <b>{escape(title)}</b> · "
             + (f"{len(stories)} Stories" if stories else "nothing new")]
     if failed:
-        head.append(f"⚠️ {escape(unavailable_note(failed))}")
+        head.append(f"⚠️ {escape(unavailable_note(failed)[:1500])}")
     footer = f'<a href="{_escape(page_url)}">Open the day\'s page →</a>'
 
     blocks = []
@@ -46,13 +47,41 @@ def edition_messages(title, stories, failed, page_url, story_url, tag_order):
 
     messages, current = [], "\n".join(head)
     for block in blocks + [footer]:
-        candidate = f"{current}\n\n{block}"
-        if len(candidate) > LIMIT and current:
-            messages.append(current)
-            candidate = block
-        current = candidate
+        # A block larger than one message is split between its lines, never
+        # inside a line; each continuation repeats the group heading.
+        for piece in split_block(block, LIMIT):
+            candidate = f"{current}\n\n{piece}" if current else piece
+            if len(candidate) > LIMIT and current:
+                messages.append(current)
+                candidate = piece
+            current = candidate
     messages.append(current)
     return messages
+
+
+def split_block(block, limit):
+    """Split one block into pieces of at most `limit` chars, on line
+    boundaries. Continuation pieces repeat the group heading marked
+    "(continued)" so fragments of the same Tag group are recognisable."""
+    lines = block.split("\n")
+    heading, body = lines[0], lines[1:]
+    pieces, current = [], []
+    for line in body:
+        candidate = current + [line]
+        if len("\n".join([heading] + candidate)) > limit and current:
+            pieces.append("\n".join([heading] + current))
+            current = [line]
+        else:
+            current = candidate
+    if current:
+        pieces.append("\n".join([heading] + current))
+    if not pieces:  # A heading with no body lines (e.g. the footer) stands alone.
+        pieces = [block]
+    if len(pieces) > 1:
+        marker = " (continued)"
+        cont = heading[:-4] + marker + "</b>" if heading.endswith("</b>") else heading + marker
+        pieces[0], pieces[1:] = pieces[0], [cont + p[len(heading):] for p in pieces[1:]]
+    return pieces
 
 
 def failure_message(title, reason):

@@ -133,6 +133,45 @@ class TestTelegram:
         for m in messages:  # Every message starts a group, never mid-group.
             assert m.startswith(("🗞", "<b>"))
 
+    def test_oversized_tag_group_splits_at_line_boundaries(self):
+        # One Tag group alone over Telegram's limit: it must split between lines,
+        # never inside one, and every Story's line must survive exactly once.
+        n = 30
+        items = {f"big{i}": item(f"big{i}", "verge") for i in range(n)}
+        stories = render.order(
+            [story(f"Story {i} " + "x" * 160, ["models"], [f"big{i}"]) for i in range(n)],
+            items, TAG_ORDER)
+        messages = self.messages(stories)
+        assert all(len(m) <= telegram.LIMIT for m in messages)
+        assert len(messages) > 2  # head, split group fragments, footer
+        joined = "\n".join(messages)
+        for s in stories:
+            line = f'• <a href="https://x/{s["title"]}/">{telegram.escape(s["title"])}</a>'
+            assert joined.count(line) == 1
+        # Fragments of a split group carry a recognizable heading.
+        assert any("(continued)" in m for m in messages[1:-1])
+
+    def test_near_limit_story_stays_one_message(self):
+        # A single Story whose line nearly fills a message: no regression.
+        # The title appears twice per line (href + text), so the pad halves it.
+        pad = (telegram.LIMIT - 400) // 2
+        stories = render.order([story("S " + "y" * pad, ["models"], ["one"])],
+                               {"one": item("one", "verge")}, TAG_ORDER)
+        [text] = self.messages(stories)
+        assert len(text) <= telegram.LIMIT
+
+    def test_split_block_units(self):
+        heading = "<b>H</b>"
+        block = heading + "\n" + "\n".join("z" * 1000 for _ in range(5))
+        pieces = telegram.split_block(block, 4096)
+        assert all(len(p) <= 4096 for p in pieces)
+        assert len(pieces) > 1
+        for p in pieces:
+            assert p.startswith(heading) or "(continued)" in p.split("\n", 1)[0]
+        # No line is cut: every original body line survives whole.
+        assert "\n".join(line for p in pieces for line in p.split("\n")[1:]) == "\n".join(
+            "z" * 1000 for _ in range(5))
+
     def test_quiet_edition(self):
         [text] = self.messages([])
         assert "nothing new" in text
