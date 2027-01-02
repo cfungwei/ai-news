@@ -13,7 +13,7 @@ Run in this order; the dependency column is the rule.
 
 | # | Plan | Priority | Effort | Risk | Depends on | Category | Status |
 |---|------|----------|--------|------|------------|----------|--------|
-| 001 | [Lint gate in CI + AGENTS.md](001-lint-and-agent-doc.md) | P1 | S | LOW | — | dx | not started |
+| 001 | [Lint gate in CI + AGENTS.md](001-lint-and-agent-doc.md) | P1 | S | LOW | — | dx | done |
 | 002 | [Characterization tests (fetch window, Run, stats)](002-characterization-tests.md) | P1 | M | LOW | — | tests | not started |
 | 003 | [Telegram oversized Tag-group split](003-telegram-group-split.md) | P1 | S | LOW | 002 | bug | not started |
 | 004 | [Day-page Story links for identical Stories](004-story-link-position.md) | P2 | S | LOW | 002 | bug | not started |
