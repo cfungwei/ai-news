@@ -1,0 +1,91 @@
+{
+ "date": "2027-01-02",
+ "edition": "11:30",
+ "failed": [
+  {
+   "source": "localllama",
+   "name": "r/LocalLLaMA",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
+ ],
+ "stories": [
+  {
+   "title": "riverai-org's River-1-Base text-generation model trends on Hugging Face",
+   "tags": [
+    "models",
+    "open-source"
+   ],
+   "tagged_by": "agent",
+   "summary": "River-1-Base, a text-generation model from riverai-org, is trending on Hugging Face with 424 likes, though its model card leaves size, training data, and license terms unclear.",
+   "more": "River-1-Base is a text-generation model uploaded by riverai-org and currently trending on Hugging Face, with 424 likes recorded against only 15 downloads. Its model card lists safetensors weights and a custom architecture code (river_1) rather than a standard transformers architecture. The license is tagged as \"other\" rather than a named open license such as Apache or MIT, so the exact terms of use aren't specified. No details are given about model size, training data, or benchmark performance.",
+   "item_ids": [
+    "hf-trending:riverai-org/River-1-Base"
+   ],
+   "items": [
+    {
+     "id": "hf-trending:riverai-org/River-1-Base",
+     "source": "hf-trending",
+     "source_name": "Hugging Face Trending Models",
+     "title": "Trending model: riverai-org/River-1-Base",
+     "url": "https://huggingface.co/riverai-org/River-1-Base",
+     "published": "2026-12-31T02:52:44+00:00",
+     "excerpt": "text-generation, 424 likes, 15 downloads. Tags: transformers, safetensors, river_1, text-generation, custom_code, license:other, region:us"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2026-12-31T02:52:44+00:00"
+  },
+  {
+   "title": "ABForge paper automates ablation study design for research papers",
+   "tags": [
+    "research",
+    "tools"
+   ],
+   "tagged_by": "agent",
+   "summary": "A new paper introduces ABForge, a post-training framework that reconstructs ablation study specifications from research papers, automatically identifying what to test and designing controlled comparisons.",
+   "more": "Ablation studies isolate which parts of a method drive its results, but designing one requires deciding what to test and how to run a controlled comparison that changes only that factor. The paper frames these as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and presents ABForge as a post-training framework addressing both. ABForge reconstructs complete ablation specifications, including baselines and protocols, directly from papers. The excerpt does not specify which models ABForge was built on, how accurate its reconstructions are, or what benchmarks were used to evaluate it.",
+   "item_ids": [
+    "hf-papers:2612.49973"
+   ],
+   "items": [
+    {
+     "id": "hf-papers:2612.49973",
+     "source": "hf-papers",
+     "source_name": "Hugging Face Daily Papers",
+     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+     "url": "https://huggingface.co/papers/2612.49973",
+     "published": "2027-01-01T00:00:00+00:00",
+     "excerpt": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T00:00:00+00:00"
+  },
+  {
+   "title": "Simon Willison publishes his 2026 year-in-review of LLMs",
+   "tags": [
+    "agents",
+    "industry"
+   ],
+   "tagged_by": "agent",
+   "summary": "Simon Willison's annual review calls 2026 \"the year of tools in a loop,\" pointing to agents becoming useful software, Anthropic's trillion-dollar IPO, and early signs of recursive self-improvement.",
+   "more": "In his annual retrospective, Simon Willison describes 2026 as the year AI agents became \"a useful category of software,\" built around tools running in a loop. He writes that AI labs found a business model strong enough to take Anthropic public in a trillion-dollar IPO. He says software development has been transformed almost beyond recognition, noting that claims of 95% AI-written code are no longer surprising. He also writes that AI has now done to mathematics, cryptography, and game development what Deep Blue once did to chess, and points to early signs of what he calls Recursive Self-Improvement. The excerpt does not give further specifics behind these claims.",
+   "item_ids": [
+    "simonw:https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+   ],
+   "items": [
+    {
+     "id": "simonw:https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "source": "simonw",
+     "source_name": "Simon Willison",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "published": "2027-01-01T23:58:18+00:00",
+     "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt"
+    }
+   ],
+   "coverage": 1,
+   "newest": "2027-01-01T23:58:18+00:00"
+  }
+ ]
+}
