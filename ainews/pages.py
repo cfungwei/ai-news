@@ -13,14 +13,31 @@ import re
 from html import escape
 
 from ainews import config, feeds, search
-from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
+from ainews.render import (
+    EMOJI,
+    coverage_note,
+    group_heading,
+    groups,
+    tagger_marker,
+)
 
 STYLE = """
 :root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
         --tag-bg:#f0ebe2; --card:#ffffff; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#161513; --fg:#ebe7df; --muted:#9d978c; --line:#2e2b27; --accent:#f0a35e;
-          --tag-bg:#26231f; --card:#1d1b18; } }
+          --tag-bg:#26231f; --card:#1d1b18; }
+  .tag-models { border-color:hsl(20 70% 60%); color:hsl(20 70% 60%); }
+  .tag-research { border-color:hsl(262 55% 60%); color:hsl(262 55% 60%); }
+  .tag-agents { border-color:hsl(150 55% 60%); color:hsl(150 55% 60%); }
+  .tag-tools { border-color:hsl(205 65% 60%); color:hsl(205 65% 60%); }
+  .tag-open-source { border-color:hsl(35 75% 60%); color:hsl(35 75% 60%); }
+  .tag-products { border-color:hsl(330 55% 60%); color:hsl(330 55% 60%); }
+  .tag-industry { border-color:hsl(185 55% 60%); color:hsl(185 55% 60%); }
+  .tag-policy { border-color:hsl(0 60% 60%); color:hsl(0 60% 60%); }
+  .tag-hardware { border-color:hsl(45 75% 60%); color:hsl(45 75% 60%); }
+  .tag-robotics { border-color:hsl(105 50% 60%); color:hsl(105 50% 60%); }
+}
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--fg);
        font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -38,6 +55,17 @@ ul.stories a:hover { color:var(--accent); }
 ul.stories .meta { margin-left:6px; font-weight:400; }
 .tag { display:inline-block; background:var(--tag-bg); border-radius:4px; padding:0 6px;
        font-size:12px; margin-right:4px; }
+.tag-models { border:1px solid hsl(20 70% 38%); color:hsl(20 70% 38%); }
+.tag-research { border:1px solid hsl(262 55% 42%); color:hsl(262 55% 42%); }
+.tag-agents { border:1px solid hsl(150 55% 32%); color:hsl(150 55% 32%); }
+.tag-tools { border:1px solid hsl(205 65% 36%); color:hsl(205 65% 36%); }
+.tag-open-source { border:1px solid hsl(35 75% 34%); color:hsl(35 75% 34%); }
+.tag-products { border:1px solid hsl(330 55% 42%); color:hsl(330 55% 42%); }
+.tag-industry { border:1px solid hsl(185 55% 32%); color:hsl(185 55% 32%); }
+.tag-policy { border:1px solid hsl(0 60% 42%); color:hsl(0 60% 42%); }
+.tag-hardware { border:1px solid hsl(45 75% 32%); color:hsl(45 75% 32%); }
+.tag-robotics { border:1px solid hsl(105 50% 32%); color:hsl(105 50% 32%); }
+.tag-other { border:1px solid var(--line); color:var(--muted); }
 .summary { font-size:18px; }
 .sources { padding-left:20px; font-size:14px; }
 .warning { background:var(--card); border:1px solid var(--line); border-radius:6px;
@@ -50,6 +78,7 @@ ul.stories .meta { margin-left:6px; font-weight:400; }
 .votes button:disabled { opacity:.5; cursor:default; }
 ol.days { list-style:none; padding:0; }
 ol.days li { padding:10px 0; border-bottom:1px solid var(--line); }
+ol.days li a { display:inline-block; padding:8px 0; }
 .table { overflow-x:auto; }
 table { border-collapse:collapse; width:100%; font-size:14px; }
 th, td { text-align:right; padding:8px 6px; border-bottom:1px solid var(--line);
@@ -59,12 +88,36 @@ th:first-child, td.name { text-align:left; white-space:normal; }
 .flag { color:var(--accent); font-size:12px; }
 """
 
+# The light-mode accent (#9a4d12, see --accent above); favicons have no dark mode.
+FAVICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+    '<rect width="64" height="64" rx="14" fill="#9a4d12"/>'
+    '<text x="32" y="45" font-family="sans-serif" font-size="30" font-weight="bold"'
+    ' text-anchor="middle" fill="#fff">AI</text></svg>'
+)
+
+DESCRIPTION = ("AI news digest published four Editions a day: Stories merged "
+               "from many Sources, grouped by Tag.")
+
 
 def page(title, body, root, script=""):
+    feed_links = "".join(
+        f'<link rel="alternate" type="application/rss+xml" title="AI Digest — {t}" '
+        f'href="{root}feeds/{t}.xml">'
+        for t in config.tags())
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)}</title><style>{STYLE}</style></head>
+<link rel="icon" type="image/svg+xml" href="{root}favicon.svg">
+<title>{escape(title)}</title>
+<meta name="description" content="{DESCRIPTION}">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{DESCRIPTION}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{escape(title)}">
+<meta name="twitter:description" content="{DESCRIPTION}">
+{feed_links}<style>{STYLE}</style></head>
 <body><main>{body}
 <footer><p><a href="{root}">All Digests</a></p></footer></main>{script}</body></html>
 """
@@ -124,15 +177,28 @@ VOTE_SCRIPT = """<script>
 </script>"""
 
 
-def story_page(story, sid, saved):
-    tags = "".join(f'<span class="tag">{escape(t)}</span>' for t in story["tags"])
+def tag_chip(tag):
+    emoji = EMOJI.get(tag, "")
+    inner = f'<span aria-hidden="true">{emoji}</span> {escape(tag)}' if emoji else escape(tag)
+    return f'<span class="tag tag-{escape(tag)}">{inner}</span>'
+
+
+def story_page(story, sid, saved, prev_sid=None, next_sid=None):
+    tags = "".join(tag_chip(t) for t in story["tags"])
     fallback = tagger_marker(story)
     sources = "".join(
         (f'<li><a href="{escape(i["url"])}">'
          f'{escape(i["source_name"])}: {escape(i["title"])}</a></li>')
         for i in story["items"])
+    # prev is the Story shown above on the day page (newer); next is below (older).
+    steps = []
+    if prev_sid:
+        steps.append(f'<a href="../{prev_sid[11:]}/">← Previous Story</a>')
+    if next_sid:
+        steps.append(f'<a href="../{next_sid[11:]}/">Next Story →</a>')
     nav = (f'<nav><a href="../">← AI Digest · {saved["date"]}</a>'
-           f' · {saved["edition"]} Edition</nav>')
+           f' · {saved["edition"]} Edition'
+           + (f' · {" · ".join(steps)}' if steps else "") + "</nav>")
     body = f"""{nav}
 <div class="votes">
 <button id="up" aria-label="Thumbs up" disabled>👍 <span>–</span></button>
@@ -159,8 +225,6 @@ def edition_section(saved, tag_order):
     position = {id(s): n for n, s in enumerate(stories)}
     count = f"{len(stories)} Stories" if stories else "Nothing new"
     parts = [f"<section><h2>{saved['edition']} Edition · {count}</h2>"]
-    if saved["failed"]:
-        parts.append(f'<p class="warning">⚠️ {escape(unavailable_note(saved["failed"]))}</p>')
     for tag, group in groups(stories, tag_order):
         parts.append(f"<h3>{group_heading(tag)}</h3><ul class=\"stories\">")
         for story in group:
@@ -176,15 +240,65 @@ def day_page(date, editions, tag_order):
     head = (f"<header><h1>AI Digest · {date}</h1>"
             f"<p>{len(editions)} Edition{'s' if len(editions) != 1 else ''} · "
             f"{total} Stories</p></header>")
-    body = head + "\n".join(edition_section(e, tag_order) for e in editions)
+    # One warning per day, not per Edition: the same Source failing in every
+    # Edition used to repeat its name down the page.
+    seen = []
+    for e in editions:
+        for f in e["failed"]:
+            if f["name"] not in seen:
+                seen.append(f["name"])
+    warning = (f'<p class="warning">⚠️ Unavailable today: {escape(", ".join(seen))}. '
+               f'Their news will appear in a later Edition.</p>') if seen else ""
+    body = head + (("\n" + warning) if warning else "") + "\n".join(
+        edition_section(e, tag_order) for e in editions)
     return page(f"AI Digest · {date}", body, root="../../../")
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June",
+          "July", "August", "September", "October", "November", "December"]
+
+
+def latest_preview(date, limit=12):
+    """Titles of the newest day's Stories, newest Edition first."""
+    parts, shown = [], 0
+    for saved in day_editions(date):
+        stories = saved["stories"]
+        if not stories:
+            continue
+        rows = []
+        for index, story in enumerate(stories):
+            if shown >= limit:
+                break
+            sid = story_id(saved, index)
+            rows.append(f'<li><a href="{story_path(sid)}">{escape(story["title"])}</a>'
+                        f'<span class="meta">{coverage_note(story)}</span></li>')
+            shown += 1
+        if rows:
+            parts.append(f"<h3>{saved['edition']} Edition · {len(stories)} Stories</h3>"
+                         f'<ul class="stories">{"".join(rows)}</ul>')
+        if shown >= limit:
+            break
+    return "".join(parts)
+
+
+def archive_html(dates):
+    parts = []
+    for ym in dict.fromkeys(d[:7] for d in dates):  # order-preserving, newest first
+        label = f"{MONTHS[int(ym[5:7]) - 1]} {ym[:4]}"
+        items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>'
+                        for d in dates if d.startswith(ym))
+        parts.append(f'<h3>{label}</h3><ol class="days">{items}</ol>')
+    return "".join(parts)
+
+
 def index_page(dates):
-    items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>' for d in dates)
+    preview = latest_preview(dates[0]) if dates else ""
+    latest = f"<h2>Latest Stories</h2>{preview}" if preview else ""
+    archive = f"<h2>Archive</h2>{archive_html(dates)}" if dates else ""
     body = (f"<header><h1>AI Digest</h1><p>What's new in AI, four Editions a day. "
-            f'<a href="health/">Source health</a> · <a href="search/">Search</a></p></header>'
-            f'<ol class="days">{items}</ol>')
+            f'<a href="health/">Source health</a> · <a href="search/">Search</a>'
+            f' · <a href="feeds/index.html">Feeds</a></p></header>'
+            f'{latest}{archive}')
     return page("AI Digest", body, root="./")
 
 
@@ -212,14 +326,23 @@ def write(date):
     day = config.SITE / date.replace("-", "/")
     day.mkdir(parents=True, exist_ok=True)
     (day / "index.html").write_text(day_page(date, editions, tag_order), encoding="utf-8")
-    for saved in editions:
-        for index, story in enumerate(saved["stories"]):
-            sid = story_id(saved, index)
-            out = config.SITE / story_path(sid)
-            out.mkdir(parents=True, exist_ok=True)
-            (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
+    # Display order (newest Edition first, matching the day page) is the
+    # prev/next sequence; `next_sid` shadows nothing — the builtin stays free.
+    ordered = [(saved, index, story) for saved in editions
+               for index, story in enumerate(saved["stories"])]
+    sids = [story_id(saved, index) for saved, index, _ in ordered]
+    for n, (saved, index, story) in enumerate(ordered):
+        sid = sids[n]
+        prev_sid = sids[n - 1] if n else None
+        next_sid = sids[n + 1] if n + 1 < len(sids) else None
+        out = config.SITE / story_path(sid)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            story_page(story, sid, saved, prev_sid=prev_sid, next_sid=next_sid),
+            encoding="utf-8")
     (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
+    (config.SITE / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
     feeds.write_all()
     search.write(search.build_index())
 

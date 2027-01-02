@@ -72,7 +72,8 @@ def search_page(records):
     body = """<h1>Search</h1>
 <p class="meta">Filters the whole archive in your browser — nothing is sent anywhere.</p>
 <input id="q" type="search" placeholder="What did the digest say about…"
-       autocomplete="off" style="font:inherit; padding:8px; width:100%">
+       autocomplete="off" aria-label="Search the digest"
+       style="font:inherit; padding:8px; width:100%">
 <ul class="stories" id="results"></ul>"""
     script = "<script>" + JS.replace("__PAYLOAD__", payload) + "</script>"
     return pages.page("AI Digest — Search", body, root="../", script=script)

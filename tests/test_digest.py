@@ -223,6 +223,105 @@ class TestPages:
         assert 'story = "2026-10-11-1130-1"' in html
         assert "A &lt;b&gt; summary." in html and "Verge: a1" in html
 
+    def test_pages_carry_identity_meta(self):
+        # One edit to page() fixes every page: icon, description, social card.
+        saved = saved_edition("2026-10-11", [story("A <b>", ["models"], ["a1", "a2"])],
+                              edition="11:30")
+        html = pages.story_page(saved["stories"][0], "2026-10-11-1130-1", saved)
+        assert 'rel="icon"' in html and "A &lt;b&gt;" in html  # escaping unchanged
+        assert 'name="description"' in html
+        assert 'property="og:title"' in html
+        assert 'name="twitter:card"' in html
+
+    def test_page_head_advertises_tag_feeds(self):
+        # Autodiscovery: every page head links one RSS feed per Tag.
+        saved = saved_edition("2026-10-11", [story("A", ["models"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'rel="alternate"' in html
+        assert 'type="application/rss+xml"' in html
+        assert "feeds/models.xml" in html
+
+    def test_story_page_links_prev_and_next(self):
+        # Display order (newest Edition first): 1130-1, 1130-2, 0630-1, 0630-2.
+        noon = saved_edition("2026-10-11", [story("A", ["models"], ["a1"]),
+                                            story("B", ["agents"], ["b1"])], edition="11:30")
+        morning = saved_edition("2026-10-11", [story("C", ["models"], ["a2"]),
+                                               story("D", ["agents"], ["d1"])])
+        html_first = pages.story_page(noon["stories"][0], "2026-10-11-1130-1", noon,
+                                      next_sid="2026-10-11-1130-2")
+        assert "Previous Story" not in html_first
+        assert 'href="../1130-2/"' in html_first and "Next Story →" in html_first
+        html_mid = pages.story_page(noon["stories"][1], "2026-10-11-1130-2", noon,
+                                    prev_sid="2026-10-11-1130-1",
+                                    next_sid="2026-10-11-0630-1")
+        assert 'href="../1130-1/"' in html_mid and 'href="../0630-1/"' in html_mid
+        html_last = pages.story_page(morning["stories"][1], "2026-10-11-0630-2", morning,
+                                     prev_sid="2026-10-11-0630-1")
+        assert "Next Story" not in html_last
+        assert 'href="../0630-1/"' in html_last and "← Previous Story" in html_last
+
+    def test_day_page_warns_once_per_day(self):
+        failed = ("FakeSource",)  # Not in ITEMS, so its name is unique to the warning.
+        noon = saved_edition("2026-10-11", [story("A", ["models"], ["a1"])],
+                             failed=failed, edition="11:30")
+        morning = saved_edition("2026-10-11", [story("B", ["agents"], ["b1"])],
+                                failed=failed)
+        html = pages.day_page("2026-10-11", [noon, morning], TAG_ORDER)
+        assert html.count("Unavailable") == 1  # Was one per Edition before.
+        assert "Unavailable today: FakeSource" in html
+        assert html.count("FakeSource") == 1
+
+
+class TestHomepage:
+    def site(self, monkeypatch, tmp_path, editions):
+        """A tmp SITE with saved Editions under data/, for index rendering."""
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        for day, stories in editions.items():
+            saved = saved_edition(day, stories, edition="06:30")
+            (data / f"{day}-0630.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+
+    def test_homepage_shows_latest_day_stories_above_archive(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {
+            "2026-10-12": [story("Fresh", ["models"], ["a1"])],
+            "2026-10-11": [story("Old", ["agents"], ["b1"])],
+        })
+        html = pages.index_page(["2026-10-12", "2026-10-11"])
+        assert "Fresh" in html
+        assert html.index("Fresh") < html.index("<h2>Archive</h2>")
+        assert 'href="2026/10/12/"' in html and 'href="2026/10/11/"' in html
+
+    def test_homepage_groups_archive_by_month(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {
+            "2026-10-12": [story("A", ["models"], ["a1"])],
+            "2026-09-30": [story("B", ["agents"], ["b1"])],
+        })
+        html = pages.index_page(["2026-10-12", "2026-09-30"])
+        assert "October 2026" in html and "September 2026" in html
+        assert html.index("October 2026") < html.index('<a href="2026/10/12/">')
+        assert html.index("September 2026") < html.index('<a href="2026/09/30/">')
+
+    def test_homepage_empty_dates_still_renders(self):
+        html = pages.index_page([])
+        assert "<h1>AI Digest</h1>" in html
+        assert '<h2>Archive</h2>' not in html and 'class="days"' not in html
+
+
+class TestSiteIdentity:
+    def test_write_emits_favicon(self, monkeypatch, tmp_path):
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        saved = saved_edition("2026-10-11", [story("M", ["models"], ["a1"])])
+        (data / "2026-10-11-0630.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+        pages.write("2026-10-11")
+        favicon = site / "favicon.svg"
+        assert favicon.exists()
+        assert favicon.read_text(encoding="utf-8").startswith("<svg")
+
 
 class TestTagMarker:
     def test_agent_tagged_stories_carry_no_fallback_marker(self):
@@ -242,6 +341,22 @@ class TestTagMarker:
                               edition="11:30")
         html = pages.story_page(saved["stories"][0], "2026-10-11-1130-1", saved)
         assert "fallback" not in html
+
+
+class TestTagChips:
+    def test_story_page_chips_carry_emoji_and_class(self):
+        saved = saved_edition("2026-10-11", [story("A", ["models", "open-source"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'class="tag tag-models"' in html
+        assert '<span aria-hidden="true">🧠</span> models' in html
+        assert 'class="tag tag-open-source"' in html
+        assert '<span aria-hidden="true">🔓</span> open-source' in html
+
+    def test_story_page_unknown_tag_still_renders(self):
+        saved = saved_edition("2026-10-11", [story("A", ["nope"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'class="tag tag-nope"' in html and "nope" in html
+        assert "aria-hidden" not in html  # No emoji for an unknown Tag.
 
 
 class TestHealth:
@@ -418,6 +533,15 @@ class TestFeeds:
             assert root.find("channel/lastBuildDate") is not None
         assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["M"]
 
+    def test_write_all_emits_a_feed_index(self, monkeypatch, tmp_path):
+        feeds_dir = self.site(monkeypatch, tmp_path,
+                              {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        feeds.write_all()
+        html = (feeds_dir / "index.html").read_text(encoding="utf-8")
+        assert html.startswith("<!doctype html")  # Site styling, via pages.page.
+        for tag in config.tags():
+            assert f'<a href="{tag}.xml">' in html
+
 
 class TestSearch:
     def site(self, monkeypatch, tmp_path, editions):
@@ -463,6 +587,11 @@ class TestSearch:
         records = json.loads((search_dir / "index.json").read_text(encoding="utf-8"))
         assert records[0]["sid"] == "2026-10-11-1130-1"
         assert (search_dir / "index.html").exists()
+
+    def test_search_input_has_accessible_label(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        html = search.search_page(search.build_index())
+        assert 'aria-label="Search the digest"' in html
 
 
 class TestWeeklyStats:
