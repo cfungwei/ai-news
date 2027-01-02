@@ -313,6 +313,22 @@ class TestTagMarker:
         assert "fallback" not in html
 
 
+class TestTagChips:
+    def test_story_page_chips_carry_emoji_and_class(self):
+        saved = saved_edition("2026-10-11", [story("A", ["models", "open-source"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'class="tag tag-models"' in html
+        assert '<span aria-hidden="true">🧠</span> models' in html
+        assert 'class="tag tag-open-source"' in html
+        assert '<span aria-hidden="true">🔓</span> open-source' in html
+
+    def test_story_page_unknown_tag_still_renders(self):
+        saved = saved_edition("2026-10-11", [story("A", ["nope"], ["a1"])])
+        html = pages.story_page(saved["stories"][0], "2026-10-11-0630-1", saved)
+        assert 'class="tag tag-nope"' in html and "nope" in html
+        assert "aria-hidden" not in html  # No emoji for an unknown Tag.
+
+
 class TestHealth:
     SOURCES = [{"id": "verge", "name": "Verge"}, {"id": "hn", "name": "HN"},
                {"id": "techcrunch", "name": "TechCrunch"}]

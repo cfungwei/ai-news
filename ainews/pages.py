@@ -13,14 +13,32 @@ import re
 from html import escape
 
 from ainews import config, feeds, search
-from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
+from ainews.render import (
+    EMOJI,
+    coverage_note,
+    group_heading,
+    groups,
+    tagger_marker,
+    unavailable_note,
+)
 
 STYLE = """
 :root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
         --tag-bg:#f0ebe2; --card:#ffffff; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#161513; --fg:#ebe7df; --muted:#9d978c; --line:#2e2b27; --accent:#f0a35e;
-          --tag-bg:#26231f; --card:#1d1b18; } }
+          --tag-bg:#26231f; --card:#1d1b18; }
+  .tag-models { border-color:hsl(20 70% 60%); color:hsl(20 70% 60%); }
+  .tag-research { border-color:hsl(262 55% 60%); color:hsl(262 55% 60%); }
+  .tag-agents { border-color:hsl(150 55% 60%); color:hsl(150 55% 60%); }
+  .tag-tools { border-color:hsl(205 65% 60%); color:hsl(205 65% 60%); }
+  .tag-open-source { border-color:hsl(35 75% 60%); color:hsl(35 75% 60%); }
+  .tag-products { border-color:hsl(330 55% 60%); color:hsl(330 55% 60%); }
+  .tag-industry { border-color:hsl(185 55% 60%); color:hsl(185 55% 60%); }
+  .tag-policy { border-color:hsl(0 60% 60%); color:hsl(0 60% 60%); }
+  .tag-hardware { border-color:hsl(45 75% 60%); color:hsl(45 75% 60%); }
+  .tag-robotics { border-color:hsl(105 50% 60%); color:hsl(105 50% 60%); }
+}
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--fg);
        font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -38,6 +56,17 @@ ul.stories a:hover { color:var(--accent); }
 ul.stories .meta { margin-left:6px; font-weight:400; }
 .tag { display:inline-block; background:var(--tag-bg); border-radius:4px; padding:0 6px;
        font-size:12px; margin-right:4px; }
+.tag-models { border:1px solid hsl(20 70% 38%); color:hsl(20 70% 38%); }
+.tag-research { border:1px solid hsl(262 55% 42%); color:hsl(262 55% 42%); }
+.tag-agents { border:1px solid hsl(150 55% 32%); color:hsl(150 55% 32%); }
+.tag-tools { border:1px solid hsl(205 65% 36%); color:hsl(205 65% 36%); }
+.tag-open-source { border:1px solid hsl(35 75% 34%); color:hsl(35 75% 34%); }
+.tag-products { border:1px solid hsl(330 55% 42%); color:hsl(330 55% 42%); }
+.tag-industry { border:1px solid hsl(185 55% 32%); color:hsl(185 55% 32%); }
+.tag-policy { border:1px solid hsl(0 60% 42%); color:hsl(0 60% 42%); }
+.tag-hardware { border:1px solid hsl(45 75% 32%); color:hsl(45 75% 32%); }
+.tag-robotics { border:1px solid hsl(105 50% 32%); color:hsl(105 50% 32%); }
+.tag-other { border:1px solid var(--line); color:var(--muted); }
 .summary { font-size:18px; }
 .sources { padding-left:20px; font-size:14px; }
 .warning { background:var(--card); border:1px solid var(--line); border-radius:6px;
@@ -149,8 +178,14 @@ VOTE_SCRIPT = """<script>
 </script>"""
 
 
+def tag_chip(tag):
+    emoji = EMOJI.get(tag, "")
+    inner = f'<span aria-hidden="true">{emoji}</span> {escape(tag)}' if emoji else escape(tag)
+    return f'<span class="tag tag-{escape(tag)}">{inner}</span>'
+
+
 def story_page(story, sid, saved):
-    tags = "".join(f'<span class="tag">{escape(t)}</span>' for t in story["tags"])
+    tags = "".join(tag_chip(t) for t in story["tags"])
     fallback = tagger_marker(story)
     sources = "".join(
         (f'<li><a href="{escape(i["url"])}">'
