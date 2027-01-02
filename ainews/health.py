@@ -5,7 +5,8 @@ A Source is flagged, never dropped: the owner decides by editing config/sources.
 """
 
 import json
-from datetime import date as Date, timedelta
+from datetime import date as Date
+from datetime import timedelta
 from html import escape
 
 from ainews import config
@@ -17,7 +18,7 @@ FAILING_DAYS = 3  # Flag a Source that failed on this many of the last 7 days.
 
 def digests():
     """Every saved Edition as {key: data}."""
-    return {p.stem: json.loads(p.read_text())
+    return {p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((config.SITE / "data").glob("*.json"))}
 
 
@@ -70,13 +71,16 @@ def page(report, today, tracked_since):
     body_rows = "".join(
         "<tr>" + f'<td class="name">{escape(r["name"])}'
         + (f'<div class="flag">⚑ {escape("; ".join(r["flags"]))}</div>' if r["flags"] else "")
-        + "</td>" + cell(r["items7"]) + cell(r["items30"]) + cell(r["failed7"]) + cell(f"{r['up']} / {r['down']}") + cell(r["last_item"] or "—")
+        + "</td>" + cell(r["items7"]) + cell(r["items30"]) + cell(r["failed7"])
+        + cell(f"{r['up']} / {r['down']}") + cell(r["last_item"] or "—")
         + "</tr>" for r in report)
+    thead = ('<thead><tr><th>Source</th><th>Items 7d</th><th>Items 30d</th>'
+             '<th>Failed 7d</th><th>👍 / 👎 30d</th><th>Last Item</th></tr></thead>')
     body = f"""<header><h1>Source health</h1>
 <p>Updated {today}. Tracking since {tracked_since}. Flags are suggestions; Sources are only
 added or dropped by editing <code>config/sources.yaml</code>.</p></header>
 <div class="table"><table>
-<thead><tr><th>Source</th><th>Items 7d</th><th>Items 30d</th><th>Failed 7d</th><th>👍 / 👎 30d</th><th>Last Item</th></tr></thead>
+{thead}
 <tbody>{body_rows}</tbody></table></div>"""
     return layout("Source health", body, root="../")
 
@@ -89,7 +93,7 @@ def write(state):
     out = config.SITE / "health"
     out.mkdir(exist_ok=True)
     tracked_since = min((d["date"] for d in saved.values()), default=today)
-    (out / "index.html").write_text(page(report, today, tracked_since))
+    (out / "index.html").write_text(page(report, today, tracked_since), encoding="utf-8")
     return report
 
 

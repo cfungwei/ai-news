@@ -2,7 +2,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from ainews import curate, eval as ev
+from ainews import curate
+from ainews import eval as ev
 
 
 def s(ids, tags):
@@ -59,9 +60,18 @@ class TestGate:
     def test_undefined_baseline_metric_is_skipped(self):
         assert ev.gate_failures({"merge_f1": None}, {"merge_f1": None}) == []
 
+    def test_gate_without_a_baseline_warns_and_passes(self, tmp_path, monkeypatch, capsys):
+        monkeypatch.setattr(ev, "BASELINE_FILE", tmp_path / "baseline.json")
+        monkeypatch.setenv("CI", "1")
+        assert ev.cmd_gate(SimpleNamespace(model=None, judge_model=None,
+                                           update_baseline=False)) == 0
+        assert "warning" in capsys.readouterr().out
 
-ITEMS = [{"id": "a", "source": "x", "source_name": "X", "title": "A", "published": "", "excerpt": ""},
-         {"id": "b", "source": "y", "source_name": "Y", "title": "B", "published": "", "excerpt": ""}]
+
+ITEMS = [{"id": "a", "source": "x", "source_name": "X", "title": "A",
+          "published": "", "excerpt": ""},
+         {"id": "b", "source": "y", "source_name": "Y", "title": "B",
+          "published": "", "excerpt": ""}]
 
 
 def reply(stories, stop="end_turn"):

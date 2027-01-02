@@ -112,6 +112,7 @@ sources:
     kind: feed
     url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day
     limit: 5  # Top 5 posts of the day. Reddit rate-limits hard; watch it in Source health.
+    enabled: false  # .rss returns 404 and top.json returns 403 to non-browser clients (checked 2027-01-02).
   - id: simonw
     name: Simon Willison
     kind: feed

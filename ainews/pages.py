@@ -12,8 +12,8 @@ import json
 import re
 from html import escape
 
-from ainews import config
-from ainews.render import coverage_note, group_heading, groups, unavailable_note
+from ainews import config, feeds, search
+from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
 
 STYLE = """
 :root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
@@ -126,11 +126,14 @@ VOTE_SCRIPT = """<script>
 
 def story_page(story, sid, saved):
     tags = "".join(f'<span class="tag">{escape(t)}</span>' for t in story["tags"])
-    fallback = "" if story["tagged_by"] == "jev" else " (tagged by fallback)"
+    fallback = tagger_marker(story)
     sources = "".join(
-        f'<li><a href="{escape(i["url"])}">{escape(i["source_name"])}: {escape(i["title"])}</a></li>'
+        (f'<li><a href="{escape(i["url"])}">'
+         f'{escape(i["source_name"])}: {escape(i["title"])}</a></li>')
         for i in story["items"])
-    body = f"""<nav><a href="../">← AI Digest · {saved['date']}</a> · {saved['edition']} Edition</nav>
+    nav = (f'<nav><a href="../">← AI Digest · {saved["date"]}</a>'
+           f' · {saved["edition"]} Edition</nav>')
+    body = f"""{nav}
 <div class="votes">
 <button id="up" aria-label="Thumbs up" disabled>👍 <span>–</span></button>
 <button id="down" aria-label="Thumbs down" disabled>👎 <span>–</span></button>
@@ -150,6 +153,10 @@ def story_page(story, sid, saved):
 
 def edition_section(saved, tag_order):
     stories = saved["stories"]
+    # Story object -> its place in the Edition. Identity, not equality: two
+    # byte-identical Stories must not both resolve to the first match. Safe
+    # because `stories` keeps every object alive for the whole function.
+    position = {id(s): n for n, s in enumerate(stories)}
     count = f"{len(stories)} Stories" if stories else "Nothing new"
     parts = [f"<section><h2>{saved['edition']} Edition · {count}</h2>"]
     if saved["failed"]:
@@ -157,7 +164,7 @@ def edition_section(saved, tag_order):
     for tag, group in groups(stories, tag_order):
         parts.append(f"<h3>{group_heading(tag)}</h3><ul class=\"stories\">")
         for story in group:
-            sid = story_id(saved, stories.index(story))
+            sid = story_id(saved, position[id(story)])
             parts.append(f'<li><a href="{sid[11:]}/">{escape(story["title"])}</a>'
                          f'<span class="meta">{coverage_note(story)}</span></li>')
         parts.append("</ul>")
@@ -176,13 +183,14 @@ def day_page(date, editions, tag_order):
 def index_page(dates):
     items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>' for d in dates)
     body = (f"<header><h1>AI Digest</h1><p>What's new in AI, four Editions a day. "
-            f'<a href="health/">Source health</a></p></header>'
+            f'<a href="health/">Source health</a> · <a href="search/">Search</a></p></header>'
             f'<ol class="days">{items}</ol>')
     return page("AI Digest", body, root="./")
 
 
 def day_editions(date):
-    saved = [json.loads(p.read_text()) for p in (config.SITE / "data").glob(f"{date}-*.json")]
+    saved = [json.loads(p.read_text(encoding="utf-8"))
+             for p in (config.SITE / "data").glob(f"{date}-*.json")]
     return sorted(saved, key=lambda e: e["edition"], reverse=True)
 
 
@@ -192,20 +200,28 @@ def all_dates():
 
 
 def write(date):
-    """Rebuild the day's page and its Story pages, and the index of days."""
+    """Rebuild the day's page and its Story pages, and the index of days.
+
+    Feeds and the search index are rewritten in full afterwards: both
+    accumulate across days, so every publish leaves them consistent with
+    the site just rendered. (write_all is the rebuild path; the daily
+    publish calls write, so both live here — see plan 010's call-graph note.)
+    """
     tag_order = list(config.tags())
     editions = day_editions(date)
     day = config.SITE / date.replace("-", "/")
     day.mkdir(parents=True, exist_ok=True)
-    (day / "index.html").write_text(day_page(date, editions, tag_order))
+    (day / "index.html").write_text(day_page(date, editions, tag_order), encoding="utf-8")
     for saved in editions:
         for index, story in enumerate(saved["stories"]):
             sid = story_id(saved, index)
             out = config.SITE / story_path(sid)
             out.mkdir(parents=True, exist_ok=True)
-            (out / "index.html").write_text(story_page(story, sid, saved))
-    (config.SITE / "index.html").write_text(index_page(all_dates()))
+            (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
+    (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
+    feeds.write_all()
+    search.write(search.build_index())
 
 
 def write_all():

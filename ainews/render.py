@@ -71,9 +71,13 @@ def group_heading(tag):
     return f"{EMOJI.get(tag, '📰')} {tag.replace('-', ' ').capitalize()}"
 
 
+def tagger_marker(story):
+    """"(tagged by fallback)" for taggers other than the routine agent and Jev."""
+    return "" if story["tagged_by"] in ("agent", "jev") else " (tagged by fallback)"
+
+
 def tag_list(story):
-    marker = "" if story["tagged_by"] == "jev" else " (tagged by fallback)"
-    return " ".join(f"`{t}`" for t in story["tags"]) + marker
+    return " ".join(f"`{t}`" for t in story["tags"]) + tagger_marker(story)
 
 
 def coverage_note(story):

@@ -15,7 +15,7 @@ import argparse
 import json
 import sys
 
-from ainews import config, fetch, health, pages, render, site, telegram, votes
+from ainews import config, fetch, health, pages, render, site, stats, telegram, votes
 
 DONE = 10
 
@@ -47,14 +47,15 @@ class Edition:
 
 
 def load(path):
-    return json.loads(path.read_text())
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def check_fetch(fetched, source_count):
     """An Edition can still go out with some Sources down, but not with all of them."""
     if source_count and len(fetched["sources_failed"]) >= source_count:
         errors = "; ".join(f"{f['name']}: {f['error']}" for f in fetched["sources_failed"][:3])
-        raise RunFailed(f"Every Source failed, so there is nothing to publish. First errors: {errors}")
+        raise RunFailed(f"Every Source failed, so there is nothing to publish. "
+                        f"First errors: {errors}")
 
 
 def send(edition):
@@ -69,7 +70,14 @@ def send(edition):
     state["telegram_sent"] = edition.key
     fetch.save_state(state)
     if edition.is_first_of_week():
-        telegram.send(telegram.health_message(health.write(state), health.url()))
+        health_text = telegram.health_message(health.write(state), health.url())
+        digest = stats.weekly_text(stats.load_editions(), state, config.editions(), config.now())
+        combined = f"{health_text}\n\n{digest}"
+        if len(combined) <= telegram.LIMIT:
+            telegram.send(combined)
+        else:  # Rare: health table plus digest would exceed one message.
+            telegram.send(health_text)
+            telegram.send(digest, silent=True)
 
 
 def refresh_votes():
@@ -120,11 +128,12 @@ def publish(args):
     failed = fetched["sources_failed"]
 
     config.DIGESTS.mkdir(parents=True, exist_ok=True)
-    edition.markdown.write_text(render.markdown(edition.title, stories, failed, tag_order))
+    edition.markdown.write_text(render.markdown(edition.title, stories, failed, tag_order),
+                                encoding="utf-8")
     edition.data.parent.mkdir(exist_ok=True)
     edition.data.write_text(json.dumps(
         {"date": edition.date, "edition": edition.time, "failed": failed, "stories": stories},
-        indent=1, ensure_ascii=False))
+        indent=1, ensure_ascii=False), encoding="utf-8")
     pages.write(edition.date)
     record(fetched)
     health.write(fetch.load_state())

@@ -29,7 +29,8 @@ from typing import Literal
 
 from pydantic import BaseModel
 
-from ainews import config, curate as curate_step
+from ainews import config
+from ainews import curate as curate_step
 
 EVAL = config.ROOT / "eval"
 GOLD_FILE = EVAL / "gold.json"
@@ -102,7 +103,9 @@ def score(pairs_of_editions, tag_names):
     tp, tr, tf, _ = prf(pred_tags, gold_tags)
     per_tag = {}
     for name in tag_names:
-        p, r, f, _ = prf({x for x in pred_tags if x[2] == name}, {x for x in gold_tags if x[2] == name})
+        pred = {x for x in pred_tags if x[2] == name}
+        gold = {x for x in gold_tags if x[2] == name}
+        p, r, f, _ = prf(pred, gold)
         support = sum(1 for x in gold_tags if x[2] == name)
         if support or p is not None:
             per_tag[name] = {"precision": p, "recall": r, "f1": f, "gold_items": support}
@@ -350,10 +353,11 @@ def judge_story(client, model, story, items):
     sources = "\n\n".join(f"[{i['source_name']}] {i['title']}\n{i.get('excerpt') or '(no excerpt)'}"
                           for i in items)
     text = f"Title: {story['title']}\nSummary: {story['summary']}\nMore: {story['more']}"
+    content = f"<items>\n{sources}\n</items>\n\n<story>\n{text}\n</story>"
     response = client.messages.parse(
         model=model, max_tokens=4000, system=JUDGE_SYSTEM,
         output_config={"effort": "medium"}, output_format=Verdict,
-        messages=[{"role": "user", "content": f"<items>\n{sources}\n</items>\n\n<story>\n{text}\n</story>"}],
+        messages=[{"role": "user", "content": content}],
     )
     return response.parsed_output, response.usage
 
@@ -383,8 +387,8 @@ def judge_run(run, model=None, workers=8):
                          "unsupported": [x.model_dump() for x in verdict.unsupported],
                          "human": None})  # Your spot-check: "faithful" or "unfaithful".
     run["judge"] = {"model": model, "verdicts": verdicts, "usage": usage.as_dict(),
-                    "faithful_rate": sum(v["verdict"] == "faithful" for v in verdicts) / len(verdicts)
-                    if verdicts else None}
+                    "faithful_rate": (sum(v["verdict"] == "faithful" for v in verdicts)
+                                      / len(verdicts)) if verdicts else None}
     save_run(run)
     print(f"Judged {len(verdicts)} Stories with {model}: {run['judge']['faithful_rate']:.1%} "
           f"faithful, ${usage.cost_usd or 0:.4f}. Saved {run_path(run['name'])}")
@@ -422,8 +426,9 @@ def report(metrics, title):
              "| Metric | Value |", "|---|---|"]
     lines += [f"| {label} | {fmt(metrics.get(key))} |" for label, key in rows if key in metrics]
     lines += ["", "| Tag | Precision | Recall | F1 | Gold Items |", "|---|---|---|---|---|"]
-    lines += [f"| {t} | {fmt(v['precision'])} | {fmt(v['recall'])} | {fmt(v['f1'])} | {v['gold_items']} |"
-              for t, v in metrics["per_tag"].items()]
+    for t, v in metrics["per_tag"].items():
+        lines.append(f"| {t} | {fmt(v['precision'])} | {fmt(v['recall'])} | "
+                     f"{fmt(v['f1'])} | {v['gold_items']} |")
     return "\n".join(lines) + "\n"
 
 
@@ -462,14 +467,21 @@ def cmd_agreement(args):
 
 def cmd_gate(args):
     """Re-curate gold with today's prompt, judge it, and compare with the baseline."""
+    if not BASELINE_FILE.exists():
+        # A gate that cannot run must not block prompt PRs, and curating
+        # without a baseline would spend API credits for nothing.
+        if os.environ.get("CI"):
+            print("::warning::No eval/baseline.json yet — the Gate cannot run. "
+                  "Label the Gold set (eval/LABELING.md), then establish the baseline with "
+                  "`python -m ainews.eval gate --update-baseline`.")
+        else:
+            print("No eval/baseline.json yet. Establish it after labelling the "
+                  "Gold set — see eval/LABELING.md.")
+        return 0
     run = judge_run(curate_gold(args.model), args.judge_model)
     metrics = metrics_for(run)
     print(report(metrics, f"Gate run: {run['name']}"))
-    if not BASELINE_FILE.exists() and os.environ.get("CI"):
-        print("No eval/baseline.json is committed. Run `python -m ainews.eval gate` locally"
-              " once and commit the baseline it writes.")
-        return 1
-    if args.update_baseline or not BASELINE_FILE.exists():
+    if args.update_baseline:
         BASELINE_FILE.write_text(json.dumps(
             {"run": run["name"], "model": run["model"], "judge_model": run["judge"]["model"],
              "cost_usd": run["usage"]["cost_usd"] + (run["judge"]["usage"]["cost_usd"] or 0),
