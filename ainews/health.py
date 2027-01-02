@@ -18,7 +18,7 @@ FAILING_DAYS = 3  # Flag a Source that failed on this many of the last 7 days.
 
 def digests():
     """Every saved Edition as {key: data}."""
-    return {p.stem: json.loads(p.read_text())
+    return {p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((config.SITE / "data").glob("*.json"))}
 
 
@@ -93,7 +93,7 @@ def write(state):
     out = config.SITE / "health"
     out.mkdir(exist_ok=True)
     tracked_since = min((d["date"] for d in saved.values()), default=today)
-    (out / "index.html").write_text(page(report, today, tracked_since))
+    (out / "index.html").write_text(page(report, today, tracked_since), encoding="utf-8")
     return report
 
 

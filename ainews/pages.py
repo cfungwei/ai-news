@@ -185,7 +185,8 @@ def index_page(dates):
 
 
 def day_editions(date):
-    saved = [json.loads(p.read_text()) for p in (config.SITE / "data").glob(f"{date}-*.json")]
+    saved = [json.loads(p.read_text(encoding="utf-8"))
+             for p in (config.SITE / "data").glob(f"{date}-*.json")]
     return sorted(saved, key=lambda e: e["edition"], reverse=True)
 
 
@@ -200,14 +201,14 @@ def write(date):
     editions = day_editions(date)
     day = config.SITE / date.replace("-", "/")
     day.mkdir(parents=True, exist_ok=True)
-    (day / "index.html").write_text(day_page(date, editions, tag_order))
+    (day / "index.html").write_text(day_page(date, editions, tag_order), encoding="utf-8")
     for saved in editions:
         for index, story in enumerate(saved["stories"]):
             sid = story_id(saved, index)
             out = config.SITE / story_path(sid)
             out.mkdir(parents=True, exist_ok=True)
-            (out / "index.html").write_text(story_page(story, sid, saved))
-    (config.SITE / "index.html").write_text(index_page(all_dates()))
+            (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
+    (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
 
 

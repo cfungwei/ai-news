@@ -191,7 +191,7 @@ def main():
         "since": iso(default_since),
         "sources_failed": failed,
         "items": items,
-    }, indent=1, ensure_ascii=False))
+    }, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{len(items)} new Items, {len(failed)} Sources failed -> {config.ITEMS_FILE}")
 
 

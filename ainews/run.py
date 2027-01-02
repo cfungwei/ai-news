@@ -47,7 +47,7 @@ class Edition:
 
 
 def load(path):
-    return json.loads(path.read_text())
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def check_fetch(fetched, source_count):
@@ -121,11 +121,12 @@ def publish(args):
     failed = fetched["sources_failed"]
 
     config.DIGESTS.mkdir(parents=True, exist_ok=True)
-    edition.markdown.write_text(render.markdown(edition.title, stories, failed, tag_order))
+    edition.markdown.write_text(render.markdown(edition.title, stories, failed, tag_order),
+                                encoding="utf-8")
     edition.data.parent.mkdir(exist_ok=True)
     edition.data.write_text(json.dumps(
         {"date": edition.date, "edition": edition.time, "failed": failed, "stories": stories},
-        indent=1, ensure_ascii=False))
+        indent=1, ensure_ascii=False), encoding="utf-8")
     pages.write(edition.date)
     record(fetched)
     health.write(fetch.load_state())
