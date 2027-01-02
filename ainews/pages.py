@@ -12,7 +12,7 @@ import json
 import re
 from html import escape
 
-from ainews import config
+from ainews import config, feeds
 from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
 
 STYLE = """
@@ -200,7 +200,11 @@ def all_dates():
 
 
 def write(date):
-    """Rebuild the day's page and its Story pages, and the index of days."""
+    """Rebuild the day's page and its Story pages, and the index of days.
+
+    Feeds are rewritten in full afterwards: they accumulate across days, so
+    every publish leaves feeds/ consistent with the site just rendered.
+    """
     tag_order = list(config.tags())
     editions = day_editions(date)
     day = config.SITE / date.replace("-", "/")
@@ -214,6 +218,7 @@ def write(date):
             (out / "index.html").write_text(story_page(story, sid, saved), encoding="utf-8")
     (config.SITE / "index.html").write_text(index_page(all_dates()), encoding="utf-8")
     (config.SITE / ".nojekyll").touch()  # Serve files as-is; don't run Jekyll.
+    feeds.write_all()
 
 
 def write_all():

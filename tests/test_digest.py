@@ -1,8 +1,10 @@
+import json
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from ainews import config, fetch, health, pages, render, telegram
+from ainews import config, feeds, fetch, health, pages, render, telegram
 from ainews.run import RunFailed, check_fetch
 
 TAG_ORDER = ["models", "research", "agents", "tools", "open-source", "products", "industry",
@@ -363,3 +365,55 @@ class TestPageSource:
         assert "lab:https://lab.example/model-one" in state["seen"]["lab"]
         assert state["baselined"] == [fetch.baseline_key(self.WIDER)]
         assert len(state["seen"]["lab"]) == 2  # No duplicates.
+
+
+class TestFeeds:
+    def site(self, monkeypatch, tmp_path, editions):
+        """A tmp SITE with saved Editions under data/; returns its feeds directory."""
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        for day, stories in editions.items():
+            saved = saved_edition(day, stories, edition="11:30")
+            (data / f"{day}-1130.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+        return site / "feeds"
+
+    @staticmethod
+    def titles(root):
+        return [t.text for t in root.iter("title")][1:]  # Skip the channel title.
+
+    def test_a_story_appears_under_every_tag_it_carries(self, monkeypatch, tmp_path):
+        feeds_dir = self.site(monkeypatch, tmp_path, {
+            "2026-10-11": [story("M1", ["models", "research"], ["a1"]),
+                           story("M2", ["models", "research"], ["a2"]),
+                           story("S1", ["safety"], ["a3"])]})
+        feeds.write_all()
+        assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["M1", "M2"]
+        assert self.titles(ET.parse(feeds_dir / "research.xml").getroot()) == ["M1", "M2"]
+        assert self.titles(ET.parse(feeds_dir / "safety.xml").getroot()) == ["S1"]
+
+    def test_special_characters_round_trip(self, monkeypatch, tmp_path):
+        feeds_dir = self.site(monkeypatch, tmp_path, {
+            "2026-10-11": [story("A & B <x>", ["models"], ["a1"])
+                           | {"summary": "Tom & Jerry <tag> & more."}]})
+        feeds.write_all()
+        item = ET.parse(feeds_dir / "models.xml").getroot().find(".//item")
+        assert item.find("title").text == "A & B <x>"
+        assert "Tom & Jerry <tag> & more." in item.find("description").text
+
+    def test_items_are_newest_first(self, monkeypatch, tmp_path):
+        # ITEMS stamps: b1 at 05:00, a1 at 01:00.
+        feeds_dir = self.site(monkeypatch, tmp_path, {
+            "2026-10-11": [story("Old", ["models"], ["a1"]), story("New", ["models"], ["b1"])]})
+        feeds.write_all()
+        assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["New", "Old"]
+
+    def test_every_tag_gets_a_feed_even_with_zero_items(self, monkeypatch, tmp_path):
+        feeds_dir = self.site(monkeypatch, tmp_path,
+                              {"2026-10-11": [story("M", ["models"], ["a1"])]})
+        feeds.write_all()
+        for tag in config.tags():
+            root = ET.parse(feeds_dir / f"{tag}.xml").getroot()  # Raises if malformed.
+            assert root.find("channel/lastBuildDate") is not None
+        assert self.titles(ET.parse(feeds_dir / "models.xml").getroot()) == ["M"]
