@@ -1,12 +1,32 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anthropic updates Claude&#x27;s constitution on AI research restrictions</title><style>
+<link rel="icon" type="image/svg+xml" href="../../../../favicon.svg">
+<title>Anthropic updates Claude&#x27;s constitution on AI research restrictions</title>
+<meta name="description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<meta property="og:title" content="Anthropic updates Claude&#x27;s constitution on AI research restrictions">
+<meta property="og:description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Anthropic updates Claude&#x27;s constitution on AI research restrictions">
+<meta name="twitter:description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<link rel="alternate" type="application/rss+xml" title="AI Digest — models" href="../../../../feeds/models.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — research" href="../../../../feeds/research.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — agents" href="../../../../feeds/agents.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — tools" href="../../../../feeds/tools.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — open-source" href="../../../../feeds/open-source.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — products" href="../../../../feeds/products.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — industry" href="../../../../feeds/industry.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — policy" href="../../../../feeds/policy.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — hardware" href="../../../../feeds/hardware.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — robotics" href="../../../../feeds/robotics.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — other" href="../../../../feeds/other.xml"><style>
 :root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
         --tag-bg:#f0ebe2; --card:#ffffff; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#161513; --fg:#ebe7df; --muted:#9d978c; --line:#2e2b27; --accent:#f0a35e;
-          --tag-bg:#26231f; --card:#1d1b18; } }
+          --tag-bg:#26231f; --card:#1d1b18; }
+  .tag-models { border-color:hsl(20 70% 60%); color:hsl(20 70% 60%); }
+  .tag-research { border-color:hsl(262 55% 60%); color:hsl(262 55% 60%); }
+  .tag-agents { border-color:hsl(150 55% 60%); color:hsl(150 55% 60%); }
+  .tag-tools { border-color:hsl(205 65% 60%); color:hsl(205 65% 60%); }
+  .tag-open-source { border-color:hsl(35 75% 60%); color:hsl(35 75% 60%); }
+  .tag-products { border-color:hsl(330 55% 60%); color:hsl(330 55% 60%); }
+  .tag-industry { border-color:hsl(185 55% 60%); color:hsl(185 55% 60%); }
+  .tag-policy { border-color:hsl(0 60% 60%); color:hsl(0 60% 60%); }
+  .tag-hardware { border-color:hsl(45 75% 60%); color:hsl(45 75% 60%); }
+  .tag-robotics { border-color:hsl(105 50% 60%); color:hsl(105 50% 60%); }
+}
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--fg);
        font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -24,6 +44,17 @@ ul.stories a:hover { color:var(--accent); }
 ul.stories .meta { margin-left:6px; font-weight:400; }
 .tag { display:inline-block; background:var(--tag-bg); border-radius:4px; padding:0 6px;
        font-size:12px; margin-right:4px; }
+.tag-models { border:1px solid hsl(20 70% 38%); color:hsl(20 70% 38%); }
+.tag-research { border:1px solid hsl(262 55% 42%); color:hsl(262 55% 42%); }
+.tag-agents { border:1px solid hsl(150 55% 32%); color:hsl(150 55% 32%); }
+.tag-tools { border:1px solid hsl(205 65% 36%); color:hsl(205 65% 36%); }
+.tag-open-source { border:1px solid hsl(35 75% 34%); color:hsl(35 75% 34%); }
+.tag-products { border:1px solid hsl(330 55% 42%); color:hsl(330 55% 42%); }
+.tag-industry { border:1px solid hsl(185 55% 32%); color:hsl(185 55% 32%); }
+.tag-policy { border:1px solid hsl(0 60% 42%); color:hsl(0 60% 42%); }
+.tag-hardware { border:1px solid hsl(45 75% 32%); color:hsl(45 75% 32%); }
+.tag-robotics { border:1px solid hsl(105 50% 32%); color:hsl(105 50% 32%); }
+.tag-other { border:1px solid var(--line); color:var(--muted); }
 .summary { font-size:18px; }
 .sources { padding-left:20px; font-size:14px; }
 .warning { background:var(--card); border:1px solid var(--line); border-radius:6px;
@@ -36,6 +67,7 @@ ul.stories .meta { margin-left:6px; font-weight:400; }
 .votes button:disabled { opacity:.5; cursor:default; }
 ol.days { list-style:none; padding:0; }
 ol.days li { padding:10px 0; border-bottom:1px solid var(--line); }
+ol.days li a { display:inline-block; padding:8px 0; }
 .table { overflow-x:auto; }
 table { border-collapse:collapse; width:100%; font-size:14px; }
 th, td { text-align:right; padding:8px 6px; border-bottom:1px solid var(--line);
@@ -44,13 +76,13 @@ th { color:var(--muted); font-weight:600; font-size:12px; }
 th:first-child, td.name { text-align:left; white-space:normal; }
 .flag { color:var(--accent); font-size:12px; }
 </style></head>
-<body><main><nav><a href="../">← AI Digest · 2026-12-22</a> · 06:30 Edition</nav>
+<body><main><nav><a href="../">← AI Digest · 2026-12-22</a> · 06:30 Edition · <a href="../0630-9/">← Previous Story</a> · <a href="../0630-11/">Next Story →</a></nav>
 <div class="votes">
 <button id="up" aria-label="Thumbs up" disabled>👍 <span>–</span></button>
 <button id="down" aria-label="Thumbs down" disabled>👎 <span>–</span></button>
 </div>
 <h1>Anthropic updates Claude&#x27;s constitution on AI research restrictions</h1>
-<p class="meta"><span class="tag">policy</span><span class="tag">models</span> (tagged by fallback) · 1 source</p>
+<p class="meta"><span class="tag tag-policy"><span aria-hidden="true">⚖️</span> policy</span><span class="tag tag-models"><span aria-hidden="true">🧠</span> models</span> · 1 source</p>
 <p class="summary">Anthropic revised Claude&#x27;s constitution, expanding limits on using its models to help with certain forms of AI research, days ahead of the Opus and Sonnet 5.6 launch.</p>
 <p>Anthropic published an update to Claude&#x27;s constitution, the document governing what the models will and won&#x27;t help with. The change reportedly further restricts Claude&#x27;s use for certain categories of AI research. The update drew attention when commentators tied it to the Opus and Sonnet 5.6 release that followed days later.</p>
 <h3>Sources</h3>

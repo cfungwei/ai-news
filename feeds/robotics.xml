@@ -1,0 +1,1651 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>ai-news — robotics</title>
+    <link>https://cfungwei.github.io/ai-news/</link>
+    <description>AI news, tagged robotics, published 4× daily.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:59 +0000</lastBuildDate>
+    <item>
+      <title>Physical AI's breakout year ends with warning signs of a slowdown</title>
+      <link>https://cfungwei.github.io/ai-news/2027/01/01/2130-1/</link>
+      <pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2027/01/01/2130-1/</guid>
+      <description>2027 was a breakout year for physical AI in robotics, work, and supply chains, but Ars Technica reports warning signs suggesting the momentum could slow going forward.
+Ars Technica AI: https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</description>
+    </item>
+    <item>
+      <title>RoboITT retrains robot policies by replaying failed attempts twice</title>
+      <link>https://cfungwei.github.io/ai-news/2027/01/01/2130-2/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2027/01/01/2130-2/</guid>
+      <description>A new post-training method, RoboITT, replays a failed robot trial at two points — before an error to teach prevention, and at the error's onset to teach recovery — improving vision-language-action policies in simulation and on hardware.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.51119</description>
+    </item>
+    <item>
+      <title>DreamOne trains world-action models to self-improve via video-only dreaming</title>
+      <link>https://cfungwei.github.io/ai-news/2027/01/01/1630-4/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2027/01/01/1630-4/</guid>
+      <description>A new method called DreamOne has world-action models imagine video futures to improve their own action predictions, aiming to help robots generalize better to unseen tasks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.51192</description>
+    </item>
+    <item>
+      <title>Reflex-RUA pairs fast action policies with VLMs to cut cost of robot agents</title>
+      <link>https://cfungwei.github.io/ai-news/2027/01/01/1630-5/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2027/01/01/1630-5/</guid>
+      <description>Reflex-RUA combines a frontier vision-language model with a faster action policy so Robot Use Agents can control robots more cheaply, while addressing instruction mismatch and slow failure recovery.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.47935</description>
+    </item>
+    <item>
+      <title>WoRV-0, a 9B VLM, learns robot control with memory and reasoning in simulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/31/1630-9/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/31/1630-9/</guid>
+      <description>Researchers introduce WoRV-0, a 9B-parameter vision-language model trained in simulation that controls robots using memory and reasoning, significantly outperforming existing open-weight robot-control VLMs on the RoboMME benchmark.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.47164</description>
+    </item>
+    <item>
+      <title>ByteDance launches SeedWorld, a programmable 4D world model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/31/0630-5/</link>
+      <pubDate>Wed, 30 Dec 2026 14:46:24 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/31/0630-5/</guid>
+      <description>ByteDance introduced SeedWorld, a "programmable world model" that builds interactive 4D environments complete with physics, memory and sound, which users can steer in real time using a mouse, keyboard or voice.
+The Decoder: https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/</description>
+    </item>
+    <item>
+      <title>ManyWorlds re-renders one robot demo into many training videos</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/30/1630-6/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/30/1630-6/</guid>
+      <description>ManyWorlds uses a video generator to turn a single recorded robot grasp into many training videos with varied lighting and kitchens, while keeping the original action labels valid through automated checks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.43752</description>
+    </item>
+    <item>
+      <title>XPeng CEO expects humanoid robots to outearn its cars within years</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/30/0630-16/</link>
+      <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/30/0630-16/</guid>
+      <description>XPeng's CEO Xiaopeng He told TechCrunch he expects the company's humanoid robotics business to be more profitable than its car business within three to four years.
+TechCrunch AI: https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</description>
+    </item>
+    <item>
+      <title>New framework lets robot teams share a predictive 'brain' for coordination</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/29/2130-3/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/29/2130-3/</guid>
+      <description>A new multi-robot manipulation framework lets robots share a predictive model for team coordination while each keeps its own local controller, aiming to balance centralized planning with decentralized execution.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.45387</description>
+    </item>
+    <item>
+      <title>ContrastFlow grounds robot actions in attention regions at test time</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/29/1630-5/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/29/1630-5/</guid>
+      <description>ContrastFlow is a training-free test-time method that better grounds generalist robot policies' actions in the visual regions their attention already identifies as relevant. It targets policies that otherwise default to training-distribution actions when the current scene differs.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.27445</description>
+    </item>
+    <item>
+      <title>Code2World2Action guides robot world-action models with generated code</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/29/1630-6/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/29/1630-6/</guid>
+      <description>Code2World2Action proposes guiding world action models — which predict a video of how a manipulation task unfolds and act on it — with code rather than only human demonstration videos, to better adapt the motion to a robot's embodiment and scene.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.42338</description>
+    </item>
+    <item>
+      <title>Talk2Switch benchmark tests robots that switch tasks on spoken commands</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/28/2130-11/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/28/2130-11/</guid>
+      <description>A new benchmark and agent harness, Talk2Switch, tests whether robots can replan from mid-task states and switch tasks when a person speaks a new instruction, without resetting the environment.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.37610</description>
+    </item>
+    <item>
+      <title>Obs2Act lets embodied agents reuse tools and task experience from execution feedback</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/28/1130-2/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/28/1130-2/</guid>
+      <description>A paper proposes Obs2Act, letting embodied manipulation agents co-evolve reusable tools and task experience from structured execution feedback, instead of fixed sensing and control routines. The goal is agents that compute 3D geometry and contact criteria rather than just summarizing past runs as text.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.40783</description>
+    </item>
+    <item>
+      <title>EmbodiGrade benchmark tests embodied AI generalization from lab to real work</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/24/2130-4/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/24/2130-4/</guid>
+      <description>EmbodiGrade is a new benchmark that decomposes embodied AI generalization into 10 dimensions, testing models across 568 lab tasks and 50 real-world work tasks under few-shot, zero-shot, and in-context learning.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.34004</description>
+    </item>
+    <item>
+      <title>New method parallelizes denoising steps to speed up robot action generation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/24/1630-5/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/24/1630-5/</guid>
+      <description>A new paper scales test-time computation within a single forward pass, denoising multiple timesteps of a flow-based robot policy in parallel to improve responsiveness without sacrificing action quality.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.37079</description>
+    </item>
+    <item>
+      <title>Touch-AoE models hand-object contact using tactile and geometric data</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/24/1630-6/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/24/1630-6/</guid>
+      <description>Researchers present Touch-AoE, which unifies tactile and geometric supervision from egocentric video to teach robots dexterous manipulation, including a FeelFormer model that predicts contact and tactile response.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.37032</description>
+    </item>
+    <item>
+      <title>WorldRUA lets zero-shot robot-use agents build their own world model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/24/1630-7/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/24/1630-7/</guid>
+      <description>A new paper proposes letting robot-use agents build their own world model while acting, instead of relearning from scratch each task, so a language-model agent can operate a robot with no robot data or training.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.38306</description>
+    </item>
+    <item>
+      <title>AuroRUA trains open-source robot-use agents from vision-language models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/24/1130-6/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/24/1130-6/</guid>
+      <description>AuroRUA is an open-source robot-use agent built by fine-tuning vision-language models with a dedicated harness and a reflective self-training scheme, aiming to close the gap with strong proprietary VLM-based manipulation systems.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.31345</description>
+    </item>
+    <item>
+      <title>Study: agentic coding lets humanoid robots self-improve their motion synthesis</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/23/1630-3/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/23/1630-3/</guid>
+      <description>Researchers present SIMON, a method where coding agents compare planned robot motions to real execution and use the mismatches to refine future motion synthesis without updating model weights.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.35514</description>
+    </item>
+    <item>
+      <title>AstraBrain-Agent targets robots with standing roles, like greeting passersby</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/23/1630-4/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/23/1630-4/</guid>
+      <description>A new paper proposes AstraBrain-Agent, a real-time agentic framework for robots that must continuously engage people in open spaces, such as greeting customers, rather than pausing between discrete tasks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.30173</description>
+    </item>
+    <item>
+      <title>New method lets vision-language robots move continuously without stopping</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/22/2130-2/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/22/2130-2/</guid>
+      <description>A new paper proposes letting vision-language-model-driven robots issue motion commands asynchronously, so the robot doesn't have to pause and wait for the next instruction between steps.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.35234</description>
+    </item>
+    <item>
+      <title>SwiftWAM speeds up robot world-action models for real-time control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/22/1630-6/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/22/1630-6/</guid>
+      <description>Researchers introduce SwiftWAM, a minimal latent flow-matching world-action model built to run fast enough for real-time robot manipulation on consumer GPUs, addressing the high latency of prior multi-billion-parameter vision-language backbones.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.29342</description>
+    </item>
+    <item>
+      <title>CoSiT trains robots via a real-to-sim-to-real simulation pipeline</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/22/1630-7/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/22/1630-7/</guid>
+      <description>CoSiT is a framework where a vision-language agent builds a photorealistic 3D simulation from a real-world observation, lets a robot policy practice there, and transfers that experience back to the real robot, cutting the cost of real-world trial and error.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.34071</description>
+    </item>
+    <item>
+      <title>Robots help build US solar farms as labor shortage slows growth</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/22/0630-28/</link>
+      <pubDate>Mon, 21 Dec 2026 20:29:59 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/22/0630-28/</guid>
+      <description>Robots are being deployed alongside human workers to install solar panels in the US, with one robot installing up to 600 panels per day, as a labor shortage threatens to slow solar power growth.
+Ars Technica AI: https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/</description>
+    </item>
+    <item>
+      <title>Nvidia shows agentic control of robot 'Microduck' using Isaac Sim and Jetson</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/22/0630-29/</link>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/22/0630-29/</guid>
+      <description>Nvidia published a walkthrough on using agentic AI to control a small robot called Microduck in Isaac Sim simulation, deployed to a Jetson Orin Nano edge device.
+Hugging Face Blog: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</description>
+    </item>
+    <item>
+      <title>Native-RUA: open-weight VLM learns to write executable robot programs</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/21/1630-7/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/21/1630-7/</guid>
+      <description>Native-RUA is an open-weight vision-language model post-trained to go beyond short-horizon action policies, aiming to help robots revise plans when scenes change or motions fail.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.28879</description>
+    </item>
+    <item>
+      <title>WorldWalker studies embodied navigation as a subtask for general agents</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/21/1130-4/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/21/1130-4/</guid>
+      <description>A new paper, WorldWalker, finds that even specialized navigation systems and frontier vision-language models with helper harnesses still lose their bearings during long explorations.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.30215</description>
+    </item>
+    <item>
+      <title>Europe deploys dolphin-mimicking drone swarm to guard subsea cables</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/19/0630-21/</link>
+      <pubDate>Fri, 18 Dec 2026 17:59:32 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/19/0630-21/</guid>
+      <description>Europe is buying Greyshark drones that communicate like dolphins to mask military signals while they guard subsea internet cables and hunt for naval mines and submarines.
+Ars Technica AI: https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</description>
+    </item>
+    <item>
+      <title>COOK-E benchmark tests robots collaborating with humans on kitchen tasks</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/1630-3/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/1630-3/</guid>
+      <description>A new benchmark, COOK-E, evaluates whether embodied AI policies can collaborate with real humans on long-horizon kitchen tasks, accounting for communication and inference latency.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.27404</description>
+    </item>
+    <item>
+      <title>PEAR-Go trains robot-use agents more efficiently than binary-reward RL</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/1630-4/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/1630-4/</guid>
+      <description>PEAR-Go is a post-training method that improves how efficiently robot-use agents learn, addressing two blind spots in the standard binary success reward used in reinforcement learning.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.29072</description>
+    </item>
+    <item>
+      <title>DirectAct speeds up robot action models by skipping denoising steps</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/1630-7/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/1630-7/</guid>
+      <description>DirectAct is a deterministic method that lets robot action models predict full action chunks directly, cutting the computation of iterative denoising while preserving the model architecture.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.29037</description>
+    </item>
+    <item>
+      <title>VCs eye industrial piping as Autofac looks to automate the trade</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/0630-27/</link>
+      <pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/0630-27/</guid>
+      <description>Venture capital is moving from flashy hardware bets like rockets toward unglamorous industrial infrastructure, with startup Autofac aiming to automate metal fluid piping.
+TechCrunch AI: https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</description>
+    </item>
+    <item>
+      <title>Arm and Anthropic expand AI agent standard to robotics</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/0630-21/</link>
+      <pubDate>Thu, 17 Dec 2026 17:41:20 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/0630-21/</guid>
+      <description>Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to cover robotics and industrial automation, letting AI agents control devices from different manufacturers.
+The Decoder: https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/</description>
+    </item>
+    <item>
+      <title>Physical Intelligence's π1 robot model hits a 7-minute task horizon</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/18/0630-31/</link>
+      <pubDate>Thu, 17 Dec 2026 15:06:45 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/18/0630-31/</guid>
+      <description>Physical Intelligence unveiled π1, a robotics model trained on movement alongside language, images, and video, that handles tasks lasting nearly seven minutes.
+The Decoder: https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/</description>
+    </item>
+    <item>
+      <title>Embodied-SafeWorld benchmark targets human-centric safety in embodied AI</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/17/1630-3/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/17/1630-3/</guid>
+      <description>A new benchmark, Embodied-SafeWorld, evaluates embodied AI systems for human-centric safety, arguing existing safety tests focus too narrowly on robot motion and physical constraints.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.21936</description>
+    </item>
+    <item>
+      <title>Cosmos-Latent-Policy turns video world model states into robot control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/17/1630-9/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/17/1630-9/</guid>
+      <description>A new framework, Cosmos-Latent-Policy, trains robot control policies from the latent states of a video world model instead of generating full videos, aiming to cut training cost and inference lag.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.23913</description>
+    </item>
+    <item>
+      <title>TouchAtlas and TouchCompass bring tactile feedback into robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/16/1630-10/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/16/1630-10/</guid>
+      <description>Researchers introduce TouchAtlas, a 32,081-trajectory vision-tactile-language-action dataset, and TouchCompass, a hierarchical model that closes the tactile feedback loop for contact-rich robotic manipulation.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.13532</description>
+    </item>
+    <item>
+      <title>Tuesday Labs bets a cuter robot gets physical AI into homes faster</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/16/0630-29/</link>
+      <pubDate>Tue, 15 Dec 2026 20:28:45 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/16/0630-29/</guid>
+      <description>TechCrunch profiles Tuesday Labs' bet that a cute, relatable robot design will get physical AI adopted in homes faster than more utilitarian-looking robots.
+TechCrunch AI: https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</description>
+    </item>
+    <item>
+      <title>Ash drives a real robot arm from an 8 GB Jetson after sim-only training</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/16/0630-30/</link>
+      <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/16/0630-30/</guid>
+      <description>Multiverse Computing's Ash project demonstrates controlling a real robot arm from an 8 GB Jetson board, using skills learned entirely in simulation.
+Hugging Face Blog: https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</description>
+    </item>
+    <item>
+      <title>AI startups turn factory worker footage into training guides via headcams</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/15/2130-6/</link>
+      <pubDate>Tue, 15 Dec 2026 11:55:06 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/15/2130-6/</guid>
+      <description>Startups like Squint turn head-mounted camera footage of experienced factory workers into interactive training guides, with one manufacturer reporting output nearly doubled after AI-guided process changes.
+The Decoder: https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/</description>
+    </item>
+    <item>
+      <title>Track Action Model repurposes 3D point tracking for robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/16/0630-31/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/16/0630-31/</guid>
+      <description>Researchers introduce Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a robot manipulation policy trained only on synthetic data.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.22942</description>
+    </item>
+    <item>
+      <title>Paper proposes AuxGeoWAM, geometry-based denoising for robot world action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/15/1630-4/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/15/1630-4/</guid>
+      <description>AuxGeoWAM adds auxiliary geometry denoising to world action models, aiming to better constrain the 3D positions of the gripper, object, and target during robotic manipulation learning.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.21728</description>
+    </item>
+    <item>
+      <title>Lento 1.0 targets real-time robot-control agents with a minimal interface</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/14/1630-1/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/14/1630-1/</guid>
+      <description>Lento 1.0 is a real-time 'robot-use agent' framework connecting vision-language models to robot hardware through a minimal-complete interface, aiming to let compact open models match slower proprietary VLM-based controllers.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.18627</description>
+    </item>
+    <item>
+      <title>OpenSauce lets coding agents turn one robot's experience into shared skills</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/14/1630-2/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/14/1630-2/</guid>
+      <description>A new framework called OpenSauce has coding agents distill a robot developer's debugging experience into explicit task skills that another agent can adapt to a different robot, camera, or scene without new data or retraining.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.17072</description>
+    </item>
+    <item>
+      <title>CollaParte benchmark tests robot policies against partners with different timing</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/14/1630-3/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/14/1630-3/</guid>
+      <description>Researchers introduce CollaParte, a benchmark built from bimanual demonstrations where one robot arm must keep pace with an uncontrolled partner, another robot or a person, whose timing differs from training data.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.17541</description>
+    </item>
+    <item>
+      <title>Echo-RoboWorld generates action-labeled robot video data from a world model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/14/1630-4/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/14/1630-4/</guid>
+      <description>Echo-RoboWorld adapts an action-conditioned video world model to head-camera views, pairing each generated clip with the commanded actions and source provenance to create training data for bimanual robots.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.18985</description>
+    </item>
+    <item>
+      <title>Allen Institute releases Molmo 3, an open 3D-aware vision model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/12/2130-1/</link>
+      <pubDate>Sat, 12 Dec 2026 12:41:15 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/12/2130-1/</guid>
+      <description>AI2's open-source Molmo 3 estimates depth, surface orientation, and 3D object detection, with its 4B and 8B versions beating larger models like Gemini 4 Argon and GPT-6 Astra on depth estimation.
+The Decoder: https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/</description>
+    </item>
+    <item>
+      <title>Zoox co-founder's Hyprlabs unveils shape-shifting delivery robot</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/12/1130-5/</link>
+      <pubDate>Sat, 12 Dec 2026 00:11:21 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/12/1130-5/</guid>
+      <description>Hyprlabs, founded by Zoox co-founder Tim Kentley-Klay, is building a shape-shifting delivery robot under a business model meant to eliminate delivery fees for customers.
+TechCrunch AI: https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</description>
+    </item>
+    <item>
+      <title>Paper proposes MiDiVLA for learning robot actions from internet videos</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/12/0630-4/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/12/0630-4/</guid>
+      <description>Researchers propose MiDiVLA, a vision-language-action framework that learns latent robot actions from unlabeled internet videos instead of costly teleoperated data.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.16918</description>
+    </item>
+    <item>
+      <title>PyRUA-Coder 1.0 targets real-time, open-world robot-use agents</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/11/1630-10/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/11/1630-10/</guid>
+      <description>PyRUA-Coder 1.0 is a robot-use agent that aims to balance real-time execution with open-world generalization by representing actions as executable code rather than text.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.17172</description>
+    </item>
+    <item>
+      <title>Black Forest Labs acquires mimic robotics to enter manufacturing</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/2130-6/</link>
+      <pubDate>Thu, 10 Dec 2026 11:58:48 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/2130-6/</guid>
+      <description>Image and video AI startup Black Forest Labs acquired Zurich robotics startup mimic robotics, launching a robotics division of more than 60 specialists to build complete robotic systems for industrial customers.
+The Decoder: https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/</description>
+    </item>
+    <item>
+      <title>Black Forest Labs acquires robotics startup Mimic</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/1630-11/</link>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/1630-11/</guid>
+      <description>Image-generation startup Black Forest Labs has acquired robotics company Mimic, betting its generative AI technology can power robots and help bring manufacturing back to Europe.
+Wired AI: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</description>
+    </item>
+    <item>
+      <title>SpatialRT claims 200x speedup for embodied-AI simulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/11/1130-11/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/11/1130-11/</guid>
+      <description>A new paper presents SpatialRT, a pure-CUDA rendering engine for embodied-AI simulators that the authors say delivers over 200x acceleration for photorealistic training, addressing a bottleneck where cameras had collapsed single-GPU simulation to about 1,000 worlds.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.14607</description>
+    </item>
+    <item>
+      <title>Kairos3.2 paper targets steerability in world-action pretraining</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/1130-1/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/1130-1/</guid>
+      <description>A new paper introduces Kairos3.2, a world-action model pretraining approach aimed at making embodied agents reliably follow and update instructions, not just act physically.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.00978</description>
+    </item>
+    <item>
+      <title>World Mechanics launches with $30M to study how AI understands robots' world</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/0630-35/</link>
+      <pubDate>Wed, 09 Dec 2026 21:17:22 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/0630-35/</guid>
+      <description>New startup World Mechanics launched with $30 million to look inside the neural networks that power robots and understand how generative AI models represent the physical world.
+TechCrunch AI: https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</description>
+    </item>
+    <item>
+      <title>Reflection Robotics aims new model at one-shot electronics manufacturing</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/09/2130-8/</link>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/09/2130-8/</guid>
+      <description>Reflection Robotics, which closed a $12 million seed round in July, is training a deep-learning model meant to be quickly taught precise manufacturing tasks, taking a quieter approach amid the current physical-AI hype.
+TechCrunch AI: https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</description>
+    </item>
+    <item>
+      <title>DexWAM learns dexterous manipulation from egocentric human video</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/1130-6/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/1130-6/</guid>
+      <description>A new paper, DexWAM, trains a general dexterous world-action model using human egocentric video instead of costly real-robot demonstrations.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.09718</description>
+    </item>
+    <item>
+      <title>LiteVA offers compact vision-action policy for industrial robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/10/1130-7/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/10/1130-7/</guid>
+      <description>A paper introduces LiteVA, a 9.54M-parameter vision-action policy that drops language grounding for industrial manipulation tasks where the task is already specified by a scheduler.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.07734</description>
+    </item>
+    <item>
+      <title>Amazon resumes delivery robot rollout for Texas customers</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/09/0630-27/</link>
+      <pubDate>Tue, 08 Dec 2026 19:53:50 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/09/0630-27/</guid>
+      <description>Amazon relaunched its delivery robots for customers in Texas, part of a broader push into robotics and drones for last-mile delivery.
+Ars Technica AI: https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/</description>
+    </item>
+    <item>
+      <title>Pokémon Go creator's spinout unveils Vega, a 3D world model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/09/0630-23/</link>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/09/0630-23/</guid>
+      <description>Niantic Spatial, a spinout of Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into an accurate 3D map of the real world much faster than before.
+MIT Technology Review AI: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/</description>
+    </item>
+    <item>
+      <title>GigaEvo-Robotics turns failed rollouts into reusable robot skills</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/09/0630-15/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/09/0630-15/</guid>
+      <description>A new framework called GigaEvo-Robotics uses coding agents and evolutionary search to automatically develop, refine, and reuse robot controllers for long-horizon manipulation tasks, in simulation and on real robots.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.02290</description>
+    </item>
+    <item>
+      <title>Seoul Drive Model couples traffic simulation with video generation for driving worlds</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/1630-2/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/1630-2/</guid>
+      <description>Researchers introduce Seoul Drive Model, a programmable world model that grounds Seoul's streets and traffic by combining a city-scale traffic simulation with video generation, modeling how traffic moves rather than just how a city looks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.11222</description>
+    </item>
+    <item>
+      <title>ReEmbody transfers robot training data across embodiments with zero-shot adaptation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/1630-7/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/1630-7/</guid>
+      <description>ReEmbody is a framework for zero-shot cross-embodiment data transfer that converts robot demonstrations collected on one robot into real-ready training data for a different robot, without collecting new task demonstrations.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.11007</description>
+    </item>
+    <item>
+      <title>Researchers propose six-level framework for self-evolving robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/1130-4/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/1130-4/</guid>
+      <description>A new paper, 'Levels of Embodied Intelligence,' proposes a six-level framework describing how deployed robots acquire and retain capabilities, from programmed control to self-improving learning processes, plus an evaluation protocol.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.05701</description>
+    </item>
+    <item>
+      <title>Latent Space podcast: Multiply Labs on robotics for personalized cell therapy</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/1130-5/</link>
+      <pubDate>Mon, 07 Dec 2026 22:44:03 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/1130-5/</guid>
+      <description>A Latent Space podcast episode features Fred Parietti of Multiply Labs discussing how robotics can make batch-size-one personalized cell therapy manufacturing economical.
+Latent Space: https://latent.space/p/multiply/</description>
+    </item>
+    <item>
+      <title>Iran claims it captured US drone boat that rescued F-16 pilot</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/0630-18/</link>
+      <pubDate>Mon, 07 Dec 2026 19:02:43 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/0630-18/</guid>
+      <description>Iran says it captured a beached US Saronic Corsair autonomous drone boat that had rescued an F-16 pilot near the Strait of Hormuz, posting photos and video as evidence.
+Ars Technica AI: https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/</description>
+    </item>
+    <item>
+      <title>Study examines whether stronger VLMs make better robot action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/08/1130-6/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/08/1130-6/</guid>
+      <description>A research paper asks whether vision-language model (VLM) capability predicts vision-language-action (VLA) performance in robotic manipulation, and whether VLM capabilities persist after adaptation to influence actions.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.05699</description>
+    </item>
+    <item>
+      <title>ExecHMR jointly models human motion recovery and robot executability</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/07/1130-8/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/07/1130-8/</guid>
+      <description>ExecHMR recovers human motion from monocular video for humanoid robot imitation while explicitly modeling transition dynamics needed for execution, rather than optimizing pose accuracy and executability as separate objectives like prior methods.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.38651</description>
+    </item>
+    <item>
+      <title>Developer gives Claude control of a $100 drone via instructions</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/06/1630-12/</link>
+      <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/06/1630-12/</guid>
+      <description>A blog post describes giving Claude a $100 drone and a set of instructions, drawing 171 points and 53 comments on Hacker News.
+Hacker News: https://oleksgorpynich.com/blog/claude-drone</description>
+    </item>
+    <item>
+      <title>Odyssey CEO Oliver Cameron on world models for robots and self-driving</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/05/2130-7/</link>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/05/2130-7/</guid>
+      <description>The Verge's Decoder podcast talks with Odyssey CEO Oliver Cameron about world models that can control robots and other machines in the real world.
+The Verge AI: https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</description>
+    </item>
+    <item>
+      <title>Robo-soldier startup Foundation implodes amid fraud lawsuit, missed payroll</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/05/1130-10/</link>
+      <pubDate>Fri, 04 Dec 2026 20:37:49 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/05/1130-10/</guid>
+      <description>Robotics startup Foundation is unraveling after firing a co-founder and missing payroll; the co-founder's lawsuit accuses the CEO of being a 'serial fraudster.'
+Ars Technica AI: https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/</description>
+    </item>
+    <item>
+      <title>Multiverse Computing's CAI team releases Ash, a compact edge robot model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/04/2130-9/</link>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/04/2130-9/</guid>
+      <description>Multiverse Computing's CAI group published Ash on Hugging Face, describing it as a compact Physical AI model designed to run on edge robotics hardware.
+Hugging Face Blog: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</description>
+    </item>
+    <item>
+      <title>ABot-World-0.5 pairs two models to study scaling of physical-world reliability</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/05/1130-7/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/05/1130-7/</guid>
+      <description>Researchers present ABot-World-0.5, pairing an action-conditioned video model (Iris-5B) with an audiovisual model (Halo-30B) to study how physical intelligence scales with data and model size.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.05986</description>
+    </item>
+    <item>
+      <title>EviPilot trains embodied VLM agents to gather and act on visual evidence</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/04/1630-3/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/04/1630-3/</guid>
+      <description>A new paper introduces EviPilot, a vision-language model trained with a code-based harness so embodied agents learn when and how to use perception tools and react to execution feedback.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.05163</description>
+    </item>
+    <item>
+      <title>USDCraft v2 self-improves physics models for simulated everyday objects</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/04/1130-3/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/04/1130-3/</guid>
+      <description>A new method generates simulation-ready 3D objects with separate physical properties per part for robot learning, and self-improves by fixing stability problems that earlier generators could not share across objects.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.03411</description>
+    </item>
+    <item>
+      <title>EmbodiVerse benchmarks physical AI across 143 real-world robot embodiments</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/03/1630-4/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/03/1630-4/</guid>
+      <description>Researchers release EmbodiVerse, a benchmark of 1,000 tasks spanning 143 robot embodiments built through a real-to-sim pipeline, testing physical AI beyond today's narrow platforms and ideal conditions.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.04362</description>
+    </item>
+    <item>
+      <title>Neso open-weight models learn robot manipulation via reinforcement learning</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/03/1630-6/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/03/1630-6/</guid>
+      <description>Neso is a family of open-weight robot-use models (4B and 27B) that issue robot commands directly from instructions, images and robot state, with the 27B trained purely through reinforcement learning, no demonstrations required.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.02557</description>
+    </item>
+    <item>
+      <title>DriveBlox generates driving videos from code-defined 'blocks world' scenes</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/03/1130-3/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/03/1130-3/</guid>
+      <description>DriveBlox is a driving video diffusion model that builds simulated traffic scenes from code-defined blocks, adding instance-level memory to keep the static world and ego motion consistent across long video rollouts.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.04169</description>
+    </item>
+    <item>
+      <title>WAMderer models camera motion and scenes together for coherent navigation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/03/1130-4/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/03/1130-4/</guid>
+      <description>WAMderer is a world-action model that jointly generates camera trajectories and visual observations from sparse egocentric views and a goal image, keeping predicted motion consistent with what the resulting video shows.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.04359</description>
+    </item>
+    <item>
+      <title>Motional launches fully driverless robotaxis in Las Vegas via Uber</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/02/2130-17/</link>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/02/2130-17/</guid>
+      <description>Motional, the autonomous vehicle company majority-owned by Hyundai, has launched a fully driverless robotaxi service in Las Vegas, operating through Uber's app.
+TechCrunch AI: https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</description>
+    </item>
+    <item>
+      <title>MemJev gives robot policies a recurrent visual memory for long tasks</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/02/1130-6/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/02/1130-6/</guid>
+      <description>A new system, MemJev, adds a high-level memory module to an open-source vision-language model so robots can recall past observations when choosing their next subgoal, without retraining the action policy.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.35688</description>
+    </item>
+    <item>
+      <title>LeanWAM trims the imagination step in training world action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/02/1130-7/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/02/1130-7/</guid>
+      <description>A new paper, LeanWAM, proposes a more efficient way to train world action models, which pair robot action prediction with predictions of how a scene will visually evolve, by reducing that imagination step.
+Hugging Face Daily Papers: https://huggingface.co/papers/2612.02077</description>
+    </item>
+    <item>
+      <title>Hugging Face report finds a sudden rise in open-source robotics data sharing</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/02/1130-29/</link>
+      <pubDate>Tue, 01 Dec 2026 20:50:04 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/02/1130-29/</guid>
+      <description>Hugging Face's semi-annual State of Open Source report found a sharp recent increase in people publicly sharing data collected from their robots, standing out among its other findings.
+TechCrunch AI: https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</description>
+    </item>
+    <item>
+      <title>China's new export rules may cut US access to robotics hardware</title>
+      <link>https://cfungwei.github.io/ai-news/2026/12/01/1130-29/</link>
+      <pubDate>Mon, 30 Nov 2026 22:07:30 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/12/01/1130-29/</guid>
+      <description>Ars Technica reports that China's new export rules could block US companies from accessing robotics hardware, with firms like Tesla still heavily dependent on China's robotics supply chain.
+Ars Technica AI: https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</description>
+    </item>
+    <item>
+      <title>Zurich startup Enact Intelligence raises $30M to give robots a sense of touch</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/30/2130-20/</link>
+      <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/30/2130-20/</guid>
+      <description>Enact Intelligence, a Zurich-based startup, closed a $30 million pre-seed round backed by Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf, betting on giving robots a sense of touch.
+MIT Technology Review AI: https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</description>
+    </item>
+    <item>
+      <title>Paper proposes WISER-RL, a wake-sleep RL method for one-demo robot learning</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/30/2130-13/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/30/2130-13/</guid>
+      <description>Researchers introduce WISER-RL, a framework combining imitation and selective experience replay so robots can turn a single human demonstration into autonomous reinforcement learning, using a frozen GPT policy monitor to catch mistakes during practice.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.34043</description>
+    </item>
+    <item>
+      <title>EponaX offers recipes for deploying world-action models in real vehicles</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/30/1130-1/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/30/1130-1/</guid>
+      <description>A new paper introduces EponaX, a method for scaling world-action models so they can run onboard real vehicles. It rethinks how driving evidence is represented so planners fit within onboard compute budgets.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.35081</description>
+    </item>
+    <item>
+      <title>Robotics startup Embo raises $110 million seed round for world-model AI</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/28/1630-2/</link>
+      <pubDate>Sat, 28 Nov 2026 10:48:18 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/28/1630-2/</guid>
+      <description>Embo raised $110 million in seed funding to build a universal robot brain using world models trained on internet video and simulation. Researchers from Google DeepMind, Meta and MIT are behind the startup.
+The Decoder: https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</description>
+    </item>
+    <item>
+      <title>Entangle scales human-video in-context learning for robot action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/27/1130-9/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/27/1130-9/</guid>
+      <description>Entangle proposes a method to scale in-context learning from human videos for robotic world-action models, aiming to generalize to unseen tasks without retraining.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.28732</description>
+    </item>
+    <item>
+      <title>Real2SimLab paper unifies benchmarks for real-to-simulation transfer</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/26/1630-1/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/26/1630-1/</guid>
+      <description>A new paper introduces Real2SimLab, a unified platform for evaluating real-to-simulation transfer methods that build simulations from real-world video. It aims to end the fragmented, benchmark-specific integrations researchers now need to compare methods.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.34849</description>
+    </item>
+    <item>
+      <title>PyRUA-Dex lets coding agents learn dexterous manipulation without demos</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/26/1130-2/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/26/1130-2/</guid>
+      <description>Researchers present PyRUA-Dex, a framework where coding agents write programmatic policies for dexterous bimanual manipulation, avoiding costly human demonstration data.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.33144</description>
+    </item>
+    <item>
+      <title>AIRIS benchmark tests embodied agents' social judgment in streaming video</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/26/1130-22/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/26/1130-22/</guid>
+      <description>AIRIS is a new causal, streaming benchmark that evaluates whether embodied AI agents can read social cues and decide when, whether, and how to respond around people.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.34347</description>
+    </item>
+    <item>
+      <title>ICLWorld benchmarks in-context learning for agents across digital and physical tasks</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/26/1130-8/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/26/1130-8/</guid>
+      <description>ICLWorld is a new online benchmark testing how well AI agents use in-context learning to adapt in real time, spanning both computer-use and robotic tasks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.32649</description>
+    </item>
+    <item>
+      <title>ACAP framework lets teams of coding agents control one robot asynchronously</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/25/1130-30/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/25/1130-30/</guid>
+      <description>A new paper introduces ACAP, which splits control of a single robot among multiple persistent coding agents so independent parts like an arm or chassis can act without waiting on each other.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.31205</description>
+    </item>
+    <item>
+      <title>FAA probes Amazon delivery drone after shampoo delivery crash</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/25/1130-31/</link>
+      <pubDate>Tue, 24 Nov 2026 18:47:57 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/25/1130-31/</guid>
+      <description>The FAA opened a probe after an Amazon Prime Air delivery drone clipped a cable and crashed into a garage while delivering shampoo.
+Ars Technica AI: https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/</description>
+    </item>
+    <item>
+      <title>NVIDIA details Microduck obstacle-avoidance sim2real workflow with Isaac Lab and Newton</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/2130-17/</link>
+      <pubDate>Tue, 24 Nov 2026 16:34:13 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/2130-17/</guid>
+      <description>NVIDIA published a Hugging Face blog post describing a sim-to-real workflow for obstacle avoidance on its Microduck robot, built using Isaac Lab and the Newton physics engine.
+Hugging Face Blog: https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance</description>
+    </item>
+    <item>
+      <title>Researchers probe how frontier models act as robot-control policies</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/1630-2/</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/1630-2/</guid>
+      <description>A new paper introduces Embo-Harness, a framework for systematically studying how frontier multimodal models serve directly as policies inside closed-loop robot-control harnesses, examining four components of such harnesses.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.31201</description>
+    </item>
+    <item>
+      <title>WorldLeague benchmark tests AI systems on 60 physical robot tasks</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/1630-4/</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/1630-4/</guid>
+      <description>WorldLeague is a new benchmark comparing AI systems on 60 shared simulated robot tasks, measuring progress toward each task's physical goal to test perception, memory, planning and action together.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.30989</description>
+    </item>
+    <item>
+      <title>nanoAstra trains vision-language models for robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/1630-5/</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/1630-5/</guid>
+      <description>nanoAstra is a new approach for training vision-language models as foundation models for robotic manipulation, combining semantic action modeling with supervised fine-tuning, after GPT-6 Astra's undisclosed robot-control results left the approach unreproducible.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.29338</description>
+    </item>
+    <item>
+      <title>Motion Mamba 2.0 targets long-horizon humanoid motion control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/1130-7/</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/1130-7/</guid>
+      <description>Researchers introduced Motion Mamba 2.0, a Mamba-based diffusion architecture for generating long-horizon, real-time controllable motion for interactive animation and humanoid robotics.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.29897</description>
+    </item>
+    <item>
+      <title>RoboTrack brings point tracking to robotic manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/24/1130-24/</link>
+      <pubDate>Mon, 23 Nov 2026 17:20:37 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/24/1130-24/</guid>
+      <description>Allen Institute for AI released RoboTrack, a point-tracking model aimed at real-world robotic manipulation tasks, published via a Hugging Face blog post.
+Hugging Face Blog: https://huggingface.co/blog/allenai/robotrack</description>
+    </item>
+    <item>
+      <title>ReSpaceBench benchmark tests AI agents' memory of previously visited rooms</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/23/1130-4/</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/23/1130-4/</guid>
+      <description>ReSpaceBench is a new benchmark of 3,244 questions across 590 scenes testing whether embodied AI agents can recognize previously visited places despite viewpoint changes and distinguish them from similar rooms.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.21485</description>
+    </item>
+    <item>
+      <title>UN talks on 'killer robot' rules end without agreement</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/22/1130-2/</link>
+      <pubDate>Sat, 21 Nov 2026 20:03:37 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/22/1130-2/</guid>
+      <description>UN diplomats meeting in Geneva failed to agree on rules for autonomous weapons this week. After a largely fruitless week of negotiations, they agreed only to "start discussing options."
+The Verge AI: https://www.theverge.com/tech/1039554/un-regulations-killer-robots</description>
+    </item>
+    <item>
+      <title>Mind2Act World benchmark tests robots on reasoning, action, and their combination</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/20/1630-1/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/20/1630-1/</guid>
+      <description>A new benchmark, Mind2Act World, evaluates embodied AI on cognitive reasoning, physical execution, and composing the two together in robotic manipulation tasks that most existing benchmarks test only separately.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.26444</description>
+    </item>
+    <item>
+      <title>HINT-WAM trains robot world-action models on hindsight-informed data</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/19/1630-5/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/19/1630-5/</guid>
+      <description>HINT-WAM is a new post-training method for "world action models" used in robot manipulation, aiming to close the gap between offline demonstration training and reliable task execution.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.24789</description>
+    </item>
+    <item>
+      <title>Disney unveils AI-powered Star Wars animatronics that interact with guests</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/19/1130-44/</link>
+      <pubDate>Wed, 18 Nov 2026 17:50:57 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/19/1130-44/</guid>
+      <description>Walt Disney Imagineering revealed three new Audio-Animatronic prototypes, using Amazon's AWS cloud AI to interact with park guests more spontaneously than scripted robots.
+The Verge AI: https://www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai</description>
+    </item>
+    <item>
+      <title>India's Humyn Labs raises $47M to supply training data for U.S. robotics firms</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/18/1630-10/</link>
+      <pubDate>Wed, 18 Nov 2026 11:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/18/1630-10/</guid>
+      <description>Humyn Labs, an Indian startup founded in February, raised $47 million backed by Accel to supply the training data U.S. robotics and AI developers need, competing with Mecka AI and XDOF.
+TechCrunch AI: https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/</description>
+    </item>
+    <item>
+      <title>ForceHarness gives frozen frontier models a sense of touch for robot control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/18/1630-11/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/18/1630-11/</guid>
+      <description>A new paper introduces ForceHarness, which feeds contact-force data to frozen, API-only frontier models in a form they can reason about, letting them guide robot manipulation tasks that rely on touch rather than vision alone.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.21099</description>
+    </item>
+    <item>
+      <title>ScaleVLA scales vision-language-action robot models to 552 billion parameters</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/17/1630-14/</link>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/17/1630-14/</guid>
+      <description>A new paper introduces ScaleVLA, a 552-billion-parameter vision-language-action model built on a DeepSeek-V4.1-Flash backbone, testing whether frontier-scale representations improve robot learning.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.21607</description>
+    </item>
+    <item>
+      <title>Eric Trump-backed robo-soldier startup misses payroll, may collapse</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/17/1130-26/</link>
+      <pubDate>Mon, 16 Nov 2026 22:58:27 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/17/1130-26/</guid>
+      <description>A robotics startup developing autonomous combat robots and backed by Eric Trump has missed payroll and may collapse, a year after its CEO used company funds for a luxury home.
+Ars Technica AI: https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/</description>
+    </item>
+    <item>
+      <title>Paper charts the rise of 'agentic robotics' after GPT-6 Astra's robot wins</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/16/1130-18/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/16/1130-18/</guid>
+      <description>A new paper argues that agentic foundation models, following GPT-6 Astra's embodied benchmark wins, are replacing task-specific robot policies with general-purpose systems that perceive, reason and invoke skills in a closed loop.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.18359</description>
+    </item>
+    <item>
+      <title>OpenAI again disbands its standalone robotics team</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/14/2130-5/</link>
+      <pubDate>Sat, 14 Nov 2026 11:40:51 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/14/2130-5/</guid>
+      <description>OpenAI is dissolving its dedicated robotics team for the second time, reassigning researchers to other teams as it bets general-purpose models can control robots directly.
+The Decoder: https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/</description>
+    </item>
+    <item>
+      <title>Runway open-sources Praxis-1, a video-trained robot control model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/14/1630-3/</link>
+      <pubDate>Sat, 14 Nov 2026 09:45:45 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/14/1630-3/</guid>
+      <description>Runway released Praxis-1, an open-weight robotics model under Apache 2.0 that applies knowledge from video training to robot control, and it currently leads Nvidia's RoboLab-120 benchmark for World Action Models.
+The Decoder: https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/</description>
+    </item>
+    <item>
+      <title>Nvidia publishes a guide to building robot pick-and-place sims with SimReady assets</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/14/1130-15/</link>
+      <pubDate>Fri, 13 Nov 2026 18:00:39 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/14/1130-15/</guid>
+      <description>Nvidia published a Hugging Face blog post walking through how to build a robot pick-and-place simulation using its SimReady assets.
+Hugging Face Blog: https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place</description>
+    </item>
+    <item>
+      <title>OpenAI disbands its robotics team as general models start running robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/14/1130-16/</link>
+      <pubDate>Fri, 13 Nov 2026 17:55:23 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/14/1130-16/</guid>
+      <description>OpenAI has disbanded its dedicated robotics team, per a Fortune report, as the company's general-purpose AI models increasingly take on the job of running robots directly.
+Hacker News: https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/</description>
+    </item>
+    <item>
+      <title>Wired trains a robot 'Microduck' to herd a cat using an OpenAI model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/12/1130-21/</link>
+      <pubDate>Wed, 11 Nov 2026 19:55:54 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/12/1130-21/</guid>
+      <description>A Wired writer used an OpenAI model to help train a small robot called the Microduck to walk and act as a makeshift butler for their cat, offering a glimpse of accessible consumer robotics.
+Wired AI: https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/</description>
+    </item>
+    <item>
+      <title>Paper proposes world in-context learning for robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/11/1630-3/</link>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/11/1630-3/</guid>
+      <description>A new paper introduces "world in-context learning," letting robots use in-context demonstrations without being tied to the exact scene they were recorded in, aiming to match the performance of trained manipulation policies.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.12885</description>
+    </item>
+    <item>
+      <title>DexForesight teaches robot hands spatial foresight without explicit prediction</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/11/1130-15/</link>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/11/1130-15/</guid>
+      <description>A new framework, DexForesight, gives dexterous robot-hand policies spatial foresight by injecting dynamics-aware world representations into the policy's latent space, rather than explicitly predicting future frames.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.11166</description>
+    </item>
+    <item>
+      <title>Amazon debuts AI-powered Ring security drone and roaming robot</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/11/1130-21/</link>
+      <pubDate>Tue, 10 Nov 2026 22:35:01 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/11/1130-21/</guid>
+      <description>Amazon unveiled Ring Robotics devices, including an AI-powered security drone and a roaming robot, extending Ring cameras beyond fixed mounting points.
+Ars Technica AI: https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/</description>
+    </item>
+    <item>
+      <title>Nvidia's GR00T 2 learns robot skills by imagining itself in human videos</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/11/1130-28/</link>
+      <pubDate>Tue, 10 Nov 2026 18:41:52 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/11/1130-28/</guid>
+      <description>Nvidia's new GR00T 2 model transfers human hand movements from video into robot-arm actions, trained on about 400,000 hours of footage, aiming to avoid laborious teleoperation.
+The Decoder: https://the-decoder.com/nvidias-model-gr00t-2-watches-humans-on-video-then-imagines-itself-as-the-robot/</description>
+    </item>
+    <item>
+      <title>Gemini Robotics 2.5 sorts metal parts with 96% accuracy on Mercedes-Benz line</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/11/1130-29/</link>
+      <pubDate>Tue, 10 Nov 2026 17:11:10 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/11/1130-29/</guid>
+      <description>Google DeepMind's new Gemini Robotics 2.5 control model, tested with Apptronik's Apollo 2 humanoid on active Mercedes-Benz production lines in Hungary and Germany, sorted metal parts with a reported 96 percent success rate.
+The Decoder: https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/</description>
+    </item>
+    <item>
+      <title>DeepMind unveils Gemini Robotics 2.5 and open 'ASIMOV-jailbreak' safety benchmark</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/10/2130-20/</link>
+      <pubDate>Tue, 10 Nov 2026 15:00:39 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/10/2130-20/</guid>
+      <description>DeepMind revealed Gemini Robotics 2.5, a robotics model up to twice as successful at some tasks as before, alongside a new open safety benchmark called ASIMOV-jailbreak.
+Ars Technica AI: https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/</description>
+    </item>
+    <item>
+      <title>Paper proposes a sensor-agnostic tactile representation for dexterous manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/10/1630-1/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/10/1630-1/</guid>
+      <description>Researchers introduce a method for embodied models to learn tactile understanding across different sensor types, aiming to free tactile perception from sensor-specific physics for contact-rich manipulation tasks.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.12806</description>
+    </item>
+    <item>
+      <title>Import AI roundup covers space economies, AI for science, and robot hands</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/09/2130-1/</link>
+      <pubDate>Mon, 09 Nov 2026 13:31:34 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/09/2130-1/</guid>
+      <description>Issue 480 of the Import AI newsletter covers self-sustaining space economies, progress on AI for scientific research, and Meta's work on highly capable robotic hands.
+Import AI: https://importai.substack.com/p/import-ai-480-self-sustaining-space</description>
+    </item>
+    <item>
+      <title>Paper proposes A2-MEAS framework for agentic embodied robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/10/1130-15/</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/10/1130-15/</guid>
+      <description>A new paper introduces A2-MEAS, a multi-agent embodied framework using code-based correction signals to help robots recover from failures and act with sustained autonomy.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.09124</description>
+    </item>
+    <item>
+      <title>Wired explains why world models are becoming unavoidable in AI</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/08/1630-1/</link>
+      <pubDate>Sun, 08 Nov 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/08/1630-1/</guid>
+      <description>Wired explains how world models, AI systems that simulate 3D physics, are moving from text-based AI toward teaching robots and autonomous cars to navigate the real world.
+Wired AI: https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/</description>
+    </item>
+    <item>
+      <title>AllenAI releases ToyBlocks, a controlled environment for robot learning</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/06/2130-16/</link>
+      <pubDate>Fri, 06 Nov 2026 14:00:48 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/06/2130-16/</guid>
+      <description>Allen Institute for AI published ToyBlocks, a controlled simulated world for training and evaluating robot learning algorithms.
+Hugging Face Blog: https://huggingface.co/blog/allenai/toyblocks</description>
+    </item>
+    <item>
+      <title>Physicl raises $10M to close the sim-to-real gap for robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/06/2130-8/</link>
+      <pubDate>Fri, 06 Nov 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/06/2130-8/</guid>
+      <description>Robotics startup Physicl raised $10 million for a pipeline, originally built to market goods online, that aims to make digital simulations realistic enough for training robots.
+TechCrunch AI: https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/</description>
+    </item>
+    <item>
+      <title>Humanoid robot cleaning service debuts in San Francisco</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/06/1630-7/</link>
+      <pubDate>Fri, 06 Nov 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/06/1630-7/</guid>
+      <description>MIT Technology Review tried a new San Francisco humanoid-robot home cleaning service, calling the experience a glimpse of the future.
+MIT Technology Review AI: https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/</description>
+    </item>
+    <item>
+      <title>VFlash speeds up visual planning with Flash Primitive Decoding</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/06/1630-4/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/06/1630-4/</guid>
+      <description>VFlash introduces Flash Primitive Decoding to make visual planning for robotics and autonomous driving faster without generating coordinates one token at a time.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.08449</description>
+    </item>
+    <item>
+      <title>SLA scales spatial-language-action models via continual pre-training</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/06/1630-8/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/06/1630-8/</guid>
+      <description>SLA is a Spatial-Language-Action model that adds transferable 3D spatial understanding to robot manipulation through continual pre-training on broader robot experience.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.08373</description>
+    </item>
+    <item>
+      <title>Agility Robotics becomes first pure-play humanoid robot company on Nasdaq</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/05/2130-20/</link>
+      <pubDate>Thu, 05 Nov 2026 12:00:41 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/05/2130-20/</guid>
+      <description>Agility Robotics debuted on the Nasdaq as the first publicly traded pure-play humanoid robotics company, with its listing inviting scrutiny of the broader humanoid robot market.
+TechCrunch AI: https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/
+Ars Technica AI: https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/</description>
+    </item>
+    <item>
+      <title>NEO-VLA lets robot action policies read evolving visual computation directly</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/05/1630-2/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/05/1630-2/</guid>
+      <description>NEO-VLA is a vision-language-action model that lets action policies access evolving visual computation directly, rather than relying on a frozen set of features from a separate visual encoder, aiming to preserve signals like geometry and subtle state changes manipulation needs.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.06918</description>
+    </item>
+    <item>
+      <title>LLM agent acts as teleoperator to generate robot training data cheaply</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/05/1630-6/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/05/1630-6/</guid>
+      <description>PyRUA-DataFarm has a coding agent take over the robot teleoperator's job: given a data request and one calibration episode, it rebuilds the task in simulation by writing the scene, an expert controller, and a success judge, cutting the cost of collecting robot demonstrations.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.05320</description>
+    </item>
+    <item>
+      <title>DreamX repurposes video diffusion models to learn universal robot actions</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/04/1630-3/</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/04/1630-3/</guid>
+      <description>A new paper introduces DreamX, which repurposes a pretrained video diffusion model to learn action representations from video that transfer across different robot embodiments and appearances. It aims to fix existing latent action models that entangle actions with irrelevant visual details.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.05377</description>
+    </item>
+    <item>
+      <title>RoboColosseum benchmarks 5 robot policies and 3 AI agents across real robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/04/1630-9/</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/04/1630-9/</guid>
+      <description>RoboColosseum is a new distributed evaluation framework that tests general-purpose robot policies across a network of real, locally operated robots using standardized protocols. Its initial study evaluates five vision-language-action policies and three frontier AI agents across four robot embodiments.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.02497</description>
+    </item>
+    <item>
+      <title>Open harness uni-robot-agent tops GPT-6's Astra-RoboProbe on RoboDojo benchmark</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/03/1630-12/</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/03/1630-12/</guid>
+      <description>A new paper introduces uni-robot-agent, an open-weight harness for robot-use agents that lets researchers train models without relying on proprietary systems.
+Hugging Face Daily Papers: https://huggingface.co/papers/2611.01560</description>
+    </item>
+    <item>
+      <title>Apple's $1,000 home robot reportedly coming in 2027</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/03/1130-30/</link>
+      <pubDate>Mon, 02 Nov 2026 18:32:21 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/03/1130-30/</guid>
+      <description>Apple is reportedly developing a roaming home robot, backed by CEO John Ternus, that could cost around $1,000 and handle tasks like FaceTime calls and switching on lights, with a 2027 target.
+Ars Technica AI: https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/</description>
+    </item>
+    <item>
+      <title>REA framework pairs slow foundation-model reasoning with fast robot control policies</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/02/2130-11/</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/02/2130-11/</guid>
+      <description>A new paper introduces REA, a runtime that lets a foundation-model 'brain' plan asynchronously while fast policies like VLAs act as a reactive 'cerebellum' for robots.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.42053</description>
+    </item>
+    <item>
+      <title>HiFOR adds hierarchical foresight to vision-language-action robot models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/02/1130-11/</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/02/1130-11/</guid>
+      <description>HiFOR is a new vision-language-action model that predicts short-term dynamics and long-term task goals together, aiming to ground a robot's future predictions more tightly in its action policy.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.40373</description>
+    </item>
+    <item>
+      <title>CaPtain pipeline post-trains code-as-policy robot agents with RL</title>
+      <link>https://cfungwei.github.io/ai-news/2026/11/02/1130-12/</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/11/02/1130-12/</guid>
+      <description>CaPtain is a training pipeline that applies the standard supervised-fine-tuning-then-RL recipe used for coding and tool-use agents to code-as-policy robot manipulation, where a policy writes and runs code against robot APIs.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.40799</description>
+    </item>
+    <item>
+      <title>Trump declares robot imports a national security threat, orders trade talks</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/30/1130-20/</link>
+      <pubDate>Thu, 29 Oct 2026 19:07:53 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/30/1130-20/</guid>
+      <description>President Trump declared foreign-made factory robot imports a national security threat and ordered trade talks, with tariffs threatened if talks fail.
+Ars Technica AI: https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/</description>
+    </item>
+    <item>
+      <title>Paper tests whether motion trajectories predict embodied policy success</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/29/1630-1/</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/29/1630-1/</guid>
+      <description>A new paper asks whether motion trajectories converge like vision and language representations as robot models improve, offering a cheap offline proxy for embodied policy performance instead of costly closed-loop rollouts.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.31670</description>
+    </item>
+    <item>
+      <title>CausGround grounds causal interactions for adaptive embodied planning</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/29/1630-3/</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/29/1630-3/</guid>
+      <description>CausGround is a method for embodied planning that grounds multimodal models' understanding of when actions are executable and how they change the world, aiming to adapt without costly environment-specific training.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.29702</description>
+    </item>
+    <item>
+      <title>MIT Technology Review examines balancing industrial AI autonomy with human control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/28/2130-11/</link>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/28/2130-11/</guid>
+      <description>MIT Technology Review published a piece on how industrial systems are pairing AI autonomy with continued human oversight.
+MIT Technology Review AI: https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control/</description>
+    </item>
+    <item>
+      <title>Rollback lets world models rewind robot policies to counterfactual pasts</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/28/1130-3/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/28/1130-3/</guid>
+      <description>Rollback is a policy-improvement method that lets action-conditioned world models rewind to earlier decision points and explore counterfactual futures, instead of only simulating forward, to improve robot policies without costly real-world interaction.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.36068</description>
+    </item>
+    <item>
+      <title>ThinkWorld grounds robot action reasoning in world-dynamics imagination</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/28/1130-4/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/28/1130-4/</guid>
+      <description>ThinkWorld is a vision-language-action framework that trains robots to reason about physical dynamics using imagined world states, aiming to learn from broader human video data without losing explicit grounding in robot actions.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.37666</description>
+    </item>
+    <item>
+      <title>PDRVLA adds physical-dynamics awareness to robot actions without video generation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/28/1130-6/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/28/1130-6/</guid>
+      <description>PDRVLA is a vision-language-action model that extracts lightweight physical-token representations of scene dynamics to guide robot action generation, avoiding the latency of generating full predicted video at each control step.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.37381</description>
+    </item>
+    <item>
+      <title>Boston Dynamics employees protest ICE's purchase of robot dogs</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/27/1130-21/</link>
+      <pubDate>Mon, 26 Oct 2026 18:50:41 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/27/1130-21/</guid>
+      <description>More than 300 Boston Dynamics employees are protesting a plan for ICE to buy the company's robot dogs, warning of the risks, while the company says it stands by the deal.
+Ars Technica AI: https://arstechnica.com/ai/2026/10/boston-dynamics-employees-want-to-block-sale-of-robot-dogs-to-ice/</description>
+    </item>
+    <item>
+      <title>Tesla pivots from EV sales to autonomy and AI software for profit</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/26/2130-8/</link>
+      <pubDate>Mon, 26 Oct 2026 14:30:27 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/26/2130-8/</guid>
+      <description>Ars Technica reports Tesla is shifting strategy toward autonomy subscriptions and AI software, betting they can deliver profit margins that EV sales alone cannot.
+Ars Technica AI: https://arstechnica.com/cars/2026/10/tesla-wants-ai-and-software-to-be-its-next-profit-engine/</description>
+    </item>
+    <item>
+      <title>Toyota commits $6.4 billion a year to humanoid robots, automation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/26/1630-5/</link>
+      <pubDate>Mon, 26 Oct 2026 09:18:15 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/26/1630-5/</guid>
+      <description>Toyota is spending $6.4 billion a year on humanoid robots and factory automation as part of a push to become a global robotics company.
+The Decoder: https://the-decoder.com/toyota-is-betting-6-4-billion-a-year-on-humanoid-robots-and-factory-automation/</description>
+    </item>
+    <item>
+      <title>RynnUnify, a 16B unified embodied model, adds agentic planning via RL</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/26/1130-13/</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/26/1130-13/</guid>
+      <description>A new paper introduces RynnUnify, a 16-billion-parameter embodied model that combines spatial reasoning, physical prediction, and grounding with interleaved video-language planning, then extends it with reinforcement learning for agentic long-horizon task execution.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.32965</description>
+    </item>
+    <item>
+      <title>Nvidia open-sources Flora, a robot video labeling data engine</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/25/1630-7/</link>
+      <pubDate>Sun, 25 Oct 2026 10:08:49 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/25/1630-7/</guid>
+      <description>Nvidia released Flora, an open data engine that labels robot video far cheaper than GPT-6 Astra while scoring slightly higher on quality. It's built on three fine-tuned Qwen3.5 models.
+The Decoder: https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/</description>
+    </item>
+    <item>
+      <title>Nvidia CEO shows off Microduck robot toys, with 20,000 already sold</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/24/1130-12/</link>
+      <pubDate>Fri, 23 Oct 2026 21:59:19 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/24/1130-12/</guid>
+      <description>Nvidia's CEO demonstrated Microduck robots that stomp, make R2-D2-like noises, and respond to voice commands, pitched as a hot toy for Christmas. TechCrunch reports 20,000 units have already sold.
+TechCrunch AI: https://techcrunch.com/2026/10/23/hottest-toy-for-christmas-nvidia-ceo-plays-with-adorable-microduck-robots-20000-sell/</description>
+    </item>
+    <item>
+      <title>Intel wins waiver from US ban on foreign-made robots to protect chip fabs</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/24/1130-8/</link>
+      <pubDate>Fri, 23 Oct 2026 17:18:31 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/24/1130-8/</guid>
+      <description>Intel secured a waiver from a US ban on foreign-made robots after warning the rule's unclear scope could disrupt its chip fabrication plants. The company says foreign-made robotic vehicles are essential to US chip production.
+Ars Technica AI: https://arstechnica.com/ai/2026/10/intel-gets-waiver-after-worries-fuzzy-us-ban-on-foreign-made-robots-may-hit-fabs/</description>
+    </item>
+    <item>
+      <title>Uber rival inDrive plans 2027 robotaxi tests in Kazakhstan with Pony.ai and Nvidia</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/23/1130-36/</link>
+      <pubDate>Fri, 23 Oct 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/23/1130-36/</guid>
+      <description>Ride-hailing firm inDrive plans to begin testing Pony.ai's robotaxis in Kazakhstan's capital in the first half of 2027, working with Nvidia, as it eyes robotaxi expansion into Central Asia.
+TechCrunch AI: https://techcrunch.com/2026/10/22/uber-rival-indrive-eyes-2027-robotaxi-tests-in-central-asia-with-pony-ai-and-nvidia/</description>
+    </item>
+    <item>
+      <title>Paper charts a path to recursive self-improvement in physical AI</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/23/1630-3/</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/23/1630-3/</guid>
+      <description>A paper positions recursive self-improvement, systems that improve both their behavior and how they improve, within robot learning, where real-world trials are costly and risky.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.29677</description>
+    </item>
+    <item>
+      <title>Meet Mori, a cute robot mushroom that doesn't say or do much</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/22/2130-19/</link>
+      <pubDate>Thu, 22 Oct 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/22/2130-19/</guid>
+      <description>Wired profiles Mori, a home robot styled as cute decor, illustrating a strategy of disguising cameras and robotics as familiar objects to ease people into living with them.
+Wired AI: https://www.wired.com/story/meet-mori-a-cute-robot-mushroom-that-doesnt-really-say-or-do-anything/</description>
+    </item>
+    <item>
+      <title>Eiliko maker to hire outside security firm after Verge exposes robot hack</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/22/1630-12/</link>
+      <pubDate>Thu, 22 Oct 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/22/1630-12/</guid>
+      <description>After The Verge reported hackers could read full conversation transcripts from Eiliko's AI companion robot, its maker says it is hiring an independent security firm to review the device.
+The Verge AI: https://www.theverge.com/news/1015824/eiliko-energize-lab-statement-on-robot-hack-breach</description>
+    </item>
+    <item>
+      <title>DONIC is a new generalist tracker for bimanual dexterous robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/22/1130-6/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/22/1130-6/</guid>
+      <description>A new paper presents DONIC, described as the first generalist bimanual dexterous tracker, jointly trained to handle the contact-rich, two-handed manipulation behaviors common in real life but underaddressed by prior single-hand models.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.29997</description>
+    </item>
+    <item>
+      <title>NVIDIA opens SimReady Central, a library of simulation-ready 3D assets</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/21/1630-7/</link>
+      <pubDate>Wed, 21 Oct 2026 10:59:42 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/21/1630-7/</guid>
+      <description>NVIDIA announced SimReady Central, an open library of simulation-ready 3D assets for robotics and AI-factory simulation workflows, via a post on Hugging Face's blog.
+Hugging Face Blog: https://huggingface.co/blog/nvidia/simready-central-assets-robotics-ai-factories</description>
+    </item>
+    <item>
+      <title>Ropedia W0 world model spans human and robot embodiments</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/21/1630-3/</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/21/1630-3/</guid>
+      <description>Researchers introduce Ropedia W0, said to be the first egocentric world model covering loco-manipulation across both humans and robots, trained on a new mixed human-robot dataset.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.26855</description>
+    </item>
+    <item>
+      <title>VLA-Rolling reuses discarded action predictions to cut denoising steps</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/21/1130-20/</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/21/1130-20/</guid>
+      <description>VLA-Rolling shows that the unexecuted 'action tail' flow-matching robot policies normally discard still carries useful denoising progress, letting replanning match or beat a native 10-step baseline.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.25043</description>
+    </item>
+    <item>
+      <title>Drone evacuates a wounded Ukrainian soldier in a real rescue</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/21/1130-38/</link>
+      <pubDate>Tue, 20 Oct 2026 18:22:54 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/21/1130-38/</guid>
+      <description>A drone-based evacuation of a wounded soldier in Ukraine put a long-discussed battlefield rescue concept into actual practice, Ars Technica reports.
+Ars Technica AI: https://arstechnica.com/gadgets/2026/10/ukraines-drone-rescue-of-wounded-soldier-puts-much-touted-idea-into-practice/</description>
+    </item>
+    <item>
+      <title>Robotic-arm startup Eka valued at $1.45 billion on physical AI model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/20/2130-16/</link>
+      <pubDate>Tue, 20 Oct 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/20/2130-16/</guid>
+      <description>Eka Robotics has reached a $1.45 billion valuation, driven by a physical AI model that reportedly makes its robotic arm smooth and human-like at picking up a wide range of objects.
+TechCrunch AI: https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/</description>
+    </item>
+    <item>
+      <title>Collective Experience Learning lets robot fleets share deployment data</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/20/1130-27/</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/20/1130-27/</guid>
+      <description>Researchers introduce Collective Experience Learning (CEL), letting deployed robots share their execution experience to improve a shared policy without needing teleoperators to monitor every robot.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.25736</description>
+    </item>
+    <item>
+      <title>ScaleNav trains robot navigation from internet egocentric video</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/20/1130-28/</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/20/1130-28/</guid>
+      <description>The ScaleNav paper tackles language-conditioned local navigation, where a robot must reach a text-described target visible at the start, by training on internet egocentric videos instead of costly real-robot or sim data.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.25690</description>
+    </item>
+    <item>
+      <title>Study probes whether GPT-6-Astra has achieved embodied intelligence</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/19/1130-2/</link>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/19/1130-2/</guid>
+      <description>A new report evaluates GPT-6-Astra's robotic manipulation and navigation skills across 12 benchmarks, questioning whether one general model can replace task-specific robotics models.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.22471</description>
+    </item>
+    <item>
+      <title>HexaShell turns a coding agent into a two-armed robot controller</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/19/1130-4/</link>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/19/1130-4/</guid>
+      <description>HexaShell is a thin harness that lets a VLM-based coding agent control a two-armed robot through a single command line, using three calibrated RGB cameras.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.23479</description>
+    </item>
+    <item>
+      <title>Woman arrested in Philadelphia for blocking a delivery robot</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/19/1130-15/</link>
+      <pubDate>Sun, 18 Oct 2026 18:28:10 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/19/1130-15/</guid>
+      <description>Carolyn Marvin was arrested and charged with disorderly conduct in Philadelphia after repeatedly standing in front of an Uber delivery robot to protest it taking delivery jobs.
+The Verge AI: https://www.theverge.com/ai-artificial-intelligence/1013541/a-woman-was-arrested-in-philly-for-blocking-a-delivery-robot</description>
+    </item>
+    <item>
+      <title>Ex-Nvidia robotics marketer says the field hasn't had its ChatGPT moment</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/16/2130-14/</link>
+      <pubDate>Fri, 16 Oct 2026 16:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/16/2130-14/</guid>
+      <description>Amulya Vishwanath, who led product marketing for Nvidia's robotics platforms for seven years and now invests in the field, says robotics is still in its 'Lego era.'
+TechCrunch AI: https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/
+TechCrunch AI: https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/</description>
+    </item>
+    <item>
+      <title>Google positions Gemini 4 Argon as a single AI model for robot control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/15/2130-2/</link>
+      <pubDate>Thu, 15 Oct 2026 16:35:47 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/15/2130-2/</guid>
+      <description>Google's Gemini 4 Argon controls robots, generates simulations from photos or sketches, and evaluates training videos, scoring 87% on Google's own ERQA benchmark, though demo prompts still show heavy reliance on human guidance.
+The Decoder: https://the-decoder.com/google-wants-gemini-4-argon-to-be-the-only-ai-model-robots-need/</description>
+    </item>
+    <item>
+      <title>Eiliko companion robot toy sends children's conversations to Chinese servers</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/15/1630-7/</link>
+      <pubDate>Thu, 15 Oct 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/15/1630-7/</guid>
+      <description>The Eiliko toy robot, a cartoonish companion that changes expression to match its owner's mood, phones home to China over Wi-Fi and can store everything said to it there, The Verge reports.
+The Verge AI: https://www.theverge.com/tech/1010727/eiliko-robot-hack-energize-lab</description>
+    </item>
+    <item>
+      <title>GreenWAM paper proposes a single world model for many robot bodies</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/14/2130-7/</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/14/2130-7/</guid>
+      <description>A new paper presents GreenWAM, a world foundation model for robotics meant to serve as both a world model and a policy across different robot bodies, using a shared action space to unify data recorded in different formats.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.18774</description>
+    </item>
+    <item>
+      <title>Industrial Next wants factory robots to switch tasks in minutes</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/14/1130-23/</link>
+      <pubDate>Tue, 13 Oct 2026 23:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/14/1130-23/</guid>
+      <description>Startup Industrial Next is building systems to let factory robots switch between complex, delicate tasks in minutes instead of weeks, targeting manufacturing work that has traditionally required human labor.
+TechCrunch AI: https://techcrunch.com/2026/10/13/industrial-next-wants-factory-robots-to-switch-tasks-in-minutes-not-weeks/</description>
+    </item>
+    <item>
+      <title>Dyna Robotics details Dyna-2, hour-long autonomous physical agents</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/14/1130-24/</link>
+      <pubDate>Tue, 13 Oct 2026 22:25:55 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/14/1130-24/</guid>
+      <description>Latent Space's first robotics podcast features Dyna Robotics' Chief Scientist discussing Dyna-2 and the company's bet on World Action Models for building general-purpose physical agents with hour-long autonomy.
+Latent Space: https://www.latent.space/p/dyna</description>
+    </item>
+    <item>
+      <title>Laplace Intelligence red-teams robots and self-driving cars before deployment</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/14/1130-25/</link>
+      <pubDate>Tue, 13 Oct 2026 17:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/14/1130-25/</guid>
+      <description>University of Michigan spinout Laplace Intelligence uses AI agents and interactive simulation to stress-test robots and self-driving vehicles before they reach the real world, and is competing in TechCrunch Disrupt's Startup Battlefield.
+TechCrunch AI: https://techcrunch.com/2026/10/13/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/</description>
+    </item>
+    <item>
+      <title>Google releases Gemini 4 Argon for Robotics</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/14/1130-26/</link>
+      <pubDate>Tue, 13 Oct 2026 16:55:47 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/14/1130-26/</guid>
+      <description>Google introduced a robotics-focused variant or application of Gemini 4 Argon, announced via its developer blog the same day the model went generally available, drawing strong Hacker News engagement.
+Hacker News: https://developers.googleblog.com/gemini-4-argon-for-robotics/</description>
+    </item>
+    <item>
+      <title>Google launches Gemini 4 Argon, its new frontier reasoning model</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/13/2130-7/</link>
+      <pubDate>Tue, 13 Oct 2026 16:03:16 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/13/2130-7/</guid>
+      <description>Google released Gemini 4 Argon, claiming frontier-level reasoning and reduced hedging and repetition, with a paid rollout in the Gemini app and Antigravity and discounted API rates through November.
+Google DeepMind: https://deepmind.google/blog/gemini-4-argon-for-robotics/
+Google DeepMind: https://deepmind.google/blog/introducing-gemini-4-argon/
+Google AI Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
+The Verge AI: https://www.theverge.com/ai-artificial-intelligence/1009862/google-releases-gemini-4-argon
+Ars Technica AI: https://arstechnica.com/ai/2026/10/gemini-4-argon-begins-rolling-out-in-gemini-app-and-antigravity-but-only-if-you-pay/
+Hacker News: https://deepmind.google/models/gemini/</description>
+    </item>
+    <item>
+      <title>GroundingPI model aims to improve visual grounding for robot vision</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/13/1130-2/</link>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/13/1130-2/</guid>
+      <description>Researchers introduce GroundingPI, a 4B-parameter grounding foundation model that outputs points and boxes as quantized coordinates to improve precise, fast object grounding for robotics.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.39601</description>
+    </item>
+    <item>
+      <title>Amazon's robot workforce tops 1 million, raising questions for staff</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/12/2130-10/</link>
+      <pubDate>Mon, 12 Oct 2026 12:43:10 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/12/2130-10/</guid>
+      <description>Amazon now employs more than 1 million robots, as the company continues to bet heavily on automation to scale operations as the second-largest corporate employer.
+Ars Technica AI: https://arstechnica.com/ai/2026/10/inside-amazons-robotic-arms-race-and-what-it-means-for-the-future-of-human-work/</description>
+    </item>
+    <item>
+      <title>Reflex gives humanoid robots visually grounded, reflexive whole-body control</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/12/1630-9/</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/12/1630-9/</guid>
+      <description>A new paper, Reflex, tackles visually grounded reactive control for humanoid robots, aiming to let them anticipate and respond to moving objects within about a second.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.12772</description>
+    </item>
+    <item>
+      <title>EmbodiedCLBench benchmarks continual learning for embodied, self-evolving agents</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/12/1130-5/</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/12/1130-5/</guid>
+      <description>A new benchmark, EmbodiedCLBench, tests how well embodied agents can accumulate experience and transfer it to new tasks in simulation, extending continual-learning research beyond non-embodied settings.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.13021</description>
+    </item>
+    <item>
+      <title>Standard Bots details its AI stack for industrial robot reliability</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/11/0630-4/</link>
+      <pubDate>Sat, 10 Oct 2026 14:04:11 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/11/0630-4/</guid>
+      <description>Latent Space profiled Standard Bots' approach to industrial robotics, where pretrained models learn factory tasks from demonstrations and improve through corrections made during real deployments.
+Latent Space: https://www.latent.space/p/standard-bots</description>
+    </item>
+    <item>
+      <title>Danu Robotics works on a better way to sort recycling</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/10/0630-30/</link>
+      <pubDate>Fri, 09 Oct 2026 16:45:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/10/0630-30/</guid>
+      <description>Danu Robotics founder Amy Ma has spent six years developing a more effective robot for sorting recyclable waste, according to a TechCrunch profile.
+TechCrunch AI: https://techcrunch.com/2026/10/09/danu-robotics-fight-to-build-a-better-recycling-robot/</description>
+    </item>
+    <item>
+      <title>California moves to shut down robot vs. human cage matches</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-30/</link>
+      <pubDate>Thu, 08 Oct 2026 20:06:56 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-30/</guid>
+      <description>The California State Athletic Commission sent a cease-and-desist letter to startup Rek, which staged a fight between a human and a humanoid robot last month.
+The Verge AI: https://www.theverge.com/tech/1008401/california-shut-down-rek-fighting-robot-company-human</description>
+    </item>
+    <item>
+      <title>Nvidia bets on physical AI safety for robotaxis and humanoid robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-35/</link>
+      <pubDate>Thu, 08 Oct 2026 11:15:33 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-35/</guid>
+      <description>Ars Technica reports Nvidia is pushing a full-stack safety solution for physical AI, already being adopted by robotics companies building robotaxis and humanoid robots.
+Ars Technica AI: https://arstechnica.com/ai/2026/10/nvidias-big-bet-on-physical-ai-aims-for-safer-robotaxis-humanoid-robots/</description>
+    </item>
+    <item>
+      <title>MIT Technology Review: AI breakthroughs in robotics won't change your life soon</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-38/</link>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-38/</guid>
+      <description>A joint MIT Technology Review/Aventine piece argues that despite viral humanoid robot videos, AI-driven robotics breakthroughs aren't close to meaningfully changing everyday life yet.
+MIT Technology Review AI: https://www.technologyreview.com/2026/10/08/1145923/ai-breakthroughs-in-robotics-wont-change-your-life-any-time-soon/</description>
+    </item>
+    <item>
+      <title>MIT Technology Review on building a safer path to autonomous industrial AI</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-39/</link>
+      <pubDate>Thu, 08 Oct 2026 08:17:32 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-39/</guid>
+      <description>A piece on industrial AI argues the field is entering a new phase where foundation models, physical AI, and agentic AI can automate more complex tasks, raising new safety questions since industrial AI interacts directly with physical systems.
+MIT Technology Review AI: https://www.technologyreview.com/2026/10/08/1144020/building-a-safer-path-to-autonomous-industrial-ai/</description>
+    </item>
+    <item>
+      <title>Long-WAM paper scales context length for real-time robot world-action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-21/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-21/</guid>
+      <description>Researchers present Long-WAM, a framework for giving world-action models in robot control much longer visual history while still meeting real-time constraints.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.10528</description>
+    </item>
+    <item>
+      <title>UniWAM unifies world modeling and action prediction for robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/09/0630-25/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/09/0630-25/</guid>
+      <description>A new architecture, UniWAM, combines a physical reasoner, a world generator, and an action predictor to address weaknesses in both vision-language-action and world-action models.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.02054</description>
+    </item>
+    <item>
+      <title>Engineers put GPT, Claude, and Grok in control of a real car</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/08/0630-13/</link>
+      <pubDate>Wed, 07 Oct 2026 18:45:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/08/0630-13/</guid>
+      <description>Three engineers wired GPT, Claude, and Grok up to drive a real Toyota Corolla to an In-N-Out, with only one of the three AI models successfully completing the drive.
+Wired AI: https://www.wired.com/story/ai-is-driving-cars-now-oh-boy/</description>
+    </item>
+    <item>
+      <title>Self-compensating method helps robot AI policies handle execution errors</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/08/0630-30/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/08/0630-30/</guid>
+      <description>Researchers propose a deployment-time adaptation method that lets vision-language-action robot policies pre-compensate for execution errors caused by mechanical wear or changing payloads.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.37334</description>
+    </item>
+    <item>
+      <title>Paper uses egocentric human video to teach robots general actions</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/08/0630-31/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/08/0630-31/</guid>
+      <description>A paper proposes learning general-purpose robot policies from abundant egocentric human videos instead of expensive robot demonstration data, using spectral latent guidance to handle the human-to-robot gap.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.03607</description>
+    </item>
+    <item>
+      <title>Safeworld builds digital humans to convince people GenAI robots are safe</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/06/0630-37/</link>
+      <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/06/0630-37/</guid>
+      <description>Startup Safeworld is building digital humans aimed at reassuring the public that generative-AI-powered robots won't cause them harm.
+TechCrunch AI: https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/</description>
+    </item>
+    <item>
+      <title>MotorMind scaffolds general vision-language models for zero-shot robot manipulation</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/06/0630-17/</link>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/06/0630-17/</guid>
+      <description>A new paper, MotorMind, proposes scaffolding general-purpose vision-language models for zero-shot robot manipulation instead of relying on specialized vision-language-action models.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.38078</description>
+    </item>
+    <item>
+      <title>ProWAM proposes progressive visual planning for long-horizon world action models</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/06/0630-18/</link>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/06/0630-18/</guid>
+      <description>A new world action model, ProWAM, predicts a sequence of future goals progressively rather than full video rollouts, aiming to fix long-horizon planning weaknesses in robotic control.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.02508</description>
+    </item>
+    <item>
+      <title>NAVA-WAM learns robot action priors natively from unlabeled video</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/06/0630-20/</link>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/06/0630-20/</guid>
+      <description>A new method, NAVA-WAM, learns action priors for world action models directly from observation-only videos, aiming to reduce reliance on action-annotated robot trajectories.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.03391</description>
+    </item>
+    <item>
+      <title>InterEvolve lets humanoid robots learn new tasks without retraining</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/03/0630-30/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/03/0630-30/</guid>
+      <description>A new method, InterEvolve, evolves reward programs at test time so a humanoid robot controller can tackle loco-manipulation tasks it was never trained for, by repurposing existing skills.
+Hugging Face Daily Papers: https://huggingface.co/papers/2610.02196</description>
+    </item>
+    <item>
+      <title>Destro AI says its edge is getting robots and humans on the same page</title>
+      <link>https://cfungwei.github.io/ai-news/2026/10/01/0630-40/</link>
+      <pubDate>Wed, 30 Sep 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/10/01/0630-40/</guid>
+      <description>Robotics-adjacent startup Destro AI says its advantage over robotics companies comes from focusing on human-robot coordination rather than building robots itself.
+TechCrunch AI: https://techcrunch.com/2026/09/30/destro-ais-secret-sauce-is-getting-robots-and-humans-on-the-same-page/</description>
+    </item>
+    <item>
+      <title>AMD acquires Fei-Fei Li's World Labs for $8.2 billion</title>
+      <link>https://cfungwei.github.io/ai-news/2026/09/30/0630-29/</link>
+      <pubDate>Tue, 29 Sep 2026 21:14:49 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/09/30/0630-29/</guid>
+      <description>AMD is acquiring World Labs, Fei-Fei Li's spatial-intelligence startup, for $8.2 billion, a deal expected to close by year's end that sharpens AMD's AI competition with Nvidia.
+Ars Technica AI: https://arstechnica.com/ai/2026/09/amd-acquires-world-labs-ai-pioneer-fei-fei-lis-world-models-startup/
+The Decoder: https://the-decoder.com/amd-buys-ai-world-model-startup-world-labs-for-8-2-billion/
+Latent Space: https://www.latent.space/p/ainews-amd-buys-world-labs-for-82b</description>
+    </item>
+    <item>
+      <title>Paper distills strong agents' robot-manipulation fixes into reusable guidance</title>
+      <link>https://cfungwei.github.io/ai-news/2026/09/30/0630-23/</link>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/09/30/0630-23/</guid>
+      <description>A paper proposes Recursive Harness Distillation, where a strong agent's interventions for fixing failing robot-manipulation policies are distilled into reusable guidance that other agents can apply.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.33378</description>
+    </item>
+    <item>
+      <title>InternW0-Δ unifies dynamics and action prediction for robots</title>
+      <link>https://cfungwei.github.io/ai-news/2026/09/29/0630-23/</link>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/09/29/0630-23/</guid>
+      <description>InternW0-Δ is a World Action Model trained on over 20,000 hours of open data that combines visual dynamics prediction with action generation for generalist robots.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.31394</description>
+    </item>
+    <item>
+      <title>Tactile-JEPA learns self-supervised representations for tactile sensors</title>
+      <link>https://cfungwei.github.io/ai-news/2026/09/29/0630-24/</link>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://cfungwei.github.io/ai-news/2026/09/29/0630-24/</guid>
+      <description>Tactile-JEPA is a topology-aware self-supervised learning method aimed at distributed electronic-skin tactile sensors, an area largely unaddressed by prior vision-focused tactile encoders.
+Hugging Face Daily Papers: https://huggingface.co/papers/2609.24385</description>
+    </item>
+  </channel>
+</rss>

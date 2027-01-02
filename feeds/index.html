@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>AI Digest feeds</title>
+<meta name="description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<meta property="og:title" content="AI Digest feeds">
+<meta property="og:description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Digest feeds">
+<meta name="twitter:description" content="AI news digest published four Editions a day: Stories merged from many Sources, grouped by Tag.">
+<link rel="alternate" type="application/rss+xml" title="AI Digest — models" href="../feeds/models.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — research" href="../feeds/research.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — agents" href="../feeds/agents.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — tools" href="../feeds/tools.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — open-source" href="../feeds/open-source.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — products" href="../feeds/products.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — industry" href="../feeds/industry.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — policy" href="../feeds/policy.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — hardware" href="../feeds/hardware.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — robotics" href="../feeds/robotics.xml"><link rel="alternate" type="application/rss+xml" title="AI Digest — other" href="../feeds/other.xml"><style>
+:root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
+        --tag-bg:#f0ebe2; --card:#ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#161513; --fg:#ebe7df; --muted:#9d978c; --line:#2e2b27; --accent:#f0a35e;
+          --tag-bg:#26231f; --card:#1d1b18; }
+  .tag-models { border-color:hsl(20 70% 60%); color:hsl(20 70% 60%); }
+  .tag-research { border-color:hsl(262 55% 60%); color:hsl(262 55% 60%); }
+  .tag-agents { border-color:hsl(150 55% 60%); color:hsl(150 55% 60%); }
+  .tag-tools { border-color:hsl(205 65% 60%); color:hsl(205 65% 60%); }
+  .tag-open-source { border-color:hsl(35 75% 60%); color:hsl(35 75% 60%); }
+  .tag-products { border-color:hsl(330 55% 60%); color:hsl(330 55% 60%); }
+  .tag-industry { border-color:hsl(185 55% 60%); color:hsl(185 55% 60%); }
+  .tag-policy { border-color:hsl(0 60% 60%); color:hsl(0 60% 60%); }
+  .tag-hardware { border-color:hsl(45 75% 60%); color:hsl(45 75% 60%); }
+  .tag-robotics { border-color:hsl(105 50% 60%); color:hsl(105 50% 60%); }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg);
+       font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+a { color:var(--accent); }
+header p, .meta, footer, nav { color:var(--muted); font-size:14px; }
+h1 { font-size:28px; line-height:1.25; margin:0 0 6px; }
+h2 { font-size:20px; border-bottom:2px solid var(--fg); padding-bottom:4px; margin:44px 0 8px; }
+h3 { font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);
+     margin:22px 0 4px; }
+ul.stories { list-style:none; padding:0; margin:0; }
+ul.stories li { padding:8px 0; border-bottom:1px solid var(--line); }
+ul.stories a { color:var(--fg); text-decoration:none; font-weight:600; }
+ul.stories a:hover { color:var(--accent); }
+ul.stories .meta { margin-left:6px; font-weight:400; }
+.tag { display:inline-block; background:var(--tag-bg); border-radius:4px; padding:0 6px;
+       font-size:12px; margin-right:4px; }
+.tag-models { border:1px solid hsl(20 70% 38%); color:hsl(20 70% 38%); }
+.tag-research { border:1px solid hsl(262 55% 42%); color:hsl(262 55% 42%); }
+.tag-agents { border:1px solid hsl(150 55% 32%); color:hsl(150 55% 32%); }
+.tag-tools { border:1px solid hsl(205 65% 36%); color:hsl(205 65% 36%); }
+.tag-open-source { border:1px solid hsl(35 75% 34%); color:hsl(35 75% 34%); }
+.tag-products { border:1px solid hsl(330 55% 42%); color:hsl(330 55% 42%); }
+.tag-industry { border:1px solid hsl(185 55% 32%); color:hsl(185 55% 32%); }
+.tag-policy { border:1px solid hsl(0 60% 42%); color:hsl(0 60% 42%); }
+.tag-hardware { border:1px solid hsl(45 75% 32%); color:hsl(45 75% 32%); }
+.tag-robotics { border:1px solid hsl(105 50% 32%); color:hsl(105 50% 32%); }
+.tag-other { border:1px solid var(--line); color:var(--muted); }
+.summary { font-size:18px; }
+.sources { padding-left:20px; font-size:14px; }
+.warning { background:var(--card); border:1px solid var(--line); border-radius:6px;
+           padding:10px 14px; font-size:14px; }
+.votes { display:flex; gap:8px; margin:16px 0 20px; }
+.votes button { font:inherit; font-size:16px; padding:6px 14px; border-radius:999px;
+                border:1px solid var(--line); background:var(--card); color:var(--fg);
+                cursor:pointer; min-width:72px; }
+.votes button[aria-pressed="true"] { border-color:var(--accent); outline:1px solid var(--accent); }
+.votes button:disabled { opacity:.5; cursor:default; }
+ol.days { list-style:none; padding:0; }
+ol.days li { padding:10px 0; border-bottom:1px solid var(--line); }
+ol.days li a { display:inline-block; padding:8px 0; }
+.table { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:14px; }
+th, td { text-align:right; padding:8px 6px; border-bottom:1px solid var(--line);
+         white-space:nowrap; }
+th { color:var(--muted); font-weight:600; font-size:12px; }
+th:first-child, td.name { text-align:left; white-space:normal; }
+.flag { color:var(--accent); font-size:12px; }
+</style></head>
+<body><main><p>One RSS feed per Tag — a Story appears under every Tag it carries.</p><ul class="stories"><li><a href="agents.xml">ai-news — agents</a></li><li><a href="hardware.xml">ai-news — hardware</a></li><li><a href="industry.xml">ai-news — industry</a></li><li><a href="models.xml">ai-news — models</a></li><li><a href="open-source.xml">ai-news — open-source</a></li><li><a href="other.xml">ai-news — other</a></li><li><a href="policy.xml">ai-news — policy</a></li><li><a href="products.xml">ai-news — products</a></li><li><a href="research.xml">ai-news — research</a></li><li><a href="robotics.xml">ai-news — robotics</a></li><li><a href="tools.xml">ai-news — tools</a></li></ul>
+<footer><p><a href="../">All Digests</a></p></footer></main></body></html>
