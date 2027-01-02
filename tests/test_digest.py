@@ -224,6 +224,43 @@ class TestPages:
         assert "A &lt;b&gt; summary." in html and "Verge: a1" in html
 
 
+class TestHomepage:
+    def site(self, monkeypatch, tmp_path, editions):
+        """A tmp SITE with saved Editions under data/, for index rendering."""
+        site = tmp_path / "site"
+        data = site / "data"
+        data.mkdir(parents=True)
+        for day, stories in editions.items():
+            saved = saved_edition(day, stories, edition="06:30")
+            (data / f"{day}-0630.json").write_text(json.dumps(saved), encoding="utf-8")
+        monkeypatch.setattr(config, "SITE", site)
+
+    def test_homepage_shows_latest_day_stories_above_archive(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {
+            "2026-10-12": [story("Fresh", ["models"], ["a1"])],
+            "2026-10-11": [story("Old", ["agents"], ["b1"])],
+        })
+        html = pages.index_page(["2026-10-12", "2026-10-11"])
+        assert "Fresh" in html
+        assert html.index("Fresh") < html.index("<h2>Archive</h2>")
+        assert 'href="2026/10/12/"' in html and 'href="2026/10/11/"' in html
+
+    def test_homepage_groups_archive_by_month(self, monkeypatch, tmp_path):
+        self.site(monkeypatch, tmp_path, {
+            "2026-10-12": [story("A", ["models"], ["a1"])],
+            "2026-09-30": [story("B", ["agents"], ["b1"])],
+        })
+        html = pages.index_page(["2026-10-12", "2026-09-30"])
+        assert "October 2026" in html and "September 2026" in html
+        assert html.index("October 2026") < html.index('<a href="2026/10/12/">')
+        assert html.index("September 2026") < html.index('<a href="2026/09/30/">')
+
+    def test_homepage_empty_dates_still_renders(self):
+        html = pages.index_page([])
+        assert "<h1>AI Digest</h1>" in html
+        assert '<h2>Archive</h2>' not in html and 'class="days"' not in html
+
+
 class TestTagMarker:
     def test_agent_tagged_stories_carry_no_fallback_marker(self):
         # The routine agent is the normal tagger; the marker is for real fallbacks.

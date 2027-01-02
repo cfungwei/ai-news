@@ -50,6 +50,7 @@ ul.stories .meta { margin-left:6px; font-weight:400; }
 .votes button:disabled { opacity:.5; cursor:default; }
 ol.days { list-style:none; padding:0; }
 ol.days li { padding:10px 0; border-bottom:1px solid var(--line); }
+ol.days li a { display:inline-block; padding:8px 0; }
 .table { overflow-x:auto; }
 table { border-collapse:collapse; width:100%; font-size:14px; }
 th, td { text-align:right; padding:8px 6px; border-bottom:1px solid var(--line);
@@ -180,11 +181,50 @@ def day_page(date, editions, tag_order):
     return page(f"AI Digest · {date}", body, root="../../../")
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June",
+          "July", "August", "September", "October", "November", "December"]
+
+
+def latest_preview(date, limit=12):
+    """Titles of the newest day's Stories, newest Edition first."""
+    parts, shown = [], 0
+    for saved in day_editions(date):
+        stories = saved["stories"]
+        if not stories:
+            continue
+        rows = []
+        for index, story in enumerate(stories):
+            if shown >= limit:
+                break
+            sid = story_id(saved, index)
+            rows.append(f'<li><a href="{story_path(sid)}">{escape(story["title"])}</a>'
+                        f'<span class="meta">{coverage_note(story)}</span></li>')
+            shown += 1
+        if rows:
+            parts.append(f"<h3>{saved['edition']} Edition · {len(stories)} Stories</h3>"
+                         f'<ul class="stories">{"".join(rows)}</ul>')
+        if shown >= limit:
+            break
+    return "".join(parts)
+
+
+def archive_html(dates):
+    parts = []
+    for ym in dict.fromkeys(d[:7] for d in dates):  # order-preserving, newest first
+        label = f"{MONTHS[int(ym[5:7]) - 1]} {ym[:4]}"
+        items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>'
+                        for d in dates if d.startswith(ym))
+        parts.append(f'<h3>{label}</h3><ol class="days">{items}</ol>')
+    return "".join(parts)
+
+
 def index_page(dates):
-    items = "".join(f'<li><a href="{d.replace("-", "/")}/">{d}</a></li>' for d in dates)
+    preview = latest_preview(dates[0]) if dates else ""
+    latest = f"<h2>Latest Stories</h2>{preview}" if preview else ""
+    archive = f"<h2>Archive</h2>{archive_html(dates)}" if dates else ""
     body = (f"<header><h1>AI Digest</h1><p>What's new in AI, four Editions a day. "
             f'<a href="health/">Source health</a> · <a href="search/">Search</a></p></header>'
-            f'<ol class="days">{items}</ol>')
+            f'{latest}{archive}')
     return page("AI Digest", body, root="./")
 
 
