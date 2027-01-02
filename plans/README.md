@@ -22,7 +22,7 @@ Run in this order; the dependency column is the rule.
 | 007 | [Pin dependencies to tested versions](007-pin-dependencies.md) | P2 | S | LOW | 001 | dx | done |
 | 008 | [Concurrent Source fetching](008-parallel-fetch.md) | P2 | M | MED | 001, 002 | performance | done |
 | 009 | [r/LocalLLaMA: probe, then switch to JSON or disable](009-reddit-source.md) | P2 | M | MED | 002, 008 | reliability | done (branch B: disabled) |
-| 010 | [One RSS feed per Tag](010-tag-feeds.md) | P3 | M | LOW | 004 | direction (D1) | not started |
+| 010 | [One RSS feed per Tag](010-tag-feeds.md) | P3 | M | LOW | 004 | direction (D1) | done |
 | 011 | [Static site search](011-site-search.md) | P3 | M | LOW | 004 | direction (D3) | not started |
 | 012 | [Weekly stats digest in the health message](012-weekly-stats.md) | P3 | S | LOW | — | direction (D2, scheduled half) | not started |
 
