@@ -13,7 +13,7 @@ import re
 from html import escape
 
 from ainews import config
-from ainews.render import coverage_note, group_heading, groups, unavailable_note
+from ainews.render import coverage_note, group_heading, groups, tagger_marker, unavailable_note
 
 STYLE = """
 :root { --bg:#fbfaf7; --fg:#1f1d1a; --muted:#6b665e; --line:#e4e0d8; --accent:#9a4d12;
@@ -126,7 +126,7 @@ VOTE_SCRIPT = """<script>
 
 def story_page(story, sid, saved):
     tags = "".join(f'<span class="tag">{escape(t)}</span>' for t in story["tags"])
-    fallback = "" if story["tagged_by"] == "jev" else " (tagged by fallback)"
+    fallback = tagger_marker(story)
     sources = "".join(
         (f'<li><a href="{escape(i["url"])}">'
          f'{escape(i["source_name"])}: {escape(i["title"])}</a></li>')

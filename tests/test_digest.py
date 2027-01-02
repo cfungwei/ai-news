@@ -222,6 +222,26 @@ class TestPages:
         assert "A &lt;b&gt; summary." in html and "Verge: a1" in html
 
 
+class TestTagMarker:
+    def test_agent_tagged_stories_carry_no_fallback_marker(self):
+        # The routine agent is the normal tagger; the marker is for real fallbacks.
+        assert render.tag_list(story("A", ["models"], ["a1"])) == "`models`"
+
+    def test_jev_tagged_stories_carry_no_marker(self):
+        s = story("A", ["models"], ["a1"]) | {"tagged_by": "jev"}
+        assert render.tag_list(s) == "`models`"
+
+    def test_unknown_tagger_still_marks_fallback(self):
+        s = story("A", ["models"], ["a1"]) | {"tagged_by": "something-else"}
+        assert "tagged by fallback" in render.tag_list(s)
+
+    def test_agent_tagged_story_page_has_no_fallback_word(self):
+        saved = saved_edition("2026-10-11", [story("A", ["models"], ["a1", "a2"])],
+                              edition="11:30")
+        html = pages.story_page(saved["stories"][0], "2026-10-11-1130-1", saved)
+        assert "fallback" not in html
+
+
 class TestHealth:
     SOURCES = [{"id": "verge", "name": "Verge"}, {"id": "hn", "name": "HN"},
                {"id": "techcrunch", "name": "TechCrunch"}]
