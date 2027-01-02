@@ -467,14 +467,21 @@ def cmd_agreement(args):
 
 def cmd_gate(args):
     """Re-curate gold with today's prompt, judge it, and compare with the baseline."""
+    if not BASELINE_FILE.exists():
+        # A gate that cannot run must not block prompt PRs, and curating
+        # without a baseline would spend API credits for nothing.
+        if os.environ.get("CI"):
+            print("::warning::No eval/baseline.json yet — the Gate cannot run. "
+                  "Label the Gold set (eval/LABELING.md), then establish the baseline with "
+                  "`python -m ainews.eval gate --update-baseline`.")
+        else:
+            print("No eval/baseline.json yet. Establish it after labelling the "
+                  "Gold set — see eval/LABELING.md.")
+        return 0
     run = judge_run(curate_gold(args.model), args.judge_model)
     metrics = metrics_for(run)
     print(report(metrics, f"Gate run: {run['name']}"))
-    if not BASELINE_FILE.exists() and os.environ.get("CI"):
-        print("No eval/baseline.json is committed. Run `python -m ainews.eval gate` locally"
-              " once and commit the baseline it writes.")
-        return 1
-    if args.update_baseline or not BASELINE_FILE.exists():
+    if args.update_baseline:
         BASELINE_FILE.write_text(json.dumps(
             {"run": run["name"], "model": run["model"], "judge_model": run["judge"]["model"],
              "cost_usd": run["usage"]["cost_usd"] + (run["judge"]["usage"]["cost_usd"] or 0),

@@ -22,7 +22,7 @@ Each Edition starts with `stories` copied from what was published and `"reviewed
 python -m ainews.eval label
 ```
 
-The labeller shows one Edition at a time, with every Story's Items and excerpts. You can merge Stories, split an Item out, or set Tags, then press Enter to mark the Edition reviewed. It saves after every Edition, so you can stop and resume.
+The labeller shows one Edition at a time, with every Story's Items and excerpts. You can merge Stories, split an Item out, or set Tags, then press Enter to mark the Edition reviewed. It saves after every Edition, so you can stop and resume. Labelling is the owner's judgement call; the full runbook — including establishing the baseline — is `eval/LABELING.md`.
 
 Judge each Story as if you were curating it yourself. The Stories shown start as the published output, so it is easy to accept them by default. That anchoring inflates every score. Two habits help:
 
