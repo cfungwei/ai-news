@@ -14,10 +14,10 @@ Run in this order; the dependency column is the rule.
 | # | Plan | Priority | Effort | Risk | Depends on | Category | Status |
 |---|------|----------|--------|------|------------|----------|--------|
 | 001 | [Lint gate in CI + AGENTS.md](001-lint-and-agent-doc.md) | P1 | S | LOW | — | dx | done |
-| 002 | [Characterization tests (fetch window, Run, stats)](002-characterization-tests.md) | P1 | M | LOW | — | tests | not started |
-| 003 | [Telegram oversized Tag-group split](003-telegram-group-split.md) | P1 | S | LOW | 002 | bug | not started |
+| 002 | [Characterization tests (fetch window, Run, stats)](002-characterization-tests.md) | P1 | M | LOW | — | tests | done |
+| 003 | [Telegram oversized Tag-group split](003-telegram-group-split.md) | P1 | S | LOW | 002 | bug | done |
 | 004 | [Day-page Story links for identical Stories](004-story-link-position.md) | P2 | S | LOW | 002 | bug | not started |
-| 005 | [Eval gate runnable + labelling runbook](005-eval-gate-runnable.md) | P1 | M | LOW | — | direction (verification baseline) | not started |
+| 005 | [Eval gate runnable + labelling runbook](005-eval-gate-runnable.md) | P1 | M | LOW | — | direction (verification baseline) | done |
 | 006 | ["(tagged by fallback)" marker only for real fallbacks](006-tagged-by-marker.md) | P2 | S | LOW | — | bug (polish) | not started |
 | 007 | [Pin dependencies to tested versions](007-pin-dependencies.md) | P2 | S | LOW | 001 | dx | not started |
 | 008 | [Concurrent Source fetching](008-parallel-fetch.md) | P2 | M | MED | 001, 002 | performance | not started |
