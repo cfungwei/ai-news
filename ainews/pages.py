@@ -153,6 +153,10 @@ def story_page(story, sid, saved):
 
 def edition_section(saved, tag_order):
     stories = saved["stories"]
+    # Story object -> its place in the Edition. Identity, not equality: two
+    # byte-identical Stories must not both resolve to the first match. Safe
+    # because `stories` keeps every object alive for the whole function.
+    position = {id(s): n for n, s in enumerate(stories)}
     count = f"{len(stories)} Stories" if stories else "Nothing new"
     parts = [f"<section><h2>{saved['edition']} Edition · {count}</h2>"]
     if saved["failed"]:
@@ -160,7 +164,7 @@ def edition_section(saved, tag_order):
     for tag, group in groups(stories, tag_order):
         parts.append(f"<h3>{group_heading(tag)}</h3><ul class=\"stories\">")
         for story in group:
-            sid = story_id(saved, stories.index(story))
+            sid = story_id(saved, position[id(story)])
             parts.append(f'<li><a href="{sid[11:]}/">{escape(story["title"])}</a>'
                          f'<span class="meta">{coverage_note(story)}</span></li>')
         parts.append("</ul>")

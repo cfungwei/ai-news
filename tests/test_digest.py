@@ -194,6 +194,25 @@ class TestPages:
         assert html.index("11:30 Edition") < html.index("06:30 Edition")
         assert '<a href="1130-1/">B</a>' in html and '<a href="0630-1/">A</a>' in html
 
+    def test_day_page_identical_stories_link_to_their_own_pages(self):
+        # Two byte-identical Stories in one Edition: each must link to its own
+        # position, not both to the first equal match.
+        saved = saved_edition("2026-10-11", [story("Same", ["models"], ["a1"]),
+                                             story("Same", ["models"], ["a1"])])
+        html = pages.day_page("2026-10-11", [saved], TAG_ORDER)
+        assert '<a href="0630-1/">Same</a>' in html
+        assert '<a href="0630-2/">Same</a>' in html
+
+    def test_day_page_normal_edition_links_in_digest_order(self):
+        # Regression guard: a normal Edition's links are unchanged.
+        saved = saved_edition("2026-10-11", [story("A", ["models"], ["a1"]),
+                                             story("B", ["agents"], ["b1"]),
+                                             story("C", ["models"], ["a2"])])
+        html = pages.day_page("2026-10-11", [saved], TAG_ORDER)
+        assert '<a href="0630-1/">A</a>' in html  # models group first; B is newest
+        assert '<a href="0630-2/">C</a>' in html
+        assert '<a href="0630-3/">B</a>' in html
+
     def test_story_page_has_votes_then_the_story(self):
         saved = saved_edition("2026-10-11", [story("A <b>", ["models"], ["a1", "a2"])],
                               edition="11:30")
