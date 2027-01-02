@@ -19,7 +19,7 @@ Run in this order; the dependency column is the rule.
 | 004 | [Day-page Story links for identical Stories](004-story-link-position.md) | P2 | S | LOW | 002 | bug | done |
 | 005 | [Eval gate runnable + labelling runbook](005-eval-gate-runnable.md) | P1 | M | LOW | — | direction (verification baseline) | done |
 | 006 | ["(tagged by fallback)" marker only for real fallbacks](006-tagged-by-marker.md) | P2 | S | LOW | — | bug (polish) | done |
-| 007 | [Pin dependencies to tested versions](007-pin-dependencies.md) | P2 | S | LOW | 001 | dx | not started |
+| 007 | [Pin dependencies to tested versions](007-pin-dependencies.md) | P2 | S | LOW | 001 | dx | done |
 | 008 | [Concurrent Source fetching](008-parallel-fetch.md) | P2 | M | MED | 001, 002 | performance | not started |
 | 009 | [r/LocalLLaMA: probe, then switch to JSON or disable](009-reddit-source.md) | P2 | M | MED | 002, 008 | reliability | not started |
 | 010 | [One RSS feed per Tag](010-tag-feeds.md) | P3 | M | LOW | 004 | direction (D1) | not started |
