@@ -10,7 +10,9 @@ import calendar
 import html
 import json
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 import feedparser
@@ -20,6 +22,9 @@ from ainews import config
 
 USER_AGENT = "Mozilla/5.0 (compatible; ai-news digest; +https://github.com/)"
 EXCERPT_CHARS = 500
+MAX_FETCH_WORKERS = 6  # One slow Source must not stall the Run; 6 keeps
+                       # request bursts polite to any single host.
+_STATE_LOCK = threading.Lock()  # fetch_page mutates state from worker threads.
 
 
 def load_state():
@@ -135,14 +140,15 @@ def fetch_page(client, source, since, state):
     links = dict.fromkeys(re.findall(source["link_pattern"], get(client, source["url"]).text))
     urls = [source.get("base_url", "") + link for link in links]
     key = baseline_key(source)
-    if key not in state["baselined"]:
-        # No publish dates: record the links already on the page as seen instead of emitting
-        # them. Keyed by pattern, so widening a pattern doesn't flood the Digest with old links.
-        seen = state["seen"].setdefault(source["id"], [])
-        seen.extend(i for i in (f"{source['id']}:{u}" for u in urls) if i not in seen)
-        state["baselined"] = [k for k in state["baselined"]
-                              if k.split(" ", 1)[0] != source["id"]] + [key]
-        return
+    with _STATE_LOCK:  # The baseline read-modify-write is atomic across worker threads.
+        if key not in state["baselined"]:
+            # No publish dates: record the links already on the page as seen instead of emitting
+            # them. Keyed by pattern, so widening a pattern doesn't flood the Digest with old links.
+            seen = state["seen"].setdefault(source["id"], [])
+            seen.extend(i for i in (f"{source['id']}:{u}" for u in urls) if i not in seen)
+            state["baselined"] = [k for k in state["baselined"]
+                                  if k.split(" ", 1)[0] != source["id"]] + [key]
+            return
     for url in urls:
         slug = url.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
         yield item(source, url, slug.capitalize(), url, None, "")
@@ -157,6 +163,15 @@ FETCHERS = {
 }
 
 
+def _fetch_one(client, source, since, state):
+    """One Source's fetcher for a worker thread. Never raises: an error comes back as
+    the third element so pool.map keeps its input order and no future cancels the rest."""
+    try:
+        return source, list(FETCHERS[source["kind"]](client, source, since, state)), None
+    except Exception as error:
+        return source, None, error
+
+
 def main():
     started = datetime.now(timezone.utc)
     state = load_state()
@@ -164,25 +179,31 @@ def main():
     default_since = (datetime.fromisoformat(state["last_digest"]) if state["last_digest"]
                      else started - lookback)
 
+    jobs = []
+    for source in config.sources():
+        seen = set(state["seen"].get(source["id"], []))
+        # A Source that failed in earlier Runs keeps its window open until it succeeds.
+        last_ok = state.get("source_ok", {}).get(source["id"])
+        since = (min(default_since, datetime.fromisoformat(last_ok))
+                 if last_ok else default_since)
+        jobs.append((source, seen, since))
+
     items, failed = [], []
     with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=30,
                       follow_redirects=True) as client:
-        for source in config.sources():
-            seen = set(state["seen"].get(source["id"], []))
-            # A Source that failed in earlier Runs keeps its window open until it succeeds.
-            last_ok = state.get("source_ok", {}).get(source["id"])
-            since = (min(default_since, datetime.fromisoformat(last_ok))
-                     if last_ok else default_since)
-            try:
-                found = list(FETCHERS[source["kind"]](client, source, since, state))
-            except Exception as error:
-                failed.append({"source": source["id"], "name": source["name"],
-                               "error": f"{type(error).__name__}: {error}"[:300]})
-                print(f"FAILED  {source['name']}: {error}")
-                continue
-            new = [i for i in found if i["id"] not in seen]
-            items.extend(new)
-            print(f"{len(new):4d}  {source['name']}")
+        with ThreadPoolExecutor(max_workers=max(1, min(MAX_FETCH_WORKERS, len(jobs)))) as pool:
+            # map preserves input order, so items extend in Source order as before.
+            results = list(pool.map(lambda job: _fetch_one(client, job[0], job[2], state),
+                                    jobs))
+    for (source, seen, _), (_, found, error) in zip(jobs, results):
+        if error is not None:
+            failed.append({"source": source["id"], "name": source["name"],
+                           "error": f"{type(error).__name__}: {error}"[:300]})
+            print(f"FAILED  {source['name']}: {error}")
+            continue
+        new = [i for i in found if i["id"] not in seen]
+        items.extend(new)
+        print(f"{len(new):4d}  {source['name']}")
 
     save_state(state)  # Persists page baselines only; seen Items are recorded by render.
     config.BUILD.mkdir(exist_ok=True)

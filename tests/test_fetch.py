@@ -5,6 +5,7 @@ The fake fetchers replace fetch.FETCHERS, so no network is touched.
 """
 
 import json
+import time
 from datetime import datetime, timedelta, timezone
 
 from ainews import config, fetch
@@ -93,6 +94,23 @@ class TestFetchWindow:
         data = written()
         assert data["sources_failed"] == [{"source": "x", "name": "X", "error": "ValueError: boom"}]
         assert data["items"] == []
+
+    def test_sources_fetch_concurrently_and_keep_source_order(self, monkeypatch, tmp_path):
+        # Six sources each sleeping 0.2s: sequential would take >= 1.2s; concurrent ~0.2s.
+        sources = [{"id": f"s{n}", "name": f"S{n}", "kind": "feed",
+                    "url": "https://example.invalid"} for n in range(6)]
+        setup_env(monkeypatch, tmp_path)
+        monkeypatch.setattr(config, "sources", lambda: sources)
+
+        def slow(client, source, since, state):
+            time.sleep(0.2)
+            return [item(source["id"], "1")]
+
+        monkeypatch.setitem(fetch.FETCHERS, "feed", slow)
+        started = time.monotonic()
+        fetch.main()
+        assert time.monotonic() - started < 1.5
+        assert [i["source"] for i in written()["items"]] == [f"s{n}" for n in range(6)]
 
     def test_items_json_shape(self, monkeypatch, tmp_path):
         setup_env(monkeypatch, tmp_path)
